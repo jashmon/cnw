@@ -36,7 +36,7 @@ export function Gallery({ images, model }: { images: Img[]; model: string }) {
     const k = (e: KeyboardEvent) => { if (e.key === "ArrowRight") setI((v) => (v + 1) % images.length); if (e.key === "ArrowLeft") setI((v) => (v - 1 + images.length) % images.length); };
     addEventListener("keydown", k); return () => removeEventListener("keydown", k);
   }, [zoom, images.length]);
-  if (!images.length) return <div className={s.main}><span className="label">Image coming</span></div>;
+  if (!images.length) return <div className={s.main} style={{ display: "grid", placeItems: "center" }}><span className="label">Image coming</span></div>;
   const img = images[i];
   return (
     <div className={`${s.g} ${switched ? s.switched : ""}`}>

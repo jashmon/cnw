@@ -85,6 +85,8 @@ function build() {
     const images: Img[] = [];
     if (m?.primary) images.push({ src: toMediaSrc(m.primary.file), w: m.primary.w, h: m.primary.h, alt: m.primary.alt, source: m.primary.source === "photo" ? "photo" : "render", placeholder: m.primary.placeholder ?? m.primary.source !== "photo", ...(m.primary.note ? { note: m.primary.note } : {}) });
     for (const gi of m?.gallery ?? []) images.push({ src: toMediaSrc(gi.file), w: gi.w, h: gi.h, alt: gi.alt, source: gi.source === "photo" ? "photo" : "render", placeholder: gi.placeholder ?? gi.source !== "photo", ...(gi.note ? { note: gi.note } : {}) });
+    // 3D renders are not shown anywhere (client request, 2026-12-09): only real photos remain; a product without one shows "Image coming".
+    images.splice(0, images.length, ...images.filter((im) => im.source !== "render"));
     const name = v.name ?? c.name.replace(/^SMART\s+/i, "");
     return {
       slug: c.slug,
