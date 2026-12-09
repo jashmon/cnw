@@ -8,7 +8,7 @@
   "category": "Weatherproof & Flameproof Telephones",
   "categorySlug": "weatherproof-flameproof-telephones",
   "cardLine": "Cast-aluminium PA phone with 30 W horn amplifier for outdoor plant areas",
-  "intro": "Built for open plant areas where water, dust and weather wreak havoc. WMHS-IIWP is a telephone and a page phone in one cast-aluminium housing with an integrated canopy: dial its extension and your voice comes out of its horn; lift the handset and the call goes private. It runs on the SMART MCS-II or any plant EPABX.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -18,12 +18,13 @@
    "Construction sites"
   ],
   "highlights": [
-   "Built-in 30 W RMS amplifier drives an external 60 W horn",
-   "Page at that location only; several sets can page at the same time",
-   "Private conversation the moment the handset is lifted",
-   "Aluminium alloy casting with integrated canopy, powder coated",
-   "Encapsulated circuit boards resist water and condensation",
-   "Magnetic reed hook switch: fewer moving parts to wear"
+   "Built in amplifier 30 watts",
+   "Ac Powered by 110 - 220 V AC.",
+   "Phone line 24 \u2013 50 volts",
+   "Magnetic reed hook switch.",
+   "AL alloy casting body with integrated canopy Heavy industrial ABS handset & SS cord.",
+   "Noise-canceling type microphone.",
+   "Auto disconnection to free line for next call."
   ],
   "keySpecs": [
    "30 W amplifier",
@@ -43,12 +44,12 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
     "Handset": "Standard handset, four feet stainless steel armour tube",
-    "Dimensions": "422 × 197 × 146 mm",
+    "Dimensions": "422 \u00d7 197 \u00d7 146 mm",
     "Weight": "8 kg",
     "Housing": "Aluminium alloy casting body with integrated canopy & powder-coated surface finish",
     "Cradle": "Aluminium alloy with magnetic reed switch",
@@ -57,7 +58,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure"
    }
   },
@@ -84,7 +85,7 @@
    },
    {
     "q": "What horn does it drive?",
-    "a": "Its 30 W RMS amplifier drives an external loudspeaker horn rated 60 W, 8 Ω, such as the SMART LSOD."
+    "a": "Its 30 W RMS amplifier drives an external loudspeaker horn rated 60 W, 8 \u03a9, such as the SMART LSOD."
    }
   ],
   "seoTitle": "WMHS-IIWP Weatherproof PA Telephone | SMART",
@@ -97,7 +98,8 @@
    "Weatherproof PA Telephone WMHS-IIWP",
    "SMART INDUSTRIAL PA TELEPHONE WMHS-IIWP"
   ],
-  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART WEATHER PROOF PA TELEPHONE MODEL-WMHS-IIWP.pdf"
+  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART WEATHER PROOF PA TELEPHONE MODEL-WMHS-IIWP.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_weather_proof_pa_telephone_model_wmhsii_wp.php"
  },
  {
   "slug": "wmhs-iiwp-m",
@@ -108,7 +110,7 @@
   "category": "Weatherproof & Flameproof Telephones",
   "categorySlug": "weatherproof-flameproof-telephones",
   "cardLine": "M variant of the cast-aluminium weatherproof PA phone",
-  "intro": "The same job as WMHS-IIWP: page and talk from outdoor plant areas where water, dust and weather wreak havoc. It shares the cast-aluminium canopy housing, the 30 W horn amplifier and the private-on-lift handset. [[NEEDS CLIENT: what does the M variant change compared with WMHS-IIWP?]]",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Mines",
@@ -116,11 +118,12 @@
    "Fertilizer plants"
   ],
   "highlights": [
-   "Built-in 30 W RMS amplifier for an external horn",
-   "Normal telephone and page phone in one unit",
-   "Auto disconnection frees the line for the next call",
-   "One-piece waterproof non-tactile keypad",
-   "Single-PCB, plug-and-play design for quick troubleshooting"
+   "Ac Powered by 110 - 220 V AC.",
+   "Built in amplifier 30 watts.",
+   "Phone line 24 - 50 VOLTS.",
+   "Magnetic reed hook switch.",
+   "AL alloy casting body, Heavy industrial ABS handset & SS cord.",
+   "Auto disconnection to free line for next call."
   ],
   "keySpecs": [
    "30 W amplifier",
@@ -139,12 +142,12 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
     "Handset": "Standard handset, four feet stainless steel armour tube",
-    "Dimensions": "422 × 197 × 146 mm",
+    "Dimensions": "422 \u00d7 197 \u00d7 146 mm",
     "Weight": "8 kg",
     "Housing": "Aluminium alloy casting body with integrated canopy & powder-coated surface finish",
     "Cradle": "Aluminium alloy with magnetic reed switch",
@@ -153,7 +156,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure"
    }
   },
@@ -183,7 +186,8 @@
    "WMHS-IIWPM",
    "WMHS-IIWP M"
   ],
-  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART PA TELEPHONE MODEL-WMHS-IIWP M - Copy.pdf"
+  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART PA TELEPHONE MODEL-WMHS-IIWP M - Copy.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_pa_telephone_MODEL-wmhs-model_IIWP M.php"
  },
  {
   "slug": "wmhs-iiiwp",
@@ -194,7 +198,7 @@
   "category": "Weatherproof & Flameproof Telephones",
   "categorySlug": "weatherproof-flameproof-telephones",
   "cardLine": "Line-powered weatherproof phone in cast aluminium for wet, noisy plant areas",
-  "intro": "For outdoor posts where rain, dust and machine noise beat an ordinary phone. WMHS-IIIWP takes all its power from the telephone line, so there is no battery and no local supply to fail. The handset cancels background noise and the aluminium casting carries an integrated canopy.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Petrochemical refineries",
@@ -204,24 +208,24 @@
    "Ammonia storage areas"
   ],
   "highlights": [
-   "Fully line powered: no internal battery, no external supply",
-   "Noise-cancelling microphone for noisy areas",
-   "Magnetic reed hook switch rated over 1,000,000 operations",
-   "Sealed one-piece keypad and sealed electronic ringer",
-   "Contact for a SMART external loud ringer or flasher",
-   "Encapsulated circuit boards resist water and condensation"
+   "Fully line powered.",
+   "Magnetic reed hook switch",
+   "Sealed Non tactile keypad",
+   "ALUMINUM ALLOY enclosure with integrated canopy.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Noise canceling microphone."
   ],
   "keySpecs": [
    "Line powered",
-   "24–56 V DC",
+   "24\u201356 V DC",
    "NEMA-4",
    "8 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -230,7 +234,7 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "Aluminium alloy, powder coated",
-    "Dimensions": "422 × 197 × 146 mm",
+    "Dimensions": "422 \u00d7 197 \u00d7 146 mm",
     "Weight": "8 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Vertical wall",
@@ -238,7 +242,7 @@
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof enclosure": "Fully gasketted",
     "Protection": "NEMA-4"
@@ -265,7 +269,7 @@
   "faq": [
    {
     "q": "Does WMHS-IIIWP need mains power?",
-    "a": "No. It is fully line powered from a 24–56 V DC telephone line."
+    "a": "No. It is fully line powered from a 24\u201356 V DC telephone line."
    },
    {
     "q": "Can it ring a louder bell?",
@@ -281,7 +285,8 @@
    "SMART INDUSTRIAL WEATHERPROOF TELEPHONE",
    "WMHS IIIWP"
   ],
-  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART INDUSTRIAL WEATHERPROOF TELEPHONE-MODEL-WMHS-IIIWP.pdf"
+  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART INDUSTRIAL WEATHERPROOF TELEPHONE-MODEL-WMHS-IIIWP.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_industrial_weatherproof_telephone-MODEL-WMHS-IIIWP.php"
  },
  {
   "slug": "wmhs-iiiwp-voip",
@@ -292,7 +297,7 @@
   "category": "Weatherproof & Flameproof Telephones",
   "categorySlug": "weatherproof-flameproof-telephones",
   "cardLine": "Weatherproof VoIP phone for IP PBX networks in outdoor plant areas",
-  "intro": "The weatherproof industrial phone for plants that run an IP PBX. WMHS-IIIWP-VOIP plugs into Ethernet over an RJ-45 CAT-5 connector and lives in the same cast-aluminium canopy housing as the analogue WMHS-IIIWP. It is externally powered from 110/220 V AC.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -301,12 +306,13 @@
    "Process industries"
   ],
   "highlights": [
-   "Connects directly to an IP PBX or IP exchange",
-   "RJ-45 CAT-5 Ethernet connector",
-   "Noise-cancelling microphone",
-   "Sealed one-piece waterproof keypad",
-   "Magnetic reed hook switch rated over 1,000,000 operations",
-   "Aluminium alloy casting with integrated canopy"
+   "These units are externally powered and are connected to IP TELEPHONE LINE directly.",
+   "Waterproof non tactile keypad.",
+   "Magnetic reed hook-switch reduces moving parts subject to wear.",
+   "AL ALLOY CASTING BODY with integrated canopy & powder coated construction.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Noise-canceling type microphone.",
+   "Environment Protected."
   ],
   "keySpecs": [
    "IP / Ethernet",
@@ -325,7 +331,7 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "Aluminium alloy, powder coated",
-    "Dimensions": "422 × 197 × 146 mm",
+    "Dimensions": "422 \u00d7 197 \u00d7 146 mm",
     "Weight": "8 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Vertical wall",
@@ -333,7 +339,7 @@
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof enclosure": "Fully gasketted",
     "Protection": "Conforming to NEMA-4"
@@ -368,7 +374,8 @@
    "WMHS IIIWP VOIP",
    "Weatherproof VoIP Telephone"
   ],
-  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART INDUSTRIAL WEATHERPROOF VOIP TELEPHONE-MODEL-WMHS-IIIWP-VOIP.pdf"
+  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART INDUSTRIAL WEATHERPROOF VOIP TELEPHONE-MODEL-WMHS-IIIWP-VOIP.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_industrial_weatherproof_voip_telephone_model-WMHS-IIIWP-VOIP.php"
  },
  {
   "slug": "flp",
@@ -379,7 +386,7 @@
   "category": "Weatherproof & Flameproof Telephones",
   "categorySlug": "weatherproof-flameproof-telephones",
   "cardLine": "Flameproof-housing PA telephone in 6 mm LM-6 die-cast aluminium",
-  "intro": "A flameproof-housing PA telephone for plants with gas, dust and noise in the same place. The enclosure is LM-6 aluminium die-cast with a 6 mm wall; the PA version carries a 30 W amplifier for an external horn. Send your area classification and gas group with the enquiry and we will confirm the matching configuration. [[NEEDS CLIENT: confirm approvals and which datasheet version is current]]",
+  "intro": "",
   "idealFor": [
    "Petrochemical refineries",
    "Chemical plants",
@@ -387,11 +394,13 @@
    "Drilling rigs"
   ],
   "highlights": [
-   "LM-6 aluminium die-cast body, 6 mm wall, powder coated",
-   "PA version: built-in 30 W amplifier for an external horn",
-   "Sealed keypad keeps out dust, dirt and moisture",
-   "One-metre stainless steel handset cord",
-   "Single-PCB, plug-and-play design"
+   "Phone line 24 VOLTS - 50 VOLTS.",
+   "FLAMEPROOF CONSTRUCTION as per IS 2148-2004(IEC 60079-1/2001 ).",
+   "FOR GROUP IIA AND IIB.",
+   "General design , rating, performance & T-class IS:13346-2004 ( IEC 60079-0/2000 )",
+   "WEATHERPROOF CONSTRUCTION IP55 as per IS:12063-1987/IEC 60529/1989.",
+   "Certified by CIMFR DHANBAD, INDIA.",
+   "Aluminum die casting body LM-6 ."
   ],
   "keySpecs": [
    "LM-6 die-cast",
@@ -408,7 +417,7 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω"
+    "Horn speaker": "60 W, 8 \u03a9"
    },
    "Mechanical": {
     "Housing": "Aluminium die casting (LM-6), 6 mm wall thickness, powder coated",
@@ -416,7 +425,7 @@
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing"
    }
   },
@@ -449,7 +458,8 @@
    "SMAR FLAME PROOF",
    "Flame Proof PA Telephone FLP"
   ],
-  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART FLAME PROOF PA TELEPHONE-MODEL-FLP.pdf"
+  "datasheet": "cnwcom/files/1.WEATHERPROOF PHONES/SMART FLAME PROOF PA TELEPHONE-MODEL-FLP.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_flame_proof_pa_telephone_model.php"
  },
  {
   "slug": "wmhs-iii",
@@ -460,7 +470,7 @@
   "category": "Industrial Telephones",
   "categorySlug": "industrial-telephones",
   "cardLine": "Line-powered steel wall phone for noisy cement, steel and power plants",
-  "intro": "For noisy plant floors. WMHS-III runs entirely on line power, cancels background noise at the mouthpiece and sits in a 16-gauge steel housing with an integrated canopy. It works with the SMART MCS-III or any plant EPABX.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -470,24 +480,27 @@
    "Spinning (yarn) mills"
   ],
   "highlights": [
-   "Fully line powered: no battery, no local supply",
-   "Noise-cancelling microphone for noisy areas",
-   "Magnetic reed hook switch rated over 1,000,000 operations",
-   "16-gauge steel enclosure with integrated canopy, powder coated",
-   "Heavy ABS handset on a one-metre stainless steel cord",
-   "Contact for a SMART external loud ringer or flasher"
+   "Line powered. 24 \u2013 56 VDC",
+   "Magnetic reed hook switch",
+   "Non tactile keypad.",
+   "16 gauge steel enclouser",
+   "Integrated canopy design",
+   "Environment Protected.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Dustproof enclosure fully gasketted.",
+   "Standard mounting Vertical wall."
   ],
   "keySpecs": [
    "Line powered",
-   "24–56 V DC",
+   "24\u201356 V DC",
    "IP 65",
    "5 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -496,7 +509,7 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Vertical wall",
@@ -504,7 +517,7 @@
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof enclosure": "Fully gasketted",
     "Protection": "IP 65"
@@ -533,7 +546,7 @@
   "faq": [
    {
     "q": "Does WMHS-III need mains power?",
-    "a": "No. It is fully line powered from the telephone line (24–56 V DC). No battery, no local supply."
+    "a": "No. It is fully line powered from the telephone line (24\u201356 V DC). No battery, no local supply."
    },
    {
     "q": "Will it work on my existing EPABX?",
@@ -555,7 +568,8 @@
    "industialL telephone",
    "handest"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART INDUSTRIAL TELEPHONE WITH HANDSET-MODEL-WMHS-III.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART INDUSTRIAL TELEPHONE WITH HANDSET-MODEL-WMHS-III.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_industialL TELEPHONE WITH HANDSET-MODEL-WMHS-III.php"
  },
  {
   "slug": "wmhs-iiipt",
@@ -566,7 +580,7 @@
   "category": "Industrial Telephones",
   "categorySlug": "industrial-telephones",
   "cardLine": "Field phone with PAGE and TALKBACK buttons for MCS-III PA systems",
-  "intro": "The field station of the SMART MCS-III plant PA system. Press PAGE and your voice goes out over every loudspeaker; anyone at another WMHS-IIIPT presses TALKBACK and answers privately. The phone runs on line voltage, so field posts need no power.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -575,12 +589,16 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "Direct PAGE and TALKBACK buttons",
-   "Noise-cancelling handset avoids acoustic feedback while paging",
-   "Line powered: no supply at the field post",
-   "16-gauge steel enclosure with integrated canopy",
-   "Wall or column mounting",
-   "Contact for a SMART loud ringer or flasher"
+   "Fully line powered.",
+   "Magnetic reed hook switch.",
+   "DIRECT PAGE & TALKBACK BUTTONS.",
+   "Non tactile keypad.",
+   "16 gauge steel enclosure.",
+   "Integrated canopy design.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Environment Protected.",
+   "Line voltage 24 \u2013 56 VDC.",
+   "EXTERNAL contact to CONNECT SMART LOUDRINGER/FLASHER."
   ],
   "keySpecs": [
    "PAGE / TALKBACK",
@@ -590,9 +608,9 @@
   ],
   "specGroups": {
    "Electrical": {
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -601,7 +619,7 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Vertical wall or column",
@@ -609,7 +627,7 @@
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof enclosure": "Fully gasketted",
     "Protection": "IP 65"
@@ -649,7 +667,8 @@
    "WMHF-IIIPT",
    "Page and Talkback Telephone"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART INDUSTRIAL TELEPHONE-MODEL-WMHS-IIIPT.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART INDUSTRIAL TELEPHONE-MODEL-WMHS-IIIPT.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_industrial_telephone_with_handset-MODEL-WMHS-III_PT.php"
  },
  {
   "slug": "wmhs-iii-id",
@@ -660,19 +679,22 @@
   "category": "Industrial Telephones",
   "categorySlug": "industrial-telephones",
   "cardLine": "Desktop line-powered phone with speakerphone and 10 memory keys for indoor use",
-  "intro": "For indoor desks on an MCS-III plant system. WMHS-III-ID is line powered, has a hands-free speakerphone, 10 memory keys and direct page and talkback buttons. An LED shows incoming calls.",
+  "intro": "",
   "idealFor": [
    "Indoor plant offices",
    "Desks on an MCS-III system",
    "Process industries"
   ],
   "highlights": [
-   "Fully line powered",
-   "10 memory dial buttons",
-   "Hands-free speakerphone",
-   "Direct page and talkback buttons",
-   "Incoming-call ring with LED indication",
-   "RJ 11 socket connection"
+   "Fully Line powered. 24 \u2013 56 VDC",
+   "INDOOR WALL / DESKTOP MODEL",
+   "One Piece Weatherproof keypad.",
+   "ABS enclosure.",
+   "Industrial ABS handset.",
+   "A Service Temperature Range from 0 to +60 o C.",
+   "Environment Protected.",
+   "10 Memory Location.",
+   "Noise Cancelling Microphone."
   ],
   "keySpecs": [
    "Line powered",
@@ -681,9 +703,9 @@
   ],
   "specGroups": {
    "Electrical": {
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -691,14 +713,14 @@
    },
    "Mechanical": {
     "Housing": "ABS",
-    "Dimensions": "150 × 90 × 65 mm",
+    "Dimensions": "150 \u00d7 90 \u00d7 65 mm",
     "Weight": "0.6 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Desk top",
     "Handset cord": "PVC (coil cord)"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing"
    },
    "Connectivity": {
@@ -729,7 +751,8 @@
    "WMHS-III ID",
    "Indoor Type Industrial Telephone"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/WMHS-III-ID.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/WMHS-III-ID.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_industrial_telephone_indoor_type-MODEL-WMHS-III ID.php"
  },
  {
   "slug": "wmhs-iiiep",
@@ -740,7 +763,7 @@
   "category": "Industrial Telephones",
   "categorySlug": "industrial-telephones",
   "cardLine": "Compact 16-gauge steel desk phone, line-powered, for industrial locations",
-  "intro": "A compact steel desk telephone for industrial locations. WMHS-IIIEP is line powered, cancels background noise and has a sealed keypad and electronic ringer. It works on the SMART MCS-III or any plant EPABX.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -748,11 +771,12 @@
    "Warehouses"
   ],
   "highlights": [
-   "Fully line powered",
-   "Compact desk-top body in 16-gauge steel, powder coated",
-   "Noise-cancelling microphone",
-   "Magnetic reed hook switch rated over 1,000,000 operations",
-   "Heavy ABS handset on a stainless steel cord"
+   "Fully Line powered.",
+   "Magnetic reed hook switch",
+   "Non tactile keypad.",
+   "16 gauge rugged steel powder coated construction.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Noise canceling microphone."
   ],
   "keySpecs": [
    "Line powered",
@@ -761,9 +785,9 @@
   ],
   "specGroups": {
    "Electrical": {
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -772,7 +796,7 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "270 × 110 × 130 mm",
+    "Dimensions": "270 \u00d7 110 \u00d7 130 mm",
     "Weight": "1.2 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Desk top",
@@ -780,7 +804,7 @@
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof enclosure": "Fully gasketted",
     "Protection": "IP 55"
@@ -813,7 +837,8 @@
    "SMART EMERGENCY PHONE",
    "EP phone"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART EMERGENCY PHONE-MODEL-WMHS-IIIEP.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART EMERGENCY PHONE-MODEL-WMHS-IIIEP.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_emargency_phone_model-WMHS-IIIEP.php"
  },
  {
   "slug": "wmhs-iiilh",
@@ -824,7 +849,7 @@
   "category": "Industrial Telephones",
   "categorySlug": "industrial-telephones",
   "cardLine": "Phone with 40 W loud ringer and xenon flasher for noisy areas",
-  "intro": "For the loudest corners of a plant, where a normal ring is never heard. Incoming calls on WMHS-IIILH sound on an external 40 W loud ringer and fire an external xenon flasher. The hearing-aid-compatible handset has its own earpiece volume control.",
+  "intro": "",
   "idealFor": [
    "Steel plants",
    "Cement plants",
@@ -833,11 +858,17 @@
    "Drilling rigs"
   ],
   "highlights": [
-   "External loud ringer (40 W RMS speaker) for incoming calls",
-   "External 220 V AC xenon flasher",
-   "Hearing-aid-compatible handset with earpiece volume control",
-   "Ringer and flasher in a weatherproof external enclosure",
-   "16-gauge steel body; desk-top or wall-mount options"
+   "AC powered 110/220 VAC.",
+   "Magnetic reed hook switch",
+   "Non tactile keypad.",
+   "Noise canceling mic.",
+   "Volume control knob to adjust the output of handset earphone.",
+   "16 gauge steel enclosure.",
+   "Heavy industrial handset & SS cord.",
+   "Environment Protected.",
+   "Dustproof enclosure fully gasketted.",
+   "Ringer sensitivity 40 \u2013 100 V.",
+   "Line voltage 24 \u2013 56 VDC."
   ],
   "keySpecs": [
    "40 W loud ringer",
@@ -848,9 +879,9 @@
   "specGroups": {
    "Electrical": {
     "Power supply": "AC powered",
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -863,7 +894,7 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "270 × 110 × 130 mm",
+    "Dimensions": "270 \u00d7 110 \u00d7 130 mm",
     "Weight": "1.2 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Wall mount",
@@ -871,7 +902,7 @@
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof",
     "Protection": "Conforming to NEMA-4"
@@ -909,7 +940,8 @@
    "LOUD HERING PHONE",
    "Loud Hering Phone WMHS-IIILH"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART LOUD HERING PHONE-MODEL-WMHS-IIILH.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART LOUD HERING PHONE-MODEL-WMHS-IIILH.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_loud_hering_phone_model-WMHS-IIILH.php"
  },
  {
   "slug": "wmhf-iii",
@@ -920,7 +952,7 @@
   "category": "Industrial Telephones",
   "categorySlug": "industrial-telephones",
   "cardLine": "Handset-free vandal-resistant phone with press-to-talk for rough-use areas",
-  "intro": "Where handsets get stolen or broken, take the handset away. WMHF-III has a sealed keypad, an internal speaker and CONNECT, RELEASE and press-to-talk switches in a 16 SWG steel housing with integrated canopy. It connects to an EPABX and runs on 220/110 V AC.",
+  "intro": "",
   "idealFor": [
    "Construction sites",
    "Mines",
@@ -929,12 +961,16 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "No handset: CONNECT, RELEASE and PTT switches",
-   "Built-in amplifier with internal speaker",
-   "Ringer output 90 dB at 1 m",
-   "Loop up to 4.6 km on 22 SWG copper",
-   "16 SWG steel enclosure with integrated canopy",
-   "Contact for a SMART external loud ringer or flasher"
+   "Single PCB design for plug n play operation.",
+   "In built amplifier with internal speaker.",
+   "Electronic ringer unit.",
+   "Waterproof non-tactile keypad.",
+   "16 gauge rugged steel powder coated construction.",
+   "Noise canceling mic.",
+   "CONNECT, RELEASE & PTT SWITCHES for communication.",
+   "Encapsulated circuit boards impervious to water and condensation.",
+   "A service temperature range from 0 to +60 o C.",
+   "External contact provided to CONNECT SMART EXTERNAL LOUD RINGER."
   ],
   "keySpecs": [
    "Hands-free PTT",
@@ -945,25 +981,25 @@
   "specGroups": {
    "Electrical": {
     "Power supply": "220 V AC / 110 V AC (switchable)",
-    "Set impedance": "600 Ω nominal",
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
+    "Set impedance": "600 \u03a9 nominal",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
     "Line voltage": "24 / 50 V DC",
-    "Loop current": "20–120 mA",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
-    "Audible frequency response": "150–3500 Hz",
+    "Audible frequency response": "150\u20133500 Hz",
     "Ringer output": "90 dB at 1 m"
    },
    "Mechanical": {
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Mounting": "Vertical wall",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof": "Fully gasketted enclosure",
     "Protection": "Conforming to NEMA-4"
@@ -1004,7 +1040,8 @@
    "SMART PA TELEPHONE MODEL-WMHF-III",
    "PILPER PROOF TELEPHONE"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/WMHF-III.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/WMHF-III.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom_Smart_ PA_telephone_MODEL_WMHFIII_RINGER_TYPE.php"
  },
  {
   "slug": "wmhf-iiigsm",
@@ -1015,7 +1052,7 @@
   "category": "Industrial Telephones",
   "categorySlug": "industrial-telephones",
   "cardLine": "Solar-ready GSM phone for remote sites where cabling is impractical",
-  "intro": "For sites where power or signal cabling is too expensive or impractical. WMHF-IIIGSM works on any GSM SIM network and runs from an optional 12 V / 30 W solar panel and 12 V / 7 Ah battery, or a 220 V AC power pack. Order it as a roadside SOS phone with a single direct-dial button and no keypad.",
+  "intro": "",
   "idealFor": [
    "Highway roadside phones",
    "Railway stations & railway lines",
@@ -1025,12 +1062,16 @@
    "Taxi or bus stands"
   ],
   "highlights": [
-   "Works on any GSM SIM network: 850/900/1800/1900 MHz",
-   "Solar panel and battery options for off-grid posts",
-   "Vandal-resistant: CONNECT, RELEASE and PTT switches, no handset",
-   "Built-in amplifier, internal speaker and noise-cancelling mic",
-   "Roadside SOS version with one direct-dial button",
-   "16 SWG steel enclosure with integrated canopy and external antenna"
+   "Designed for remote locations.",
+   "Solar power with battery for uninterrupted operation.",
+   "Vandal resistance design.",
+   "Lcd display for out going call",
+   "Operates ON GSM NETWORK.",
+   "Non tactile keypad to keep out dust, dirt and moisture.",
+   "16 SWG steel enclosures.",
+   "Integrated canopy design.",
+   "CONNECT, RELEASE & PTT SWITCHES for communication.",
+   "In built amplifier with internal speaker & Noise canceling mic."
   ],
   "keySpecs": [
    "GSM quad-band",
@@ -1044,19 +1085,19 @@
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
-    "Audible frequency response": "150–3500 Hz",
+    "Audible frequency response": "150\u20133500 Hz",
     "Ringer output": "90 dB at 1 m",
     "Ringing": "Through internal speaker"
    },
    "Mechanical": {
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "7 kg",
     "Mounting": "Vertical wall",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof": "Fully gasketted enclosure",
     "Protection": "IP 65"
@@ -1103,7 +1144,8 @@
    "SMART REMOTE LOCATION TELEPHONE",
    "GSM phone WMHF-III GSM"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART REMOTE LOCATION TELEPHONE-MODEL-WMHF-IIIGSM.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART REMOTE LOCATION TELEPHONE-MODEL-WMHF-IIIGSM.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_remote_location_telephone_model-WMHF-IIIGSM.php"
  },
  {
   "slug": "wmhs-ii",
@@ -1114,7 +1156,7 @@
   "category": "PA Telephones",
   "categorySlug": "pa-telephones",
   "cardLine": "PA telephone with built-in 30 W amplifier; pages its own horn",
-  "intro": "A telephone and a paging point in one box. Dial a WMHS-II and your announcement plays on its own horn at that location only; lift the handset and the call goes private. Each set carries its own 30 W amplifier, so there is no central amplifier rack, and it works on the SMART MCS-II or any plant EPABX.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -1124,12 +1166,16 @@
    "Sugar mills"
   ],
   "highlights": [
-   "Built-in 30 W RMS amplifier drives an external 60 W horn",
-   "Announcement only at the dialled location; several sets can page at once",
-   "Private conversation when the handset is lifted",
-   "Two sets can share one extension",
-   "16-gauge steel body, powder coated",
-   "Options: customised dial plates with FLASH and RESET"
+   "AC Powered 110/220 VAC",
+   "Built in amplifier, which is connected to external loudspeaker horn.",
+   "Waterproof non-tactile keypad.",
+   "Magnetic reed hook-switch.",
+   "16 gauge steel enclosure.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Noise-canceling type microphone.",
+   "Auto disconnect to free line for next call.",
+   "Environment Protected.",
+   "Phone line 24 volts(EPBAX)/ 50 volts(TEL LINE)"
   ],
   "keySpecs": [
    "30 W amplifier",
@@ -1149,12 +1195,12 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
     "Handset": "Standard handset, four feet stainless steel armour tube",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16 SWG powder-coated steel body",
     "Cradle": "Aluminium alloy with magnetic reed switch",
@@ -1163,7 +1209,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure"
    }
   },
@@ -1208,7 +1254,8 @@
    "PA - Handset Type",
    "CATALOUGE PA TELEPHONE"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART PA TELEPHONE MODEL-WMHS-II.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART PA TELEPHONE MODEL-WMHS-II.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_ pa_telephone_model-WMHS-II.php"
  },
  {
   "slug": "wmhf-ii",
@@ -1219,7 +1266,7 @@
   "category": "PA Telephones",
   "categorySlug": "pa-telephones",
   "cardLine": "Hands-free pilfer-proof PA phone with press-to-talk, no handset to break",
-  "intro": "The PA telephone for places where a handset will not survive. WMHF-II replaces the handset with CONNECT, press-to-talk and RELEASE buttons, and its built-in amplifier drives an external horn plus an internal speaker. It is a field unit for the SMART MCS-II or a plant EPABX.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Paper mills",
@@ -1228,11 +1275,16 @@
    "Steel plants"
   ],
   "highlights": [
-   "No handset: CONNECT, PTT and RELEASE buttons",
-   "Built-in 30 W amplifier for an external horn",
-   "3 W internal speaker",
-   "Auto disconnect frees the line for the next call",
-   "16-gauge steel enclosure, powder coated"
+   "AC Powered 110/220 VAC",
+   "Built in amplifier, which is connected to external loudspeaker horn.",
+   "Handfree Communication.",
+   "Waterproof non-tactile keypad.",
+   "16 gauge steel enclosure.",
+   "Noise-canceling type microphone.",
+   "Auto disconnect to free line for next call.",
+   "Environment Protected.",
+   "Power source 220/110 VAC.",
+   "Phone line 24 volts(EPBAX)/ 50 volts(TEL LINE)"
   ],
   "keySpecs": [
    "Hands-free PTT",
@@ -1252,19 +1304,19 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
-    "Internal speaker": "3 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
+    "Internal speaker": "3 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16 SWG powder-coated steel body",
     "Mounting": "Vertical wall / panel"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "IP 65"
    }
@@ -1292,7 +1344,8 @@
    "PILPER PROOF PA TELEPHONE",
    "Pilfer Proof Handsfree PA Telephone"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART PA TELEPHONE-MODEL-WMHF-II.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART PA TELEPHONE-MODEL-WMHF-II.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom_Smart_ PA_telephone_MODEL_WMHFII.php"
  },
  {
   "slug": "wmhs-ii-id",
@@ -1303,18 +1356,24 @@
   "category": "PA Telephones",
   "categorySlug": "pa-telephones",
   "cardLine": "Indoor desktop PA telephone with 30 W amplifier for an external speaker",
-  "intro": "WMHS-II paging for the indoor desk. The WMHS-II ID is a normal telephone and a page phone in one, with a 30 W amplifier for an external speaker and private talk when the handset is lifted. Pair it with the SMART LSIN indoor box speaker.",
+  "intro": "",
   "idealFor": [
    "Indoor plant offices",
    "Desks on an MCS-II system",
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "Built-in 30 W amplifier for an external speaker",
-   "Normal telephone and page phone in one",
-   "Two sets can share one extension",
-   "Auto disconnect frees the line",
-   "16-gauge steel body, powder coated"
+   "AC Powered 110/220 VAC.",
+   "INDOOR WALL / DESKTOP MODEL",
+   "Built in amplifier, which is connected to external loudspeaker horn.",
+   "Phone line: 24 VOLTS (EPBAX)/50 VOLTS TELEPHONE LINE.",
+   "Waterproof non-tactile keypad.",
+   "Magnetic reed hook-switch.",
+   "16 gauge steel enclosure.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Noise-canceling type microphone.",
+   "Auto disconnect to free line for next call.",
+   "Environment Protected."
   ],
   "keySpecs": [
    "30 W amplifier",
@@ -1334,12 +1393,12 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
     "Handset": "Standard handset, four feet stainless steel armour tube",
-    "Dimensions": "270 × 110 × 130 mm",
+    "Dimensions": "270 \u00d7 110 \u00d7 130 mm",
     "Weight": "1.2 kg",
     "Housing": "16 SWG powder-coated steel body",
     "Cradle": "Aluminium alloy with magnetic reed switch",
@@ -1348,7 +1407,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "IP 55"
    }
@@ -1376,7 +1435,8 @@
    "WMHS-IIC",
    "Desk Top PA Telephone"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART PA TELEPHONE INDOOR TYPE-MODEL-WMHS-II ID.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SMART PA TELEPHONE INDOOR TYPE-MODEL-WMHS-II ID.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_PA_telephone_indoor_type-MODEL-WMHS-II ID.php"
  },
  {
   "slug": "mcs-ip",
@@ -1387,7 +1447,7 @@
   "category": "IP / VoIP Telephones & Systems",
   "categorySlug": "ip-voip-telephones-systems",
   "cardLine": "VoIP PA master station for up to 24 IP PA telephones",
-  "intro": "Plant paging that rides on the fibre and Wi-Fi the plant already has. SMART IP PA telephones connect to the MCS-IP master station over Wi-Fi, Ethernet or optical fibre for individual, zone and all-call paging with private talkback. Wireless sets can even go on movable wagon-loader machines.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -1396,12 +1456,14 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "100% non-blocking VoIP master station, up to 24 phones",
-   "Individual, zone and all-call paging with talkback",
-   "Phones connect over Wi-Fi, CAT 5 Ethernet or optical fibre",
-   "Android app pages into the network",
-   "Amplifier and volume control in each field phone; no central amplifier",
-   "Patches into an existing EPABX or plant communication system"
+   "SMART INDUSTRIAL PA SYSTEM (MODEL MCS IP) Distributed Amplifier Design Concept INDUSTRIAL PA SYSTEM (MODEL WMHS IP) with unique features of MULTIPLE PAGE CHANNELS & PRIVATE INTERCOM CHANNELS on existing plant EPBX.",
+   "The first of its kind PA SYSTEM ON VOIP allows Individual location paging, zone paging & ALL call paging feature. Multiple private channels and special Mobile APP for making page call from ANDROID MOBILE PHONES using the VOIP wifi network.",
+   "SMART IP PA TELEPHONES connected to MCS-IP through Ethernet Cable / optic fiber cable/ wireless network.",
+   "The system uses WIFI SIGNAL OR ETHERNET CABLE (CAT 5 CABLE) from WIFI OR ETHERNET SWITCH to each IP PA TELEPHONE UNIT.",
+   "SMART PA TELEPHONE WMHS-IP is a Ethernet Ready Phone can be Connected with MCS-IP through Switch.",
+   "SMART PA TELEPHONE WMHS-WLM is WIFI Ready once registered to the wireless network of MCS-IP can make direct page calls and communicate like normal phone.",
+   "The optic fiber cables can be existing used for Cameras or laid across the plant having spare capacity.",
+   "Mobile APP for ANDROID PHONE for making page calls within the network"
   ],
   "keySpecs": [
    "24 phones",
@@ -1413,7 +1475,7 @@
     "Network": "Wi-Fi TX-RX (150 m shown in configuration 1) or CAT 5 / optical fibre cable",
     "Signalling protocol": "SIP",
     "Supported protocols": "SIP, MGCP, Jingle/XMPP, H.323, GR-303",
-    "Voice codecs": "G.711 (A-law & µ-law), G.719 (pass through), G.722, G.722.1, G.722.1 Annex C, G.726",
+    "Voice codecs": "G.711 (A-law & \u00b5-law), G.719 (pass through), G.722, G.722.1, G.722.1 Annex C, G.726",
     "Network port": "10/100 Mbps",
     "Field phones": "WMHS-IP, 220 V / 110 V AC",
     "Loudspeaker cable": "Above 1 sq mm, 2 core, ATC, PVC insulated, from IP telephone to speakers",
@@ -1460,7 +1522,8 @@
    "SMART INDUSTRIAL PA SYSTEM (MODEL MCS IP)",
    "WMHS-WLM"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/MCS-IP WMHS IP.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/MCS-IP WMHS IP.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_industial_TELEPHONE_MCS_IP.php"
  },
  {
   "slug": "wmhs-ip-pa-telephone",
@@ -1500,12 +1563,12 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
     "Handset": "Standard handset, four feet stainless steel armour tube",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16 SWG powder-coated steel body",
     "Cradle": "Aluminium alloy with magnetic reed switch",
@@ -1514,7 +1577,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "IP 65"
    },
@@ -1544,7 +1607,7 @@
    "Model code WMHS-IP is also used for the SIP VoIP phone. Rename one of the two"
   ],
   "legacyNames": [
-   "MODE –WMHS IP",
+   "MODE \u2013WMHS IP",
    "WMHS IP"
   ],
   "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/MCS-IP WMHS IP.pdf"
@@ -1583,9 +1646,9 @@
     "Network": "Wi-Fi TX-RX (configuration 1: more than 300 m) or Ethernet switch, CAT 6 / optical fibre; PoE supported up to 250 m (configuration 2)",
     "Signalling protocol": "SIP",
     "Supported protocols": "SIP, MGCP, Jingle/XMPP, H.323, GR-303",
-    "Voice codecs": "G.711 (A-law & µ-law), G.719 (pass through), G.722, G.722.1, G.722.1 Annex C, G.726",
+    "Voice codecs": "G.711 (A-law & \u00b5-law), G.719 (pass through), G.722, G.722.1, G.722.1 Annex C, G.726",
     "Network port": "10/100 Mbps",
-    "Field phones": "WMHS II IP – 220 V AC / 110 V AC / PoE",
+    "Field phones": "WMHS II IP \u2013 220 V AC / 110 V AC / PoE",
     "Loudspeaker cable": "Above 1 sq mm, 2 cores, ATC, PVC insulated"
    },
    "Operation": {
@@ -1660,12 +1723,12 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
     "Handset": "Standard handset, four feet stainless steel armour tube",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16 SWG powder-coated steel body",
     "Cradle": "Aluminium alloy with magnetic reed switch",
@@ -1674,7 +1737,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "IP 65"
    },
@@ -1717,7 +1780,7 @@
   "category": "IP / VoIP Telephones & Systems",
   "categorySlug": "ip-voip-telephones-systems",
   "cardLine": "Steel-cased SIP phone for any standard IP PABX; PoE version available",
-  "intro": "A SIP telephone in a vandal-resistant 16 SWG steel case, for plants that run an IP PABX. It comes in dial-keypad and non-dial versions, with a backlit graphical LCD, and a PoE-powered version (WMHS-IP-POE). A relay contact drives an external ringer or flasher.",
+  "intro": "",
   "idealFor": [
    "Process industries",
    "Warehouses",
@@ -1725,12 +1788,12 @@
    "Cement plants"
   ],
   "highlights": [
-   "Standard SIP: connects to any standard IP PABX",
-   "Dial-keypad and non-dial versions",
-   "PoE (IEEE 802.3af) on WMHS-IP-POE",
-   "132 × 48 backlit graphical LCD",
-   "Relay contact for an external ringer or flasher",
-   "Windows application for extension set-up"
+   "SIP phone can be connected to any standard IP PABX, available in dial keypad and non-dial versions",
+   "10/100 Mbps RJ 45 Ethernet port.",
+   "Universal Power Supply:- Input 100-220V AC. POE : - POE (Power over Ethernet) IEEE802.3af. (Model - WMHS-IP-POE).",
+   "Simple Installation/Simple Operation.",
+   "Windows application for extension configuration.",
+   "132 x 48 (2.95\u2019\u2019) backlit graphical LCD"
   ],
   "keySpecs": [
    "SIP",
@@ -1740,22 +1803,22 @@
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "Universal input 100–220 V AC; PoE IEEE802.3af (model WMHS-IP-POE)"
+    "Power supply": "Universal input 100\u2013220 V AC; PoE IEEE802.3af (model WMHS-IP-POE)"
    },
    "Acoustic": {
     "Microphone": "Noise reducing dynamic"
    },
    "Mechanical": {
-    "Display": "132 × 48 (2.95 in) backlit graphical LCD",
+    "Display": "132 \u00d7 48 (2.95 in) backlit graphical LCD",
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "16 SWG powder-coated steel body",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Handset material": "High impact ABS",
     "Mounting": "Vertical wall",
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Operating temperature": "-10 °C to +60 °C",
+    "Operating temperature": "-10 \u00b0C to +60 \u00b0C",
     "Humidity": "10 to 90% non-condensing",
     "IP rating": "IP 65"
    },
@@ -1802,7 +1865,8 @@
    "SIP VOIP PHONE MODEL (WMHS II IP)",
    "SIP Phone"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SIP PHONE WMHS IP CABLES & WIRELESS .pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/SIP PHONE WMHS IP CABLES & WIRELESS .pdf",
+  "descriptionSource": "https://cnwcom.in/SIP_VOIP_PHONE_MODEL_WMHS-IP.php"
  },
  {
   "slug": "mcs-ii",
@@ -1813,7 +1877,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Non-blocking PA exchange, 24 to 112 ports, amplifier in every phone",
-  "intro": "Plant-wide paging without a central amplifier rack. The 100% non-blocking MCS-II master control station links SMART PA telephones, each with its own 30 W amplifier, for individual, zone and all-call paging plus private intercom. Telephone-grade cable runs up to 2000 m to each location, and up to 4 EPABX trunk lines patch in outside calls.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -1822,12 +1886,14 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "24 ports, expandable to 112 in multiples of 16",
-   "Up to 12 zones of up to 12 PA telephones; all-call up to 64 ports",
-   "Loops up to 2000 m on 0.5 mm 2-core twisted telephone cable",
-   "Amplifier in each PA telephone: no high-power amplifier, no 19 in rack",
-   "Up to 4 operator consoles and up to 4 EPABX trunk lines",
-   "Expands without hardware change"
+   "MULTIPLE PAGE CHANNEL'S.",
+   "MULTIPLE PRIVATE INTERCOM CHANNEL\u2019S.",
+   "DIAL KEYPAD FOR SELECTIVE PAGING.",
+   "DISTRIBUTED AMPLIFIER DESIGN CONCEPT.",
+   "READY INTERFACING WITH PLANT EPBAX.",
+   "SOFTWARE PROGRAMMABLE ZONE AND ALL CALL FEATURE.",
+   "OPERATING VOLTAGE 220 V / 110 V AC.",
+   "DIRECT ACCESS SWITCH FOR VARIOUS ZONES AND ALL CALL FROM OC."
   ],
   "keySpecs": [
    "112 ports max",
@@ -1848,15 +1914,15 @@
     "Loudspeakers": "LSOD outdoor horn, LSIN indoor box speaker"
    },
    "Mechanical": {
-    "Dimensions": "320 × 380 × 200 mm",
+    "Dimensions": "320 \u00d7 380 \u00d7 200 mm",
     "Weight": "8.5 kg",
     "Housing": "16-gauge powder-coated steel body",
     "Mounting": "Vertical wall / desktop",
-    "Junction box": "JB-II – 16-gauge steel, integrated canopy, single PCB with surge protection, wall mount"
+    "Junction box": "JB-II \u2013 16-gauge steel, integrated canopy, single PCB with surge protection, wall mount"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C"
+    "Temperature": "0 to +60 \u00b0C"
    },
    "Connectivity": {
     "Loop length": "Long loop supported (up to 2000 m)",
@@ -1917,7 +1983,8 @@
    "MCS II",
    "catalogs for MCS II"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART DISTRIBUTED TYPE SYSTEM-MODEL-MCS II.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART DISTRIBUTED TYPE SYSTEM-MODEL-MCS II.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_distributed_type_system-MODEL-MCS II.php"
  },
  {
   "slug": "mini-mcs-ii",
@@ -1957,7 +2024,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C"
+    "Temperature": "0 to +60 \u00b0C"
    },
    "Operation": {
     "Ports": "Maximum 32"
@@ -1979,7 +2046,7 @@
   "metaDescription": "Compact industrial PA master station for up to 32 SMART PA telephones: single-zone and all-zone paging, two-way calls, works with the plant EPABX.",
   "needsClient": [
    "Is MINI MCS-II still offered? No datasheet exists",
-   "Dimensions printed are the PA telephone housing (360 × 160 × 180 mm); confirm. We omit them"
+   "Dimensions printed are the PA telephone housing (360 \u00d7 160 \u00d7 180 mm); confirm. We omit them"
   ],
   "legacyNames": [
    "MINI MCS II",
@@ -1996,7 +2063,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Central-amplifier PA exchange driving 12 loudspeaker zones on 100 V lines",
-  "intro": "For plants that want line-powered phones in the field and the amplifiers in one rack. The 100% non-blocking MCS-III links SMART industrial telephones with PAGE and TALKBACK buttons, and switches 250 W paging amplifiers onto up to 12 loudspeaker lines. Field posts need no power; the amplifiers stay off until someone pages.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -2005,12 +2072,14 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "24 telephone ports, expandable to 112",
-   "Up to 12 loudspeaker zones with direct zone buttons on the console",
-   "One-button all-page and talkback from any field telephone",
-   "100 V line loudspeakers for long runs; no pre-amplifiers",
-   "Field telephones run on line voltage: no power at the post",
-   "Up to 4 operator consoles; patches into the plant EPABX"
+   "MULTIPLE PRIVATE INTERCOM Channel\u2019s.",
+   "SINGLE LOUD SPEAKER PAGE CHANNEL.",
+   "MULTI CHANNEL SELECTIVE CALLING using dial keypad.",
+   "PAGE CALL from field stations can be possible",
+   "Long loop supported covering large distance.",
+   "Operates on 220 V AC/110 V AC",
+   "Field stations operate on line voltage require no additional power.",
+   "Ready for patching with plant exchange."
   ],
   "keySpecs": [
    "112 ports max",
@@ -2035,7 +2104,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C"
+    "Temperature": "0 to +60 \u00b0C"
    },
    "Connectivity": {
     "Dialling": "Tone",
@@ -2085,7 +2154,8 @@
    "MCS III",
    "catalogue-of-mcs-III"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/CENTRALISED AMPLIFIER BASED SYSTEM/SMART CENTRALISED AMPLIFIER BASED SYSTEM-MODEL- MCS III.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/CENTRALISED AMPLIFIER BASED SYSTEM/SMART CENTRALISED AMPLIFIER BASED SYSTEM-MODEL- MCS III.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_centralised_amplifier_based_system-MODEL- MCS III.php"
  },
  {
   "slug": "isas",
@@ -2096,7 +2166,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Pre-recorded and live safety announcements across the plant from one rack",
-  "intro": "Safety messages on a timer, or live, across the whole plant. ISAS is a central-amplifier PA and general alarm system: a desktop S-mic station plays pre-recorded messages once, repeats them at set intervals, or switches to live paging. The paging controller and 250 W amplifiers sit in one 19 in rack and drive weatherproof loudspeakers on 100 V lines.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -2105,11 +2175,15 @@
    "Power generation facilities"
   ],
   "highlights": [
-   "Three modes: play once, repeat at set intervals (60, 120, 180 min …), or live paging",
-   "Desktop S-mic station with LCD and direct message selection",
-   "250 W RMS amplifiers with short-circuit and overload protection",
-   "Paging controller and amplifiers in one 19 in rack",
-   "Weatherproof ABS loudspeakers with built-in line transformer"
+   "FOR PRE RECORDED AND LIVE MESSAGE BROADCAST",
+   "DESK TOP S-MIC STATION CONNECTIVITY.",
+   "OPERATES ON 220 V /110 AC SUPPLY.",
+   "RACK MOUNTED IN ARCHITECTURE.",
+   "TYPE: SOLID STATE.",
+   "SHORT CIRCUIT & OVER LOAD PROTECTION PROVIDED.",
+   "16 gauge steel enclosure.",
+   "TIMER SELECTIVITY FOR AUTO PLAY.",
+   "WEATHER PROOF INDUSTRIAL LOUDSPEAKER."
   ],
   "keySpecs": [
    "250 W per amplifier",
@@ -2122,7 +2196,7 @@
    },
    "Acoustic": {
     "Amplifier (EXA PA 250)": "250 W (RMS), 100 V audio line output, 300 W consumption, 220 / 110 V AC",
-    "Loudspeaker (LSOD)": "LSOD-XT, built-in LMT, 100 V line input, 300–3400 Hz, ABS, C clamp"
+    "Loudspeaker (LSOD)": "LSOD-XT, built-in LMT, 100 V line input, 300\u20133400 Hz, ABS, C clamp"
    },
    "Mechanical": {
     "Rack": "19 in central equipment rack (IEC 297 / DIN 41494), 600 mm depth",
@@ -2132,7 +2206,7 @@
     "Junction box": "ABS, wall mount, IP 55"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing"
    },
    "Connectivity": {
@@ -2164,7 +2238,7 @@
   "seoTitle": "ISAS Safety Announcement System (PAGA) | SMART",
   "metaDescription": "Industrial safety announcement (PAGA) system: pre-recorded and live messages from an S-mic station, 250 W rack amplifiers, 100 V line loudspeakers.",
   "needsClient": [
-   "Speakers per amplifier: 10 × 60 W (spec) vs 6 × 40 W (features). We omit the figure",
+   "Speakers per amplifier: 10 \u00d7 60 W (spec) vs 6 \u00d7 40 W (features). We omit the figure",
    "Desk station name: DTSM-ISAS or DTHS-ISAS?",
    "Enclosure: 18 SWG (datasheet) vs 16 gauge (web)"
   ],
@@ -2175,7 +2249,8 @@
    "DTSM-ISAS",
    "DTHS-ISAS"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/SAFETY ANNOUNCEMENT SYSTEM/SMART-INDUSTRIAL SAFTY ANNOUNCEMENT SYSTEM(model-ISAS).pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/SAFETY ANNOUNCEMENT SYSTEM/SMART-INDUSTRIAL SAFTY ANNOUNCEMENT SYSTEM(model-ISAS).pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_idustrial_safty_announcement-SYSTEM-model-ISAS.php"
  },
  {
   "slug": "wmhs-iiad",
@@ -2186,7 +2261,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Stand-alone addressable PA phones, up to 9 sets on one loop",
-  "intro": "Paging for a small area with no exchange at all. Up to nine WMHS-IIAD sets share one parallel loop: press 1 to 9 to page another set, then talk privately when it is picked up. A PANIC/ALL CALL button reaches every set at once, and because each set has its own 30 W amplifier, one fault does not silence the rest.",
+  "intro": "",
   "idealFor": [
    "Warehouses",
    "Construction sites",
@@ -2194,11 +2269,15 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "Up to 9 units on one parallel loop; no exchange needed",
-   "Keys 1–9 select the set to page; private on pick-up",
-   "PANIC/ALL CALL button pages every set",
-   "Own 30 W amplifier per set: one fault stays local",
-   "Extend by running the loop from the nearest set"
+   "AC Powered 110/220 VAC.",
+   "Built in amplifier, connected to external loudspeaker horn.",
+   "Waterproof non-tactile keypad.",
+   "Magnetic reed hook-switch.",
+   "16 gauge steel enclosure.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Noise-canceling type microphone.",
+   "Connected in Parallel Loop Using 2 core cable",
+   "Power source 220/110 VAC."
   ],
   "keySpecs": [
    "9 sets",
@@ -2216,12 +2295,12 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
     "Handset": "Standard handset, four feet stainless steel armour tube",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16 SWG powder-coated steel body",
     "Cradle": "Aluminium alloy with magnetic reed switch",
@@ -2230,7 +2309,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure"
    },
    "Connectivity": {
@@ -2269,7 +2348,8 @@
    "WEATHER PROOF INDUSTRIAL TELEPHONE MODEL-WMHS-IIAD",
    "IIAD"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PA TELEPHONE MODEL-WMHS-IIAD.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PA TELEPHONE MODEL-WMHS-IIAD.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_PA_telephone_model-WMHS-IIAD.php"
  },
  {
   "slug": "wmhs-i",
@@ -2280,7 +2360,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Page/private station; unlimited sets on one parallel loop, 30 W each",
-  "intro": "Loudspeaker paging and a private talk line in one wall unit, with no exchange. WMHS-I stations share a parallel loop, and each carries its own 30 W amplifier, so taking one out only silences its own speaker. Connect as many units as the loop needs.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Mines",
@@ -2289,11 +2369,12 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "Paging and private line in one unit",
-   "Unlimited units on one parallel loop",
-   "Own 30 W amplifier per station; one removed set silences only itself",
-   "Built-in short-circuit and overload protection",
-   "16-gauge steel enclosure with integrated canopy"
+   "SMART PAGE/PRIVATE SYSTEM is based on distributed amplifier Principle.",
+   "All stations are connected in parallel loop USING 5 CORE CABLE.",
+   "16-gauge steel enclosure.",
+   "Heavy industrial ABS handset & SS cord.",
+   "Noise canceling dynamic mic.",
+   "Magnetic reed hook-switch."
   ],
   "keySpecs": [
    "30 W amplifier",
@@ -2310,18 +2391,18 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16-gauge powder-coated steel body",
     "Mounting": "Vertical wall / panel"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "IP 65"
    },
@@ -2361,7 +2442,8 @@
    "PAGE PRIVATE TELEPHONE",
    "Page/Pravate"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PAGE PRIVATE TELEPHONE -MODEL-WMHS-I.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PAGE PRIVATE TELEPHONE -MODEL-WMHS-I.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_page_private_telephone_model-WMSH_I.php"
  },
  {
   "slug": "wmhf-i",
@@ -2372,7 +2454,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Hands-free page/private station with press-to-talk and internal speaker",
-  "intro": "The page/private station without a handset to break. Any WMHF-I pages all the others; the person who hears it presses talk on the nearest unit and answers privately. Each unit has a 30 W amplifier for its horn plus an internal speaker, and power can be tapped locally.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Mines",
@@ -2381,11 +2463,13 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "Hands-free: press to talk, release to listen",
-   "Page and private talkback in one unit",
-   "Unlimited units on one parallel loop",
-   "Own 30 W amplifier per unit, plus internal speaker",
-   "Non-speciality cable; power tapped locally"
+   "SMART PAGE/PRIVATE SYSTEM is based on distributed amplifier Principle.",
+   "Hands free communication.",
+   "Unlimited . Of Page/Private Unites Can Be Cannected In Parallal Loop.",
+   "16-gauge steel enclosure.",
+   "Internal amplifier for internal speaker on the DIAL.",
+   "PTT switch for press to talk and release to listen communication.",
+   "Noise canceling dynamic mic."
   ],
   "keySpecs": [
    "Hands-free PTT",
@@ -2403,20 +2487,20 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Internal amplifier": "0.5 W (RMS) (written '.500 Watts')",
-    "Internal speaker": "3 W, 8 Ω",
+    "Internal speaker": "3 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16-gauge powder-coated steel body",
     "Mounting": "Vertical wall / panel"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "Conforming to NEMA-4"
    },
@@ -2446,7 +2530,8 @@
    "PILPER PROOF PAGE PRIVATE TELEPHONE",
    "Unites Cannected In Parallal Loop"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PAGE PRIVATE TELEPHONE MODEL-WMHF-I.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PAGE PRIVATE TELEPHONE MODEL-WMHF-I.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_page_private_telephone_model-WMHF-I.php"
  },
  {
   "slug": "wmhf-i-3w",
@@ -2457,7 +2542,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Page/private station with page, talkback and release buttons",
-  "intro": "Page the whole loop with one button, answer on the nearest unit. Pressing PAGE on WMHF-I-3W puts every other set into paging mode; the person who responds presses TALKBACK for a full-duplex private line, and RELEASE ends it. Others can still page while that conversation goes on.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Steel plants",
@@ -2465,11 +2550,13 @@
    "Large and medium-scale industrial units"
   ],
   "highlights": [
-   "PAGE, TALKBACK and RELEASE buttons",
-   "Full-duplex private talkback",
-   "Others can page during a private call",
-   "Unlimited units on one parallel loop",
-   "Own 30 W amplifier per unit"
+   "SMART PAGE/PRIVATE SYSTEM is based on distributed amplifier Principle.",
+   "Hands free communication.",
+   "Page/Pravate Unites Can BE Connected In Parallel Loop.",
+   "16-gauge steel enclosure.",
+   "Internal amplifier for internal speaker on the DIAL.",
+   "PTT switch for press to talk and release to listen communication. ALL CALL FEATURE.",
+   "Noise canceling dynamic mic."
   ],
   "keySpecs": [
    "30 W amplifier",
@@ -2485,17 +2572,17 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω"
+    "Horn speaker": "60 W, 8 \u03a9"
    },
    "Mechanical": {
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16-gauge powder-coated steel body",
     "Mounting": "Vertical wall / panel"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "IP 65"
    },
@@ -2526,7 +2613,8 @@
    "WMHF-I 3W",
    "PAGEPRIVATE SYSTEM"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PAGEPRIVATE SYSTEM-MODEL-WMHF-I-3W.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PAGEPRIVATE SYSTEM-MODEL-WMHF-I-3W.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_pageprivate_system_ MODEL-WMHF-I-3W.php"
  },
  {
   "slug": "wmhs-iv",
@@ -2537,7 +2625,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Two-station pagephone pair: one speaks, the other horn announces",
-  "intro": "The simplest link between two points, with no exchange. Speak into set 1 and set 2 beeps and announces you on its loudspeaker; lift the handset on set 2 and both go private. Built for moderately harsh, wet, corrosive or noisy areas.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Mines",
@@ -2545,11 +2633,11 @@
    "Warehouses"
   ],
   "highlights": [
-   "Works as a pair (1+1); no exchange",
-   "Set 2 beeps, then announces set 1 on its loudspeaker",
-   "Private conversation when set 2 lifts its handset",
-   "30 W built-in amplifier for an external horn",
-   "Water-, dust- and weatherproof circuitry"
+   "AC Powered 110/220 VAC.",
+   "For communication between A PAIR OF units.",
+   "16-gauge steel enclosure.",
+   "Mechanically noise-canceling type microphone.",
+   "Environment protected."
   ],
   "keySpecs": [
    "1+1 pair",
@@ -2566,18 +2654,18 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16 SWG powder-coated steel body",
     "Mounting": "Vertical wall / panel"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "Conforming to NEMA-4"
    }
@@ -2602,7 +2690,8 @@
    "PILPER PROOF PAGE PHONE WITH HANDSET",
    "MODE-WMHS-IV"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PILPER PROOF PAGE PHONE WITH HANDSET-MODE-WMHS-IV.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PILPER PROOF PAGE PHONE WITH HANDSET-MODE-WMHS-IV.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_piper_proof_page_phone_with_handset-MODE-WMHS-IV.php"
  },
  {
   "slug": "wmhf-iv",
@@ -2613,7 +2702,7 @@
   "category": "Plant Communication (PA) Systems",
   "categorySlug": "plant-communication-pa-systems",
   "cardLine": "Hands-free pilfer-proof pagephone pair with press-to-talk buttons",
-  "intro": "The hands-free pagephone pair for posts where a handset would be damaged or taken. Press PTT on set 1 and the loudspeaker on set 2 relays the message; set 2 replies with its own PTT button. If set 2 does not answer, the pair resets on its own.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Mines",
@@ -2621,11 +2710,13 @@
    "Steel plants"
   ],
   "highlights": [
-   "Works as a pair (1+1)",
-   "Press to talk, release to listen",
-   "Auto reset if set 2 does not respond",
-   "30 W built-in amplifier for an external horn",
-   "Mechanically noise-cancelling microphone"
+   "Designed and developed for USE IN A PAIR.",
+   "AC Powered 110/220 VAC.",
+   "An internal speaker mouthpiece and PTT buttons are provided on the dial for communication between two units.",
+   "Hands free communication.",
+   "16-gauge steel enclosure.",
+   "Mechanically noise-canceling type microphone.",
+   "Environment protected."
   ],
   "keySpecs": [
    "1+1 pair",
@@ -2642,19 +2733,19 @@
    },
    "Acoustic": {
     "Amplifier": "30 W (RMS)",
-    "Horn speaker": "60 W, 8 Ω",
-    "Internal speaker": "3 W, 8 Ω",
+    "Horn speaker": "60 W, 8 \u03a9",
+    "Internal speaker": "3 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Housing": "16-gauge powder-coated steel body",
     "Mounting": "Vertical wall / panel"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure",
     "Protection": "Conforming to NEMA-4"
    }
@@ -2679,7 +2770,8 @@
    "PILPER PROOF PAGE PHONE",
    "PILPER PROOF PAGE HANDSFREE PHONE"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PILPER PROOF PAGE PHONE-MODEL-WMHF-IV.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/DISTRIBUTED AMPLIFIER SYSTEM/SMART PILPER PROOF PAGE PHONE-MODEL-WMHF-IV.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_pilper_proof_page_phone-MODEL-WMHF-IV.php"
  },
  {
   "slug": "oc-dths-i",
@@ -2721,7 +2813,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure"
    }
   },
@@ -2741,7 +2833,7 @@
   "metaDescription": "Operator console for the SMART page/private system: lift the handset to page anyone across the plant from the control room. Built-in 10 W amplifier.",
   "needsClient": [
    "Is OC-DTHS-I still offered? Web page only, no datasheet",
-   "Printed dimensions (320 × 380 × 200 mm) and weight (0.6 kg) do not match. We omit both"
+   "Printed dimensions (320 \u00d7 380 \u00d7 200 mm) and weight (0.6 kg) do not match. We omit both"
   ],
   "legacyNames": [
    "DTHS-I"
@@ -2784,8 +2876,8 @@
    },
    "Acoustic": {
     "Amplifier": "10 W (RMS)",
-    "Internal speaker": "3 W, 8 Ω",
-    "External box speaker (optional)": "10 W, 8 Ω",
+    "Internal speaker": "3 W, 8 \u03a9",
+    "External box speaker (optional)": "10 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
@@ -2793,7 +2885,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure"
    },
    "Connectivity": {
@@ -2820,7 +2912,7 @@
   "seoTitle": "OC-DTHS-II Operator Console for MCS-II | SMART",
   "metaDescription": "Desktop operator console for the SMART MCS-II: handset for private calls, keypad to dial any PA phone, direct ALL CALL and ZONE paging keys.",
   "needsClient": [
-   "Size and weight: 270 × 275 × 90 mm, 2 kg (web) vs 360 × 160 × 180 mm, 5 kg (catalogue). We omit both",
+   "Size and weight: 270 \u00d7 275 \u00d7 90 mm, 2 kg (web) vs 360 \u00d7 160 \u00d7 180 mm, 5 kg (catalogue). We omit both",
    "Gooseneck microphone version: separate model code?"
   ],
   "legacyNames": [
@@ -2839,19 +2931,21 @@
   "category": "Operator Consoles, Amplifiers & Loudspeakers",
   "categorySlug": "operator-consoles-amplifiers-loudspeakers",
   "cardLine": "Digital console for MCS-III with caller ID and 50-station phonebook",
-  "intro": "The control-room console for the MCS-III central-amplifier system. Page all zones or one zone from the handset or an S-mic, dial any field telephone, override with priority paging and take talkback. Caller ID, a 50-station phonebook and a hands-free speakerphone are built in.",
+  "intro": "",
   "idealFor": [
    "Control rooms",
    "MCS-III plant PA systems",
    "Power generation facilities"
   ],
   "highlights": [
-   "All-call and direct zone paging",
-   "Handset or S-mic (jack provided)",
-   "Priority page override and talkback switch",
-   "Caller ID and 50-station phonebook",
-   "Hands-free speakerphone; full duplex",
-   "Integrated alarm unit with key-lock switch and timer-based tones"
+   "AC Powered 110/220 VAC.",
+   "50 STATION Phonebook.",
+   "Ringer Indicator.",
+   "Phone line: 24 VOLTS (EPBAX)/50 VOLTS TELEPHONE LINE.",
+   "Hand Free Speaker Phone.",
+   "S-MIC jack.",
+   "Noise canceling electret microphone.",
+   "FULL DUPLEX COMMUNICATION"
   ],
   "keySpecs": [
    "Caller ID",
@@ -2871,7 +2965,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C"
+    "Temperature": "0 to +60 \u00b0C"
    },
    "Connectivity": {
     "Cable": "0.5 mm 2-pair telephone cable from MCS; 1.5 sq mm 3-core power cable"
@@ -2892,7 +2986,7 @@
   "seoTitle": "OC-DTHS-III Operator Console for MCS-III | SMART",
   "metaDescription": "Digital operator console for the SMART MCS-III: all-call and zone paging, priority override, talkback, caller ID, 50-station phonebook, speakerphone.",
   "needsClient": [
-   "Three physical specs for one model (ABS 230 × 180 × 90 mm, 1 kg vs steel 270 × 275 × 90 or 280 × 200 × 90 mm, 2 kg). We omit size, weight, housing and mounting",
+   "Three physical specs for one model (ABS 230 \u00d7 180 \u00d7 90 mm, 1 kg vs steel 270 \u00d7 275 \u00d7 90 or 280 \u00d7 200 \u00d7 90 mm, 2 kg). We omit size, weight, housing and mounting",
    "Zone keys: up to 8 or 12?"
   ],
   "legacyNames": [
@@ -2900,7 +2994,8 @@
    "DTHS III_OC",
    "PA TELEPHONE MODEL-DTHS-III-OPERATOR CONSOLE"
   ],
-  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/OC-DTHS-III.pdf"
+  "datasheet": "cnwcom/files/2.INDUSTRIAL TELEPHONES/OC-DTHS-III.pdf",
+  "descriptionSource": "https://cnwcom.in/Cnwcom-Smart_pa_telephone_model-DTHS III_OC.php"
  },
  {
   "slug": "oc-dths-v",
@@ -2938,8 +3033,8 @@
    },
    "Acoustic": {
     "Amplifier": "10 W (RMS)",
-    "Internal speaker": "3 W, 8 Ω",
-    "External box speaker (optional)": "10 W, 8 Ω",
+    "Internal speaker": "3 W, 8 \u03a9",
+    "External box speaker (optional)": "10 W, 8 \u03a9",
     "Microphone": "Noise cancelling dynamic"
    },
    "Mechanical": {
@@ -2949,7 +3044,7 @@
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Dust resistance": "Fully weatherproof enclosure"
    }
   },
@@ -3013,10 +3108,10 @@
    },
    "Mechanical": {
     "Housing": "16 SWG steel",
-    "Dimensions": "290 × 310 × 150 mm"
+    "Dimensions": "290 \u00d7 310 \u00d7 150 mm"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C (printed '-0 to +60 C')",
+    "Temperature": "0 to +60 \u00b0C (printed '-0 to +60 C')",
     "Humidity": "0 to 95% Rh non-condensing"
    },
    "Connectivity": {
@@ -3085,10 +3180,10 @@
    },
    "Mechanical": {
     "Housing": "16 SWG steel",
-    "Dimensions": "290 × 310 × 150 mm"
+    "Dimensions": "290 \u00d7 310 \u00d7 150 mm"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing"
    },
    "Connectivity": {
@@ -3160,12 +3255,12 @@
    },
    "Mechanical": {
     "Housing": "Steel, powder coated, aluminium dial",
-    "Dimensions": "480 × 110 × 180 mm",
+    "Dimensions": "480 \u00d7 110 \u00d7 180 mm",
     "Weight": "12 kg",
     "Mounting": "19 in rack (central amplifier rack)"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing"
    }
   },
@@ -3186,7 +3281,7 @@
   "seoTitle": "EXA PA 250 Paging Amplifier Module, 250 W | SMART",
   "metaDescription": "EXA PA 250 paging amplifier module: 250 W RMS onto a 100 V line, overload and short-circuit protection, for SMART MCS-III and ISAS central racks.",
   "needsClient": [
-   "Speakers per module: 10 × 60 W vs 6 × 40 W",
+   "Speakers per module: 10 \u00d7 60 W vs 6 \u00d7 40 W",
    "Fuse 5 A vs 1 A; housing 18 vs 16 SWG; rack vs wall mounting; 300 W vs 260 W draw. We print the conservative or common values"
   ],
   "legacyNames": [
@@ -3219,25 +3314,25 @@
    "LSOD-XT: built-in line transformer for 100 V lines"
   ],
   "keySpecs": [
-   "300–3400 Hz",
-   "8 Ω",
+   "300\u20133400 Hz",
+   "8 \u03a9",
    "0.8 kg"
   ],
   "specGroups": {
    "Acoustic": {
-    "Frequency response": "300–3400 Hz",
-    "Coil resistance": "6 Ω",
-    "Impedance": "8 Ω @ 1 kHz",
+    "Frequency response": "300\u20133400 Hz",
+    "Coil resistance": "6 \u03a9",
+    "Impedance": "8 \u03a9 @ 1 kHz",
     "Input (LSOD-XT)": "100 V audio line (built-in LMT)"
    },
    "Mechanical": {
     "Housing": "ABS",
-    "Dimensions": "240 × 170 × 250 mm",
+    "Dimensions": "240 \u00d7 170 \u00d7 250 mm",
     "Weight": "0.8 kg",
     "Mounting": "C clamp"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof, fully gasketted"
    }
@@ -3278,7 +3373,7 @@
   "category": "Operator Consoles, Amplifiers & Loudspeakers",
   "categorySlug": "operator-consoles-amplifiers-loudspeakers",
   "cardLine": "Metal indoor box speaker for control rooms and master stations",
-  "intro": "An indoor box speaker for SMART PA systems, fitted beside master calling stations and in control rooms. Metal body, L-clamp mounting, 8 Ω.",
+  "intro": "An indoor box speaker for SMART PA systems, fitted beside master calling stations and in control rooms. Metal body, L-clamp mounting, 8 \u03a9.",
   "idealFor": [
    "Indoor plant locations",
    "Control rooms",
@@ -3287,17 +3382,17 @@
   "highlights": [
    "Metal speaker box",
    "L-clamp mounting",
-   "8 Ω, 8 W RMS",
+   "8 \u03a9, 8 W RMS",
    "90 dB sound pressure level"
   ],
   "keySpecs": [
    "8 W RMS",
-   "8 Ω",
+   "8 \u03a9",
    "90 dB"
   ],
   "specGroups": {
    "Electrical": {
-    "Power": "8 Ω, 8 W RMS"
+    "Power": "8 \u03a9, 8 W RMS"
    },
    "Acoustic": {
     "Sound pressure level": "90 dB"
@@ -3321,7 +3416,7 @@
   ],
   "faq": [],
   "seoTitle": "LSIN Indoor Box Speaker | SMART",
-  "metaDescription": "LSIN indoor box speaker for SMART PA systems: metal body, L-clamp mounting, 8 Ω, 8 W RMS, 90 dB. For control rooms and master calling stations.",
+  "metaDescription": "LSIN indoor box speaker for SMART PA systems: metal body, L-clamp mounting, 8 \u03a9, 8 W RMS, 90 dB. For control rooms and master calling stations.",
   "needsClient": [
    "Rating: 8 W RMS (MCS-III) vs 10 W RMS (MCS-II). We print 8 W",
    "Dimensions and weight"
@@ -3340,18 +3435,19 @@
   "category": "Hotline Systems",
   "categorySlug": "hotline-systems",
   "cardLine": "Ring-down hotline for up to 4 desk phones on one pair",
-  "intro": "A direct line between the control room and the posts that matter, with no dialling. Lift any of up to four desktop phones and the others ring until someone answers. All four share a single pair of wires to one SMART controller, which has built-in battery backup and can sit anywhere on the line.",
+  "intro": "",
   "idealFor": [
    "Control room to field hotlines",
    "Industrial plants",
    "Desk-to-desk direct lines"
   ],
   "highlights": [
-   "Up to 4 desktop phones on a single pair of wires",
-   "Lift to ring: others ring until answered, then talk privately",
-   "Auto disconnect if the caller hangs up first",
-   "Controller can sit at any point on the line",
-   "Built-in continuous online UPS battery backup"
+   "Operates on 110/220 VAC.",
+   "Normal desktop type phone.",
+   "Long loop supported.",
+   "Built in battery backup.",
+   "Dustproof enclosure fully gasketted.",
+   "Standard mounting Vertical wall."
   ],
   "keySpecs": [
    "4 phones",
@@ -3396,7 +3492,8 @@
    "HT-1",
    "HOTLINE PHONE SYSTEM"
   ],
-  "datasheet": "cnwcom/files/4.HOTLINE PHONES/SMART HOTLINE SYSTEM WITH NORMAL PHONE-MODEL-HT-I.pdf"
+  "datasheet": "cnwcom/files/4.HOTLINE PHONES/SMART HOTLINE SYSTEM WITH NORMAL PHONE-MODEL-HT-I.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_hotline_system_with_normal_phone-MODEL-HT-I.php"
  },
  {
   "slug": "ht-a",
@@ -3407,18 +3504,19 @@
   "category": "Hotline Systems",
   "categorySlug": "hotline-systems",
   "cardLine": "Hotline where lifting one handset pages the other loudspeaker",
-  "intro": "A hotline that does not wait for a ring. Lift one handset and the other unit goes straight into paging mode on its loudspeaker; lift the paged handset and the loudspeaker cuts out for a private call. Controller and phones both carry online battery backup.",
+  "intro": "",
   "idealFor": [
    "Control room to field hotlines",
    "Industrial plants",
    "Posts up to 1 km apart"
   ],
   "highlights": [
-   "Lift to page the other unit over its loudspeaker",
-   "Private mode as soon as the paged handset is lifted",
-   "Long loop: up to 1 km of 2-core 0.5 sq mm cable",
-   "Online battery backup in controller and phones",
-   "220/110 V AC"
+   "Operates on 110/220 VAC.",
+   "Normal desktop type phone.",
+   "Addressable HOTLINE SYSTEM.",
+   "Support upto 16 Telephones.",
+   "Built in battery backup.",
+   "Standard mounting Vertical wall."
   ],
   "keySpecs": [
    "Page on lift",
@@ -3462,7 +3560,8 @@
    "HOTLINE TELEPHONE ADDRESSABLE",
    "HT A"
   ],
-  "datasheet": "cnwcom/files/4.HOTLINE PHONES/SMART HOTLINE TELEPHONE ADDRESSABLE-MODEL-HT-A.pdf"
+  "datasheet": "cnwcom/files/4.HOTLINE PHONES/SMART HOTLINE TELEPHONE ADDRESSABLE-MODEL-HT-A.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_hotline_telephone_addressable-MODEL-HT-A.php"
  },
  {
   "slug": "ht-ip",
@@ -3473,18 +3572,20 @@
   "category": "Hotline Systems",
   "categorySlug": "hotline-systems",
   "cardLine": "Point-to-point ring-down hotline over single-mode fibre between two sites",
-  "intro": "For hotlines that run too far for copper. Two desktop phones each connect on one pair to a SMART IP controller, and the controllers link over single-mode optical fibre. Lift either handset and the far end rings until answered; replace both handsets and the line resets.",
+  "intro": "",
   "idealFor": [
    "Control room to remote site hotlines",
    "Long-distance plant links",
    "Sites up to 10 km apart on fibre"
   ],
   "highlights": [
-   "Automatic ring-down: lift to ring the far end",
-   "Full-duplex conversation",
-   "Controllers linked by single-mode fibre, up to 10 km",
-   "Phones on non-critical telephone cable to each controller",
-   "Resets automatically when both handsets are replaced"
+   "Operates on 110/220 VAC.",
+   "Normal desktop type phone.",
+   "Fibre optic cable supported.",
+   "Both Unit Connected through Optical Fibre with SC TO SC MALE Connecter(range upto 10km).",
+   "Support upto two Telephones.",
+   "Dustproof enclosure fully gasketted.",
+   "Standard mounting Vertical wall."
   ],
   "keySpecs": [
    "Single-mode fibre",
@@ -3494,12 +3595,12 @@
   "specGroups": {
    "Electrical": {
     "Ring voltage": "70 Vrms at 20 Hz",
-    "FXS output impedance": "600 Ω",
+    "FXS output impedance": "600 \u03a9",
     "Power supply": "230 V AC"
    },
    "Acoustic": {
     "Audio bandwidth": "300 Hz to 3.4 kHz",
-    "Input range": "1.5 to -40 dBm (2/4-wire 600 Ω)",
+    "Input range": "1.5 to -40 dBm (2/4-wire 600 \u03a9)",
     "SNR": "32 to 36 dB"
    },
    "Environmental": {
@@ -3509,7 +3610,7 @@
     "Optical transmitter": "LED/ELED",
     "Optical receiver": "PIN diode",
     "Wavelength": "Tx/Rx 1310/1550 nm or 1550/1310 nm",
-    "Fibre type": "Single mode 8.3/125, 8.7/125, 9/125 or 10/125 µm",
+    "Fibre type": "Single mode 8.3/125, 8.7/125, 9/125 or 10/125 \u00b5m",
     "Distance": "Up to 10 km",
     "Phone connector": "RJ11 female"
    }
@@ -3543,7 +3644,8 @@
    "HT VOIP",
    "HOTLINE TELEPHONE SYSTEM MODEL HT-VOIP"
   ],
-  "datasheet": "cnwcom/files/4.HOTLINE PHONES/SMART HOTLINE SYSTEM-MODEL-HT-IP.pdf"
+  "datasheet": "cnwcom/files/4.HOTLINE PHONES/SMART HOTLINE SYSTEM-MODEL-HT-IP.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_hotline_telephone_system-model-HT-IP.php"
  },
  {
   "slug": "cr-iiipe",
@@ -3554,7 +3656,7 @@
   "category": "Clean Room Phones",
   "categorySlug": "clean-room-phones",
   "cardLine": "Flush-mount clean room phone with auto-dial key for any EPABX extension",
-  "intro": "For clean rooms and packing cubicles, where a phone must sit flush with the wall. CR-IIIPE connects directly to an extension of any EPABX and has one AUTO DIAL button, a 4 × 3 keypad and a built-in amplifier and ringer.",
+  "intro": "",
   "idealFor": [
    "Clean rooms",
    "Packing cubicles",
@@ -3563,11 +3665,16 @@
    "Chemical labs"
   ],
   "highlights": [
-   "Flush-mount, vandal-resistant design",
-   "Connects to an extension of any EPABX",
-   "One AUTO DIAL button and 4 × 3 keypad",
-   "Built-in ringer and 3 W amplifier with volume control",
-   "18 SWG steel body, powder coated"
+   "SMPS 85-220 V AC .",
+   "True Hands free operation.",
+   "Al alloy dial.",
+   "18 gauge rugged steel body.",
+   "IPA WASHABLE Polyester F150 front.",
+   "Encapsulated circuit boards impervious to water and condensation.",
+   "Single PCB design for plug n play operation.",
+   "Dialing method DTMF.",
+   "Enclosure Dust proof.",
+   "Standard mounting FLUSH/Wall mount."
   ],
   "keySpecs": [
    "Flush mount",
@@ -3578,10 +3685,10 @@
   "specGroups": {
    "Electrical": {
     "Power supply": "220/110 V AC",
-    "Ringer sensitivity": "40–100 V AC @ 16–25 Hz",
-    "Set impedance": "600 Ω nominal",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V AC @ 16\u201325 Hz",
+    "Set impedance": "600 \u03a9 nominal",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -3591,13 +3698,13 @@
    },
    "Mechanical": {
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "230 × 230 × 60 mm",
+    "Dimensions": "230 \u00d7 230 \u00d7 60 mm",
     "Weight": "1.8 kg",
     "Mounting": "Flush / wall mount",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof"
    },
@@ -3625,10 +3732,10 @@
    }
   ],
   "seoTitle": "CR-IIIPE Clean Room Phone, Polyester Dial | SMART",
-  "metaDescription": "Flush-mount clean room phone for any EPABX extension: one auto-dial button, 4 × 3 keypad, built-in ringer and amplifier. For pharma and labs.",
+  "metaDescription": "Flush-mount clean room phone for any EPABX extension: one auto-dial button, 4 \u00d7 3 keypad, built-in ringer and amplifier. For pharma and labs.",
   "needsClient": [
    "Dial plate: polyester (description) vs aluminium (spec table)? Confirm",
-   "Power: 220/110 V AC (datasheet) vs SMPS 85–220 V AC (web). We print 220/110 V AC",
+   "Power: 220/110 V AC (datasheet) vs SMPS 85\u2013220 V AC (web). We print 220/110 V AC",
    "Is there a white version (CR-IIIPE WHITE)?"
   ],
   "legacyNames": [
@@ -3636,7 +3743,8 @@
    "CR-IIIPE (WHITE)",
    "CR IIIPE"
   ],
-  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-IIIPE.pdf"
+  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-IIIPE.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_clean_room_phone-MODEL-CR-IIIPE.php"
  },
  {
   "slug": "cr-iiiad",
@@ -3647,7 +3755,7 @@
   "category": "Clean Room Phones",
   "categorySlug": "clean-room-phones",
   "cardLine": "Hands-free clean room phone that activates on a call, resets on busy",
-  "intro": "Hands-free from ring to reset. CR-IIIAD is truly hands-free: an incoming call is heard straight on the speaker, and the unit resets itself on busy tone. It mounts flush, with one programmable AUTO DIAL button and a 4 × 3 keypad.",
+  "intro": "",
   "idealFor": [
    "Clean rooms",
    "Drugs & pharma units",
@@ -3655,11 +3763,17 @@
    "Medical, biomedical and pharmaceutical units"
   ],
   "highlights": [
-   "True hands-free with automatic activation and deactivation",
-   "Resets on busy tone",
-   "Programmable AUTO DIAL button and 4 × 3 keypad",
-   "3 W amplifier with volume control",
-   "Flush-mount 18 SWG steel body"
+   "SMPS 85-220 V AC .",
+   "True Hands free operation.",
+   "Auto Activation, deactivation.",
+   "Al alloy dial.",
+   "18 gauge rugged steel body.",
+   "IPA WASHABLE Polyester F150 front.",
+   "Encapsulated circuit boards impervious to water and condensation.",
+   "Single PCB design for plug n play operation.",
+   "Dialing method DTMF.",
+   "Enclosure Dust proof.",
+   "Standard mounting FLUSH/Wall mount."
   ],
   "keySpecs": [
    "Hands-free",
@@ -3670,10 +3784,10 @@
   "specGroups": {
    "Electrical": {
     "Power supply": "220/110 V AC",
-    "Ringer sensitivity": "40–100 V AC @ 16–25 Hz",
-    "Set impedance": "600 Ω nominal",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V AC @ 16\u201325 Hz",
+    "Set impedance": "600 \u03a9 nominal",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -3683,13 +3797,13 @@
    },
    "Mechanical": {
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "230 × 230 × 60 mm",
+    "Dimensions": "230 \u00d7 230 \u00d7 60 mm",
     "Weight": "1.8 kg",
     "Mounting": "Flush / wall mount",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof"
    },
@@ -3712,17 +3826,18 @@
   ],
   "faq": [],
   "seoTitle": "CR-IIIAD Clean Room Phone, Auto Activation | SMART",
-  "metaDescription": "Hands-free clean room phone with automatic activation: calls play on the speaker, reset on busy tone. Flush mount, auto-dial key, 4 × 3 keypad.",
+  "metaDescription": "Hands-free clean room phone with automatic activation: calls play on the speaker, reset on busy tone. Flush mount, auto-dial key, 4 \u00d7 3 keypad.",
   "needsClient": [
    "Weight 1.8 kg (datasheet) vs 2.5 kg (manual); dial plate aluminium vs stainless steel. Which is current?",
-   "Power: 220/110 V AC vs SMPS 85–220 V AC (web)"
+   "Power: 220/110 V AC vs SMPS 85\u2013220 V AC (web)"
   ],
   "legacyNames": [
    "CR-III SS (AD)",
    "CRIII SS (AD)",
    "CR IIIAD"
   ],
-  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-IIIAD.pdf"
+  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-IIIAD.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_clean_room_phone-MODEL-CR-IIIAD.php"
  },
  {
   "slug": "cr-iii-ss",
@@ -3733,7 +3848,7 @@
   "category": "Clean Room Phones",
   "categorySlug": "clean-room-phones",
   "cardLine": "Full stainless steel clean room phone with SS 304 front and overlay",
-  "intro": "For pharma clean rooms cleaned with solvents. CR-III-SS has a full stainless steel body and an SS 304 front dial under a transparent, solvent-resistant overlay. It is hands-free, with programmable auto or manual activation, one AUTO DIAL button and a 4 × 3 keypad.",
+  "intro": "",
   "idealFor": [
    "Drugs & pharma units",
    "Biomedical plants",
@@ -3741,12 +3856,17 @@
    "Clean rooms"
   ],
   "highlights": [
-   "Full stainless steel housing; SS 304 front dial",
-   "Transparent overlay resistant to most solvents",
-   "Hands-free; programmable auto or manual activation",
-   "5 W amplifier, 75 dB speaker output at 1 m",
-   "One AUTO DIAL button and 4 × 3 keypad",
-   "Made in India"
+   "SMPS 85-220 V AC .",
+   "True Hands free operation.",
+   "Auto Activation, deactivation.",
+   "FRONT SS DIAL plate.",
+   "FULL FEATURED CLEAN ROOM PHONE with FULL STAINLESS STEEL body.",
+   "IPA WASHABLE Polyester F150 front.",
+   "Encapsulated circuit boards impervious to water and condensation.",
+   "Single PCB design for plug n play operation.",
+   "Dialing method DTMF.",
+   "Enclosure Dust proof.",
+   "Standard mounting FLUSH/Wall mount."
   ],
   "keySpecs": [
    "Full SS",
@@ -3757,10 +3877,10 @@
   "specGroups": {
    "Electrical": {
     "Power supply": "220/110 V AC",
-    "Ringer sensitivity": "40 to 100 V AC @ 16–25 Hz",
-    "Set impedance": "600 Ω nominal",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40 to 100 V AC @ 16\u201325 Hz",
+    "Set impedance": "600 \u03a9 nominal",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -3770,13 +3890,13 @@
    },
    "Mechanical": {
     "Housing": "Full SS body and dial",
-    "Dimensions": "Front dial 225 × 225 × 2 mm; back housing 195 × 195 × 40 mm",
+    "Dimensions": "Front dial 225 \u00d7 225 \u00d7 2 mm; back housing 195 \u00d7 195 \u00d7 40 mm",
     "Weight": "1.5 kg",
     "Mounting": "Flush / wall mount",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof"
    },
@@ -3799,13 +3919,13 @@
   "faq": [
    {
     "q": "Which cleaning agents should we avoid?",
-    "a": "Avoid concentrated minerals, caustic solution, high-pressure steam above 100 °C, alcohol benzyn and methylene chloride on the overlay."
+    "a": "Avoid concentrated minerals, caustic solution, high-pressure steam above 100 \u00b0C, alcohol benzyn and methylene chloride on the overlay."
    }
   ],
   "seoTitle": "CR-III-SS Clean Room Phone, Full Stainless Steel | SMART",
   "metaDescription": "Full stainless steel clean room phone with SS 304 front and solvent-resistant overlay. Hands-free, auto-dial key, flush mount, for pharma units.",
   "needsClient": [
-   "Power: 220/110 V AC (datasheet) vs SMPS 85–220 V AC (web). We print 220/110 V AC"
+   "Power: 220/110 V AC (datasheet) vs SMPS 85\u2013220 V AC (web). We print 220/110 V AC"
   ],
   "legacyNames": [
    "CR-IIISS",
@@ -3813,7 +3933,8 @@
    "CR-III CNW SS",
    "CR-III VL"
   ],
-  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/CR-III CNW SS.pdf"
+  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/CR-III CNW SS.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_clean_room_phone-MODEL-CR-IIISS.php"
  },
  {
   "slug": "cr-iii-ip",
@@ -3824,7 +3945,7 @@
   "category": "Clean Room Phones",
   "categorySlug": "clean-room-phones",
   "cardLine": "Flush-mount SIP clean room phone for an existing VoIP network",
-  "intro": "The CR-III clean room phone for plants on VoIP. CR-III-IP connects over RJ-45 to 10/100BaseT Ethernet, is SIP compatible, and keeps the flush mount, AUTO DIAL button and 4 × 3 keypad of the analogue models.",
+  "intro": "The CR-III clean room phone for plants on VoIP. CR-III-IP connects over RJ-45 to 10/100BaseT Ethernet, is SIP compatible, and keeps the flush mount, AUTO DIAL button and 4 \u00d7 3 keypad of the analogue models.",
   "idealFor": [
    "Clean rooms",
    "Packing cubicles",
@@ -3834,7 +3955,7 @@
   "highlights": [
    "Hands-free over an existing VoIP network",
    "SIP compatible; RJ-45 10/100BaseT Ethernet",
-   "One AUTO DIAL button and 4 × 3 keypad",
+   "One AUTO DIAL button and 4 \u00d7 3 keypad",
    "Built-in ringer and 3 W amplifier with volume control",
    "Front dial resistant to most solvents"
   ],
@@ -3855,13 +3976,13 @@
    },
    "Mechanical": {
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "230 × 230 × 60 mm",
+    "Dimensions": "230 \u00d7 230 \u00d7 60 mm",
     "Weight": "1.8 kg",
     "Mounting": "Flush / wall mount",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof"
    },
@@ -3885,7 +4006,7 @@
   ],
   "faq": [],
   "seoTitle": "CR-III-IP Clean Room VoIP Phone | SMART",
-  "metaDescription": "Flush-mount clean room VoIP phone: SIP compatible, RJ-45 Ethernet, hands-free, one auto-dial button and 4 × 3 keypad. For pharma and lab areas.",
+  "metaDescription": "Flush-mount clean room VoIP phone: SIP compatible, RJ-45 Ethernet, hands-free, one auto-dial button and 4 \u00d7 3 keypad. For pharma and lab areas.",
   "needsClient": [
    "Dial plate: polyester (description) vs aluminium (spec table)",
    "Datasheet lists an analogue ringer sensitivity for an IP phone; confirm"
@@ -3904,7 +4025,7 @@
   "category": "Clean Room Phones",
   "categorySlug": "clean-room-phones",
   "cardLine": "PoE-powered stainless steel SIP clean room phone, full-duplex hands-free",
-  "intro": "One cable for power and voice, in a full stainless steel body. CR-IP is SIP based, full-duplex and hands-free, and takes its power from PoE (IEEE 802.3af) over CAT-6. It suits clean rooms, packing and dispensing areas, labs and hospital locations.",
+  "intro": "",
   "idealFor": [
    "Clean rooms",
    "Sampling and dispensing areas",
@@ -3913,11 +4034,17 @@
    "Industrial locations"
   ],
   "highlights": [
-   "SIP RFC3261, full-duplex, true hands-free",
-   "PoE powered: IEEE 802.3af",
-   "RJ-45 CAT-6 or Wi-Fi",
-   "Full stainless steel body",
-   "Built-in amplifier"
+   "POE (Power over Ethernet) IEEE802.3af.",
+   "True Hands free operation.",
+   "True hands-free communication over existing VOIP network .",
+   "RJ-45 CAT-6 / WIFI Connection Provides Ethernet Communication/ wireless communication.",
+   "Full SS body.",
+   "IPA WASHABLE Polyester F150 front.",
+   "Encapsulated circuit boards impervious to water and condensation.",
+   "VOIP Design , SIP compatible",
+   "Enclosure Dust proof.",
+   "Standard Internet Protocol (IP) is used for voice Control and communications",
+   "Windows Application for Phone Configuration."
   ],
   "keySpecs": [
    "SIP",
@@ -3932,13 +4059,13 @@
     "Standby consumption": "< 7 W"
    },
    "Mechanical": {
-    "Dimensions": "225 × 230 × 40 mm",
+    "Dimensions": "225 \u00d7 230 \u00d7 40 mm",
     "Weight": "2 kg",
     "Housing": "Full SS body"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Enclosure": "Dust proof"
    },
    "Connectivity": {
@@ -3973,7 +4100,8 @@
    "CR IP",
    "CATLOUGE CLEAN ROOM PHONE"
   ],
-  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/CATLOUGE CLEAN ROOM PHONE(MODEL CR IP).pdf"
+  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/CATLOUGE CLEAN ROOM PHONE(MODEL CR IP).pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_clean_room_phone-MODEL-CR-III-IP.php"
  },
  {
   "slug": "gsm-ecb-box",
@@ -3984,7 +4112,7 @@
   "category": "Emergency Call Boxes",
   "categorySlug": "emergency-call-boxes",
   "cardLine": "Solar GSM emergency call box in steel for highways and stations",
-  "intro": "For highways, stations and docks where there is no cable to the control room. Press the single illuminated button and talk hands-free to the control room once the operator answers. GSM-ECB BOX works on any GSM SIM network, runs on solar power with battery backup, and reports its own health by SMS.",
+  "intro": "",
   "idealFor": [
    "Highway roadside phones",
    "Railway stations & railway lines",
@@ -3994,12 +4122,17 @@
    "Docks"
   ],
   "highlights": [
-   "One illuminated, vandal-proof stainless steel button to reach the control room",
-   "Hands-free: high-gain microphone, speaker and in-built amplifier",
-   "Any GSM SIM network: 850/900/1800/1900 MHz",
-   "Solar panel (12 V / 30 W) and battery (12 V / 7 Ah) options",
-   "Self-check SMS and door-open SMS",
-   "16 SWG steel housing, powder coated"
+   "Operating Voltage 12V dc.",
+   "GSM Frequency Network 850/900/1800/1900MHZ.",
+   "Vandal Proof Illuminated SS Button.",
+   "Solar panel with battery for uninterrupted operation.",
+   "Inbuilt amplifier with internal speaker & Mic.",
+   "Environment Protected.",
+   "Self check SMS feature.",
+   "Doors open SMS.",
+   "Battery health SMS",
+   "Fuse protection.",
+   "Standard mounting Vertical wall."
   ],
   "keySpecs": [
    "GSM quad-band",
@@ -4013,17 +4146,17 @@
     "Fuse": "2 Amp fast blow"
    },
    "Acoustic": {
-    "Audible frequency response": "150–3500 Hz"
+    "Audible frequency response": "150\u20133500 Hz"
    },
    "Mechanical": {
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "360 × 160 × 180 mm",
+    "Dimensions": "360 \u00d7 160 \u00d7 180 mm",
     "Weight": "5 kg",
     "Mounting": "Vertical wall",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof": "Fully gasketted enclosure",
     "Protection": "Conforming to NEMA-4"
@@ -4070,7 +4203,8 @@
    "SOS EMERGENCY CALL BOX",
    "EMERGENCY CALL BOX (MODEL ECB-GSM)"
   ],
-  "datasheet": "cnwcom/files/8.EMERGENCY CALL BOX/SMART EMERGENCY CALL BOX METAL HOUSING-MODEL-GSM-ECB BOX.pdf"
+  "datasheet": "cnwcom/files/8.EMERGENCY CALL BOX/SMART EMERGENCY CALL BOX METAL HOUSING-MODEL-GSM-ECB BOX.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-ecb-gsm-box.php"
  },
  {
   "slug": "ecb-gsm-cb",
@@ -4081,7 +4215,7 @@
   "category": "Emergency Call Boxes",
   "categorySlug": "emergency-call-boxes",
   "cardLine": "GSM emergency call box in ABS circuit box, one-button SOS",
-  "intro": "The GSM emergency call box electronics in an ABS circuit box. Press the illuminated button and talk hands-free to the control room over any GSM SIM network, with solar charging and battery backup. [[NEEDS CLIENT: real dimensions, weight and rating of the ABS box]]",
+  "intro": "",
   "idealFor": [
    "Highway roadside phones",
    "Railway stations & railway lines",
@@ -4089,11 +4223,17 @@
    "Taxi or bus stands"
   ],
   "highlights": [
-   "One illuminated, vandal-proof stainless steel button",
-   "Hands-free microphone, speaker and in-built amplifier",
-   "Any GSM SIM network",
-   "Solar and battery options",
-   "Self-check SMS and door-open SMS"
+   "Operating Voltage 12V dc.",
+   "GSM Frequency Network 850/900/1800/1900MHZ.",
+   "Vandal Proof Illuminated SS Button.",
+   "Solar panel with battery for uninterrupted operation.",
+   "Inbuilt amplifier with internal speaker & Mic.",
+   "Environment Protected.",
+   "Self check SMS feature.",
+   "Doors open SMS.",
+   "Battery health SMS",
+   "Fuse protection.",
+   "Standard mounting Vertical wall."
   ],
   "keySpecs": [
    "GSM quad-band",
@@ -4106,13 +4246,13 @@
     "Fuse": "2 Amp fast blow"
    },
    "Acoustic": {
-    "Audible frequency response": "150–3500 Hz"
+    "Audible frequency response": "150\u20133500 Hz"
    },
    "Mechanical": {
     "Mounting": "Vertical wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof": "Fully gasketted enclosure"
    },
@@ -4147,7 +4287,8 @@
    "ECB GSM CB",
    "EMERGENCY CALL BOX METAL TYPE MODEL-GSM-CB"
   ],
-  "datasheet": "cnwcom/files/8.EMERGENCY CALL BOX/SMART EMERGENCY CALL BOX ABS CIRCUIT BOX-MODEL- ECB-GSM-CB (2).pdf"
+  "datasheet": "cnwcom/files/8.EMERGENCY CALL BOX/SMART EMERGENCY CALL BOX ABS CIRCUIT BOX-MODEL- ECB-GSM-CB (2).pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart-ecb-gsm.php"
  },
  {
   "slug": "voip-ecb",
@@ -4183,16 +4324,16 @@
     "Power supply": "12 V DC in"
    },
    "Acoustic": {
-    "Audible frequency response": "150–3500 Hz"
+    "Audible frequency response": "150\u20133500 Hz"
    },
    "Mechanical": {
     "Housing": "ABS body",
-    "Dimensions": "160 × 250 × 90 mm",
+    "Dimensions": "160 \u00d7 250 \u00d7 90 mm",
     "Weight": "1.5 kg",
     "Mounting": "Vertical wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof, fully gasketted",
     "IP rating": "IP 65"
@@ -4240,7 +4381,7 @@
   "category": "Emergency Call Boxes",
   "categorySlug": "emergency-call-boxes",
   "cardLine": "Control-room rack that logs, records and monitors every call box",
-  "intro": "The control-room end of a SMART emergency call box network. A 19 in rack holds the call logger, voice logger, message logger and fixed cellular terminal, and front-office software shows each caller ID with its box location. Every call is recorded with time stamp and ECB ID, and every box is checked automatically.",
+  "intro": "",
   "idealFor": [
    "Highway control rooms",
    "Toll plazas",
@@ -4248,12 +4389,20 @@
    "Railway stations & railway lines"
   ],
   "highlights": [
-   "Call, voice and message loggers plus fixed cellular terminal in one 19 in rack",
-   "Caller ID with ECB location on screen",
-   "Up to 4 concurrent incoming calls",
-   "Every call recorded with time stamp and ECB ID; playback any time",
-   "Automatic connectivity check; battery-low and door-open messages",
-   "Reports of SMS, missed and received calls"
+   "The ECB-VOIP CENTRAL SERVER unit consists of 19\u201d RACK SYSTEM.",
+   "VOIP GATEWAY.",
+   "CALL RECORDER INPUT.",
+   "DESK TOP COMPUTER WITH OPERATOR CONSOLE SOFTWARE.",
+   "PRINTER.",
+   "DESK TOP TELEPHONES FOR OPERATOR.",
+   "GSM LINE INPUT.",
+   "FRONT OFFICE SOFTWARE.",
+   "CALLER ID WITH LOCATION DISPLAY ON COMPUTER.",
+   "Ability to manage multiple incoming calls (UPTO 4) from different ECBs concurrently.",
+   "Voice Recording of all calls with TIME STAMP AND ECB ID.",
+   "Facility to play back any recorded audio.",
+   "Automatic and periodic checking of connectivity of CS with all ECBs.",
+   "Reports/Logs (SMS, MISSED, RECEIVED WITH DATE / TIME STAMP)."
   ],
   "keySpecs": [
    "4 concurrent calls",
@@ -4265,17 +4414,17 @@
     "Power supply": "5 V DC through USB (voice & call logger); 230 V AC for message logger"
    },
    "Acoustic": {
-    "Audible frequency response": "150–3500 Hz"
+    "Audible frequency response": "150\u20133500 Hz"
    },
    "Mechanical": {
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "600 × 400 × 400 mm",
+    "Dimensions": "600 \u00d7 400 \u00d7 400 mm",
     "Weight": "12 kg",
     "Mounting": "Vertical wall",
     "Hardware": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof, fully gasketted"
    },
@@ -4314,7 +4463,8 @@
    "ECB SERVER RACK",
    "ECB-VOIP CENTRAL SERVER"
   ],
-  "datasheet": "cnwcom/files/8.EMERGENCY CALL BOX/SMART GSM ECB SERVER RACK.pdf"
+  "datasheet": "cnwcom/files/8.EMERGENCY CALL BOX/SMART GSM ECB SERVER RACK.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_gsm_ecb_service_rank.php"
  },
  {
   "slug": "htms",
@@ -4325,18 +4475,21 @@
   "category": "Emergency Call Boxes",
   "categorySlug": "emergency-call-boxes",
   "cardLine": "Windows software showing caller ID and location for each ECB call",
-  "intro": "Front-office software for the operator of an emergency call box network. HTMS pops up each incoming call with caller ID and ECB location, records it to the hard disk, shows live box status and produces dated call reports for printing or Excel.",
+  "intro": "",
   "idealFor": [
    "Highway emergency call box networks",
    "Toll plazas",
    "Control rooms"
   ],
   "highlights": [
-   "Pop-up for each incoming call with caller ID and location",
-   "Call recording to hard disk; playback any call",
-   "Live ECB status",
-   "Call audit, missed-call record and reports with date and time",
-   "Export to Excel or print"
+   "FRONT OFFICE SOFTWARE.",
+   "CALL RECORDING ON COMPUTER HARD DISK.",
+   "CALLER ID WITH LOCATION DISPLAY ON COMPUTER.",
+   "CALL DATA WITH DATE / TIME STAMP PRINTOUT.",
+   "MISSED CALL RECORD.",
+   "POPUPS FOR INCOMING CALL.",
+   "ECB LIVE STATUS.",
+   "FACILITY TO PLAY BACK ANY RECORDED AUDIO AS PER DATE / TIME"
   ],
   "keySpecs": [
    "Windows",
@@ -4375,7 +4528,8 @@
    "HTMS-ECB",
    "HIGHWAY TOLL MANAGEMENT SYSTEM-VOIP"
   ],
-  "datasheet": "cnwcom/files/HTMS-ECB.pdf"
+  "datasheet": "cnwcom/files/HTMS-ECB.pdf",
+  "descriptionSource": "https://cnwcom.in/ECB.php"
  },
  {
   "slug": "cas-hf",
@@ -4386,7 +4540,7 @@
   "category": "Crane Communication",
   "categorySlug": "crane-communication",
   "cardLine": "Walkie-talkie-based announcement unit for giant and high cranes",
-  "intro": "For giant and high cranes where cabling is impossible. CAS-HF connects your own VHF or UHF walkie-talkie to an amplifier, S-type microphone and PTT or foot-lever switch, sealed in a steel box with only the antenna outside. Every CAS-HF on the same channel hears the announcement.",
+  "intro": "",
   "idealFor": [
    "Giant & high cranes",
    "Cement plants",
@@ -4395,37 +4549,40 @@
    "Hydroelectric facilities"
   ],
   "highlights": [
-   "Uses any reputed make of VHF or UHF walkie-talkie",
-   "PTT or foot-lever switch for hands-free announcing",
-   "S-type microphone; inbuilt amplifier and 3 W speaker",
-   "Built-in battery backup; walkie-talkie needs no separate battery",
-   "Sealed, dustproof box with only the antenna outside"
+   "Working on 220/110 V AC.",
+   "S-Type Mic.",
+   "Inbuilt Amplifier.",
+   "FOOT LEVER PTT SWITCH FOR COMMUNICATION.",
+   "ABS Type Body.",
+   "Environment Protected.",
+   "Dust resistance fully gasketted enclosure.",
+   "Standard mounting Vertical wall / panel/ flush type."
   ],
   "keySpecs": [
    "VHF / UHF",
-   "85–265 V AC",
+   "85\u2013265 V AC",
    "3 kg with radio"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "85–265 V AC, SMPS",
+    "Power supply": "85\u2013265 V AC, SMPS",
     "Power consumption": "< 15 W",
     "Standby consumption": "< 2 W"
    },
    "Acoustic": {
     "Amplifier": "3 W RMS",
-    "Internal speaker": "3 W, 8 Ω",
+    "Internal speaker": "3 W, 8 \u03a9",
     "Microphone": "S-type microphone"
    },
    "Mechanical": {
-    "Dimensions": "220 × 220 × 80 mm",
+    "Dimensions": "220 \u00d7 220 \u00d7 80 mm",
     "Weight": "3 kg with walkie-talkie set",
     "Housing": "18-gauge steel, powder coated",
     "Mounting": "Vertical wall / panel / flush type"
    },
    "Environmental": {
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated",
-    "Temperature": "0 to +50 °C",
+    "Temperature": "0 to +50 \u00b0C",
     "Dust resistance": "Fully gasketted enclosure"
    },
    "Connectivity": {
@@ -4461,7 +4618,8 @@
    "crans annousment",
    "CRANE ANNOUNCEMENT SYSTEM"
   ],
-  "datasheet": "cnwcom/files/7.CRANE COMMUNICATION SYSTEM/SMART CRANE ANNOUNCEMENT SYSTEM-MODEL-CAS-HF.pdf"
+  "datasheet": "cnwcom/files/7.CRANE COMMUNICATION SYSTEM/SMART CRANE ANNOUNCEMENT SYSTEM-MODEL-CAS-HF.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-crans annousment-system-model-FWPA-HF.php"
  },
  {
   "slug": "ccs-hf",
@@ -4472,7 +4630,7 @@
   "category": "Crane Communication",
   "categorySlug": "crane-communication",
   "cardLine": "Talk link from the crane cabin to up to 5 crane points",
-  "intro": "A talk link between the crane cabin and the rest of the crane. The master unit in the cabin has a metal speaker, gooseneck microphone and foot PTT switch; up to 5 slave units on the crane each have a speaker, microphone, stainless steel PTT and a 60 W horn that announces incoming calls.",
+  "intro": "",
   "idealFor": [
    "Giant & high cranes",
    "Steel plants",
@@ -4480,11 +4638,15 @@
    "Power generation facilities"
   ],
   "highlights": [
-   "Cabin master to up to 5 locations on the crane",
-   "Foot PTT and gooseneck mic in the cabin",
-   "Slave units with 30 W amplifier and external horn",
-   "Semi-duplex: speakers mute while PTT is pressed",
-   "Non-speciality cable in a parallel loop"
+   "FOR COMMUNICATION BETWEEN THE CRANE OPERATOR AND THE VARIOUS LOCATIONS IN THE CRANE UPTO 5 MAX.",
+   "EXTERNAL METAL BODY SPEAKER 10 WATTS",
+   "GOOSENECK MIC MOUNTED ON THE CABINET",
+   "FOOT LEVER PTT SWITCH FOR COMMUNICATION.",
+   "WORKING ON 220/110 V AC.",
+   "18 GAUGE RUGGED CONSTRUCTION",
+   "SLEEK S TYPE GOOSE NECK MIC.",
+   "INTERNAL SPEAKER AND AMPLIFIER.",
+   "ENVIRONMENT PROTECTED."
   ],
   "keySpecs": [
    "5 slave points",
@@ -4493,28 +4655,28 @@
   ],
   "specGroups": {
    "Electrical": {
-    "Master – power consumption": "< 15 W",
-    "Master – standby": "< 5 W",
-    "Slave – power supply": "220/110 V AC",
-    "Slave – power consumption": "< 35 W",
+    "Master \u2013 power consumption": "< 15 W",
+    "Master \u2013 standby": "< 5 W",
+    "Slave \u2013 power supply": "220/110 V AC",
+    "Slave \u2013 power consumption": "< 35 W",
     "Insulation": "600 V for 3 min between power source & parallel line"
    },
    "Acoustic": {
-    "Master – amplifier": "20 W (RMS)",
-    "Master – speaker": "10 W",
-    "Slave – amplifier": "30 W (RMS)",
-    "Slave – horn speaker": "60 W, 8 Ω",
-    "Slave – internal speaker": "3 W, 8 Ω"
+    "Master \u2013 amplifier": "20 W (RMS)",
+    "Master \u2013 speaker": "10 W",
+    "Slave \u2013 amplifier": "30 W (RMS)",
+    "Slave \u2013 horn speaker": "60 W, 8 \u03a9",
+    "Slave \u2013 internal speaker": "3 W, 8 \u03a9"
    },
    "Mechanical": {
-    "Master – dimensions": "220 × 220 × 80 mm",
-    "Master – weight": "2 kg",
-    "Slave – dimensions": "360 × 160 × 180 mm",
-    "Slave – weight": "5 kg",
-    "Slave – construction": "16-gauge powder-coated steel"
+    "Master \u2013 dimensions": "220 \u00d7 220 \u00d7 80 mm",
+    "Master \u2013 weight": "2 kg",
+    "Slave \u2013 dimensions": "360 \u00d7 160 \u00d7 180 mm",
+    "Slave \u2013 weight": "5 kg",
+    "Slave \u2013 construction": "16-gauge powder-coated steel"
    },
    "Environmental": {
-    "Master – temperature": "0 to +50 °C",
+    "Master \u2013 temperature": "0 to +50 \u00b0C",
     "Moisture resistance": "0 to 95% humidity with PCB conformal coated"
    },
    "Connectivity": {
@@ -4546,7 +4708,8 @@
   "legacyNames": [
    "CRANE COMMUNICATION SYSTEM CATLOUGE"
   ],
-  "datasheet": "cnwcom/files/7.CRANE COMMUNICATION SYSTEM/SMART CRANE COMMUNICATION SYSTEM CATLOUGE-MODEL-CCS-HF.pdf"
+  "datasheet": "cnwcom/files/7.CRANE COMMUNICATION SYSTEM/SMART CRANE COMMUNICATION SYSTEM CATLOUGE-MODEL-CCS-HF.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-crane_communication_system_CATLOUGE-MODEL-CCS-HF.php"
  },
  {
   "slug": "eh",
@@ -4557,7 +4720,7 @@
   "category": "Hooters, Flashers & Loud Ringers",
   "categorySlug": "hooters-flashers-loud-ringers",
   "cardLine": "100 W electronic hooter with six siren tones driving two horns",
-  "intro": "An alarm for evacuation and warning signals. EH is a 100 W solid-state hooter with six different one-minute siren tones, driving two external 8 Ω horns from a grey ABS wall box. Activation is customised to your signal.",
+  "intro": "",
   "idealFor": [
    "Industrial alarm and evacuation signalling",
    "Cement plants",
@@ -4566,11 +4729,13 @@
    "Process industries"
   ],
   "highlights": [
-   "Solid-state 100 W RMS output",
-   "Six different siren tones, one minute each",
-   "Drives two external 8 Ω, 60 W horns",
-   "Internal volume control",
-   "Customised activation"
+   "Operating on 220/110 V AC.",
+   "Six Different Tone for 1 min.",
+   "Sound output is 140 dB @ 1 meter @ 100W",
+   "Customized Activation.",
+   "Internal Volume control Pot & 2 external loud speaker horns of 8 ohms",
+   "ABS body with IP 55/65 grade",
+   "Standard mounting Vertical/Horizontal wall."
   ],
   "keySpecs": [
    "100 W RMS",
@@ -4587,15 +4752,15 @@
    "Acoustic": {
     "Tone frequency range": "300 Hz to 1000 Hz",
     "Power output": "100 W (RMS)",
-    "Loudspeakers": "2 external horns, 8 Ω, 60 W"
+    "Loudspeakers": "2 external horns, 8 \u03a9, 60 W"
    },
    "Mechanical": {
     "Housing": "ABS, grey",
-    "Dimensions": "170 × 125 × 90 mm",
+    "Dimensions": "170 \u00d7 125 \u00d7 90 mm",
     "Mounting": "Vertical wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof, fully gasketted; IP 55"
    }
@@ -4615,7 +4780,7 @@
   ],
   "faq": [],
   "seoTitle": "EH Electronic Hooter | SMART",
-  "metaDescription": "Electronic hooter: 100 W solid-state output, six one-minute siren tones, drives two external 8 Ω horns. Grey ABS wall box, customised activation.",
+  "metaDescription": "Electronic hooter: 100 W solid-state output, six one-minute siren tones, drives two external 8 \u03a9 horns. Grey ABS wall box, customised activation.",
   "needsClient": [
    "Sound output \"140 dB @ 1 m @ 100 W\" is implausible (EH-FL gives 107 dB @ 30 W). We omit it",
    "Weight 0.85 kg for a 100 W unit; confirm. We omit it",
@@ -4625,7 +4790,8 @@
    "HOOTER",
    "Electronic Hooter EH"
   ],
-  "datasheet": "cnwcom/files/9.HOOTER/SMART ELECTRONIC HOOTER-MODEL-EH.pdf"
+  "datasheet": "cnwcom/files/9.HOOTER/SMART ELECTRONIC HOOTER-MODEL-EH.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_electronic_hooter-MODEL-EH.php"
  },
  {
   "slug": "eh-fl",
@@ -4636,7 +4802,7 @@
   "category": "Hooters, Flashers & Loud Ringers",
   "categorySlug": "hooters-flashers-loud-ringers",
   "cardLine": "30 W hooter with red LED flasher visible from 100 m",
-  "intro": "Sound and light together, for alarms that must be noticed across a noisy plant. EH-FL pairs a 30 W solid-state hooter, 107 dB at 1 m with a 40-second siren, with a red LED flasher that stays on while the hooter sounds and is visible from 100 m.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Mines",
@@ -4645,11 +4811,15 @@
    "Power generation facilities"
   ],
   "highlights": [
-   "30 W solid-state hooter, 107 dB at 1 m",
-   "40-second siren tone",
-   "Red non-motorised LED flasher, visible from 100 m",
-   "Drives two 8 Ω, 60 W horns; mount back-to-back for two directions",
-   "Military-grade connectors for speaker and power"
+   "Operating on 220/110 V AC (PREDEFINED)",
+   "Siren Tone for 40 sec @ 30 Watt",
+   "Sound output is 107 dB @ 1 meter.",
+   "Tone frequency range 300Hz to 1000Hz",
+   "Internal Volume control Pot & 2 external loud speaker horns of 8 ohms 60",
+   "ABS body with IP 55/65 grade",
+   "Military grade connectors for speaker output & power input.",
+   "Electronic Flasher visible from 100 meters range.",
+   "Standard mounting Vertical/Horizontal wall."
   ],
   "keySpecs": [
    "30 W RMS",
@@ -4678,7 +4848,7 @@
     "Mounting": "Vertical / horizontal wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof, fully gasketted; IP 55"
    }
@@ -4712,7 +4882,8 @@
    "ELECTRONIC HOOTER CUM FLASAHER",
    "Hooter cum Flasher"
   ],
-  "datasheet": "cnwcom/files/9.HOOTER/SMART ELECTRONIC HOOTER CUM FLASHER-MODEL-EH-FL.pdf"
+  "datasheet": "cnwcom/files/9.HOOTER/SMART ELECTRONIC HOOTER CUM FLASHER-MODEL-EH-FL.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_electronic_hooter_cum_flasaher-MODEL-EH-FL.php"
  },
  {
   "slug": "tr-iii",
@@ -4723,17 +4894,19 @@
   "category": "Hooters, Flashers & Loud Ringers",
   "categorySlug": "hooters-flashers-loud-ringers",
   "cardLine": "Telephone loud ringer so calls are heard over plant noise",
-  "intro": "In a noisy plant, calls get missed. TR-III connects to a SMART industrial telephone, any EPABX line or in parallel with any telephone, and sounds a siren through its loudspeaker when a call comes in, up to 107 dB at 1 m.",
+  "intro": "",
   "idealFor": [
    "Noisy plant areas",
    "Heavy, medium and small process industries",
    "Any EPABX telephone line"
   ],
   "highlights": [
-   "Works with SMART industrial telephones, any EPABX line or any telephone",
-   "Siren on incoming call, up to 107 dB at 1 m",
-   "Single-pair cable connection",
-   "IP 65 ABS housing"
+   "Operating on 220/110 V AC (PREDEFINED).",
+   "Telephone line input",
+   "Loud Ringer Tone @ 30 Watt.",
+   "Sound output is 107 dB @ 1 meter.",
+   "ABS body with IP 65 grade.",
+   "Standard mounting Vertical/Horizontal wall."
   ],
   "keySpecs": [
    "107 dB @ 1 m",
@@ -4747,17 +4920,17 @@
     "Fuse": "1 Amp 2AG fast blow"
    },
    "Acoustic": {
-    "Frequency response": "300–3400 Hz",
+    "Frequency response": "300\u20133400 Hz",
     "Ringer output": "107 dB @ 1 m"
    },
    "Mechanical": {
     "Housing": "IP65 ABS",
-    "Dimensions": "140 × 120 × 100 mm",
+    "Dimensions": "140 \u00d7 120 \u00d7 100 mm",
     "Weight": "1.3 kg",
     "Mounting": "Vertical wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof, fully gasketted",
     "Protection": "IP 65"
@@ -4795,7 +4968,8 @@
    "LOUD RINGER",
    "TELEPHONE LOUD RINGER"
   ],
-  "datasheet": "cnwcom/files/9.HOOTER/SMART HOOTER TELEPHONE LOUD RINGER-MODEL-TR-III.pdf"
+  "datasheet": "cnwcom/files/9.HOOTER/SMART HOOTER TELEPHONE LOUD RINGER-MODEL-TR-III.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-smart_hooter_telephone_loud_ringer-MODEL-TR-III.php"
  },
  {
   "slug": "fl-iii",
@@ -4806,18 +4980,20 @@
   "category": "Hooters, Flashers & Loud Ringers",
   "categorySlug": "hooters-flashers-loud-ringers",
   "cardLine": "LED flasher that shows an incoming call from up to 100 m",
-  "intro": "A visual ring for places where even a loud ringer is not enough. FL-III plugs into SMART industrial telephones, loud hearing phones and loud ringers, and flashes when a call comes in. It is visible from up to 100 m.",
+  "intro": "",
   "idealFor": [
    "Noisy plant areas",
    "Heavy, medium and small process industries",
    "SMART industrial and loud hearing phones"
   ],
   "highlights": [
-   "Flashes on incoming call",
-   "Visible from up to 100 m",
-   "Plugs into SMART phones and loud ringers",
-   "Single-pair cable connection",
-   "IP 65 dustproof, gasketted ABS housing"
+   "Connected with SMART INDUSTRIAL TELEPHONES, SMART LOUD HEARING PHONES, And SMART LOUDRINGER.",
+   "When a call is made to the telephone, the FLASHER unit activates and flashing of the led lamp is visible from a distance.",
+   "Operates on ac power by 220VAC.",
+   "Visible range 100 Mtrs.",
+   "Fuse protection 1 Amp 2AG fast blows.",
+   "ABS body.",
+   "Standard mounting Vertical/horizontal wall."
   ],
   "keySpecs": [
    "100 m visibility",
@@ -4835,12 +5011,12 @@
    },
    "Mechanical": {
     "Housing": "ABS",
-    "Dimensions": "140 × 120 × 100 mm",
+    "Dimensions": "140 \u00d7 120 \u00d7 100 mm",
     "Weight": "0.8 kg",
     "Mounting": "Vertical / horizontal wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "IP 65 dustproof, fully gasketted",
     "Protection": "IP65 / NEMA-4"
@@ -4870,7 +5046,8 @@
   "legacyNames": [
    "LED FLASHER"
   ],
-  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/FLASHER/SMART LED FLASHER-MODEL-FL-III.pdf"
+  "datasheet": "cnwcom/files/3.PLANT COMMUNICATION SYSTEM/FLASHER/SMART LED FLASHER-MODEL-FL-III.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-Smart_led_flasher-MODEL-FL-III.php"
  },
  {
   "slug": "va-1",
@@ -4881,18 +5058,21 @@
   "category": "Voice Alarms & Messagers",
   "categorySlug": "voice-alarms-messagers",
   "cardLine": "Relay-triggered voice alarm: siren, then your recorded message, until cleared",
-  "intro": "When a fault trips in your process, people should hear what it is, not just a siren. VA-1 is triggered by one potential-free relay contact and plays a siren followed by your recorded message, up to 60 seconds, over and over until the fault is cleared. A 30 W amplifier drives one SMART LSOD horn.",
+  "intro": "",
   "idealFor": [
    "Process-plant fault and warning alarms",
    "Heavy, medium and small process industries",
    "Systems with a potential-free fault contact"
   ],
   "highlights": [
-   "One pre-recorded message up to 60 s",
-   "Triggered by one potential-free relay contact",
-   "Siren before the message",
-   "Repeats until the fault is rectified",
-   "30 W amplifier with one SMART LSOD horn"
+   "OPERATING AT 110/220 VAC.",
+   "SINGLE CHANNEL MICRO CONTROLLER BASED UNIT.",
+   "1 PRERECORDED VOICE MESSAGES.",
+   "1 NON OHMIC RELAY CONTACT INPUT.",
+   "PRECEDING SIREN BEFORE MESSAGE.",
+   "TOTAL MESSAGE LENGTH OF 1 MIN MAX FOR EACH CHANNEL.",
+   "INTEGRATED AMPLIFIER OF 30W CONNECTED",
+   "ABS IP55/65 ENCLOSURE BOX."
   ],
   "keySpecs": [
    "60 s message",
@@ -4907,7 +5087,7 @@
    "Acoustic": {
     "Message length": "60 s max",
     "Amplifier": "30 W integrated",
-    "Loudspeaker": "1 × LSOD, 8 Ω, 60 W"
+    "Loudspeaker": "1 \u00d7 LSOD, 8 \u03a9, 60 W"
    },
    "Environmental": {
     "Enclosure": "ABS, IP 55"
@@ -4946,7 +5126,8 @@
    "SINGLE CHANNE",
    "VA"
   ],
-  "datasheet": "cnwcom/files/11.VOICE ALARAM/SMART VOICE ALARM SINGLE CHANNE-MODEL-VA-1.pdf"
+  "datasheet": "cnwcom/files/11.VOICE ALARAM/SMART VOICE ALARM SINGLE CHANNE-MODEL-VA-1.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-VOICE ALARM SINGLE CHANNE-MODEL-VA-1.php"
  },
  {
   "slug": "va-1fl",
@@ -4957,18 +5138,21 @@
   "category": "Voice Alarms & Messagers",
   "categorySlug": "voice-alarms-messagers",
   "cardLine": "Single-channel voice alarm with horn and FL-III LED flasher",
-  "intro": "VA-1 with a light. A relay contact starts a siren and your recorded message, up to 60 seconds, through a 30 W amplifier and SMART LSOD horn, and an FL-III LED flasher marks where the alarm is. It runs until the fault is cleared.",
+  "intro": "",
   "idealFor": [
    "Process-plant fault and warning alarms",
    "Heavy, medium and small process industries",
    "Systems with a potential-free fault contact"
   ],
   "highlights": [
-   "One pre-recorded message up to 60 s, preceded by a siren",
-   "Triggered by one potential-free relay contact",
-   "30 W amplifier with one SMART LSOD horn",
-   "FL-III LED flasher included",
-   "Add a SMART external amplifier for more speakers"
+   "OPERATING AT 110/220 VAC.",
+   "INTEGRATED POWER AMPLIFIER OF 30 W, CONNECTED WITH 1 SMART LOUD SPEAKER HORN 60 WATTS WITH ONE FLASHER UNIT.",
+   "SINGLE CHANNEL MICRO CONTROLLER BASED UNIT.",
+   "1 PRERECORDED VOICE MESSAGES.",
+   "1 NON OHMIC RELAY CONTACT INPUT.",
+   "PRECEDING SIREN BEFORE MESSAGE.",
+   "TOTAL MESSAGE LENGTH OF 1 MIN MAX FOR EACH CHANNEL.",
+   "ABS IP55/65 ENCLOSURE BOX."
   ],
   "keySpecs": [
    "60 s message",
@@ -4983,10 +5167,10 @@
    "Acoustic": {
     "Message length": "60 s max",
     "Amplifier": "30 W integrated",
-    "Loudspeaker": "1 × LSOD, 8 Ω, 60 W"
+    "Loudspeaker": "1 \u00d7 LSOD, 8 \u03a9, 60 W"
    },
    "Optical": {
-    "Flasher": "1 × FL-III"
+    "Flasher": "1 \u00d7 FL-III"
    },
    "Environmental": {
     "Enclosure": "ABS, IP 55"
@@ -5018,7 +5202,8 @@
   "legacyNames": [
    "VOICE ALARM SINGLE CHANNEL WITH FLASHER"
   ],
-  "datasheet": "cnwcom/files/11.VOICE ALARAM/SMART VOICE ALARM SINGLE CHANNEL WITH FLASHER-MODEL-VA-1FL.pdf"
+  "datasheet": "cnwcom/files/11.VOICE ALARAM/SMART VOICE ALARM SINGLE CHANNEL WITH FLASHER-MODEL-VA-1FL.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-VOICE ALARM SINGLE CHANNEL WITH FLASHER-MODEL-VA-1FL.php"
  },
  {
   "slug": "voice-alarm-units",
@@ -5029,22 +5214,25 @@
   "category": "Voice Alarms & Messagers",
   "categorySlug": "voice-alarms-messagers",
   "cardLine": "Voice annunciator with 1 to 32+ channels, one message per contact",
-  "intro": "One spoken message for each alarm point in your process. Each of 1 to 32+ channels holds a 7 or 20 second voice or siren message in non-volatile memory, starts on its own relay contact and plays until that contact opens. Use the internal amplifier, or feed a SMART external amplifier for large areas.",
+  "intro": "",
   "idealFor": [
    "Process-plant fault and warning alarms",
    "Heavy, medium and small process industries",
    "Multi-point alarm panels with relay contacts"
   ],
   "highlights": [
-   "1 to 32+ channels of voice or siren messages",
-   "7 or 20 s per channel, stored in non-volatile memory",
-   "One relay contact per message",
-   "Plays until the contact opens",
-   "Output jack for a high-power SMART external amplifier",
-   "Customised features on request"
+   "SMART VOICE ALARM SYSTEM is one to multi channel prerecorded module.",
+   "Operating Voltage 110/220 VAC.",
+   "1 TO 32+ channels of prerecorded voice or sirens.",
+   "Prerecorded massages are up to 7 or 20 Sec (Max).",
+   "Massages are stored in NON-VOLATILE memory.",
+   "Continuous playback till non ohmic contact of external relay is open.",
+   "Low/Moderate power integrated amplifier.",
+   "External output jack for high power external Amplifier.",
+   "Customized features can be met."
   ],
   "keySpecs": [
-   "1–32+ channels",
+   "1\u201332+ channels",
    "7 or 20 s",
    "16 SWG steel"
   ],
@@ -5087,7 +5275,8 @@
    "PREreorded voice alarm",
    "VOICE ALARM SYSTEM"
   ],
-  "datasheet": "cnwcom/files/11.VOICE ALARAM/SMART VOICE ALARM UNITS.pdf"
+  "datasheet": "cnwcom/files/11.VOICE ALARAM/SMART VOICE ALARM UNITS.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-VOICE ALARM UNITS.php"
  },
  {
   "slug": "vm-1",
@@ -5098,18 +5287,19 @@
   "category": "Voice Alarms & Messagers",
   "categorySlug": "voice-alarms-messagers",
   "cardLine": "Outdoor push-button message player in Hindi and English",
-  "intro": "A stand-alone outdoor message point. VM-1 stores messages electronically in Hindi and English, plays them at the press of two stainless steel switches, and has an external volume control. The aluminium housing is dust- and rain-proof.",
+  "intro": "",
   "idealFor": [
    "Safety parks",
    "Outdoor public information points",
    "Safety induction messages"
   ],
   "highlights": [
-   "Messages stored in Hindi and English",
-   "Two stainless steel activation switches",
-   "External volume control",
-   "Aluminium housing, dust- and rain-proof",
-   "Stand-alone: no system needed"
+   "OPERATING AT 110/220 VAC.",
+   "The message is stored electronically in hindi and English.",
+   "External volume control.",
+   "Two Stainless Steel switch are provided for activation .",
+   "Enclosure Aluminum with fully dust and rain proof housing.",
+   "Use in Safety Park."
   ],
   "keySpecs": [
    "Hindi + English",
@@ -5123,17 +5313,17 @@
     "Fuse": "2 Amp 2AG fast blow"
    },
    "Acoustic": {
-    "Frequency response": "300–3400 Hz",
+    "Frequency response": "300\u20133400 Hz",
     "Output": "3 W max"
    },
    "Mechanical": {
     "Housing": "Aluminium",
-    "Dimensions": "280 × 250 × 100 mm",
+    "Dimensions": "280 \u00d7 250 \u00d7 100 mm",
     "Weight": "2.5 kg",
     "Mounting": "Vertical wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dustproof, fully gasketted",
     "IP rating": "IP 65"
@@ -5166,7 +5356,8 @@
    "VOICE MESSAGER",
    "VOICEMESSAGER"
   ],
-  "datasheet": "cnwcom/files/11.VOICE ALARAM/VOICEMESSAGER-VM-1.pdf"
+  "datasheet": "cnwcom/files/11.VOICE ALARAM/VOICEMESSAGER-VM-1.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-SMART_VOICE_MESSAGER_MODEL_VM-1.php"
  },
  {
   "slug": "la-1",
@@ -5177,18 +5368,17 @@
   "category": "Lift Alarm",
   "categorySlug": "lift-alarm",
   "cardLine": "Recorded \"Please close the door\" reminder for lifts left open",
-  "intro": "For lift doors left open. LA-1 is a recordable voice module that keeps playing a message such as \"Please close the door\", in English, Hindi or Marathi, for as long as its switch stays closed.",
+  "intro": "",
   "idealFor": [
    "Lifts in industrial buildings",
    "Lifts in commercial buildings",
    "Lift doors left open"
   ],
   "highlights": [
-   "Single-channel recordable module with built-in amplifier",
-   "Up to 40 s of recording",
-   "English, Hindi and Marathi",
-   "Plays while the switch is closed",
-   "220 V AC"
+   "40 Sec Voice Recording max.",
+   "English,Hindi,Marathi Languages voice.(\"PLEASE CLOSE THE DOOR\").",
+   "Operating on 220v AC.",
+   "Switch for Activation of Message."
   ],
   "keySpecs": [
    "40 s recording",
@@ -5206,12 +5396,12 @@
    },
    "Mechanical": {
     "Housing": "16 SWG steel, powder coated",
-    "Dimensions": "236 × 140 × 50 mm",
+    "Dimensions": "236 \u00d7 140 \u00d7 50 mm",
     "Weight": "0.8 kg",
     "Mounting": "Horizontal wall"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing"
    }
   },
@@ -5240,7 +5430,8 @@
    "INDUSTRIA LLIFT ALARM",
    "LIFT ALARM SYSTEM MODEL LA-1"
   ],
-  "datasheet": "cnwcom/files/10.LIFT ALARM SYSTEM/SMART INDUSTRIA LLIFT  ALARM.pdf"
+  "datasheet": "cnwcom/files/10.LIFT ALARM SYSTEM/SMART INDUSTRIA LLIFT  ALARM.pdf",
+  "descriptionSource": "https://cnwcom.in/LIFT_ALARM.php"
  },
  {
   "slug": "bc-l01",
@@ -5251,7 +5442,7 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Bag counter cum totaliser with three displays for truck and wagon loading",
-  "intro": "Every bag that goes onto a truck or wagon, counted. BC-L01 puts a durable sensing head on the spiral chute, conveyor or loader and shows running count, totaliser and set count on three displays. At the set count its relay contacts can sound an alarm or stop the conveyor.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
@@ -5259,34 +5450,38 @@
    "Sugar industries"
   ],
   "highlights": [
-   "Three displays: 4 in count, 2.3 in 7-digit totaliser, 1 in set count",
-   "Single, continuous and batch counting",
-   "Pre-alarm for the last 10 counts",
-   "Relay contacts to sound alarms or stop the conveyor or loader",
-   "Count saved through power cuts",
-   "Last 40 counts backed up"
+   "Bag counters for CEMENT INDUSTRIES, RICE MILL, and SUGAR INDUSTRIES etc.",
+   "Precise counting, high speed, durable & Intelligent to identify continuous.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 110-220 V AC SMPS based power supply unit.",
+   "Pre defined 12 count programs.",
+   "Pre alarm",
+   "External ACCESSORY relay contacts.",
+   "Power down count saving.",
+   "Computer connectivity with operating software;-windows based .",
+   "Weatherproof design for dusty and rough industrial atmospheres."
   ],
   "keySpecs": [
    "3 displays",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "3 W",
    "2.8 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "3 W"
    },
    "Mechanical": {
     "Display": "Counter 0-9999; totaliser 0-9999999; set/reset 0-9999",
-    "Keypad": "4 × 4: P (program), CR, TR, E, B1 & B2 (last 40 backups)",
+    "Keypad": "4 \u00d7 4: P (program), CR, TR, E, B1 & B2 (last 40 backups)",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "570 × 300 × 120 mm",
+    "Dimensions": "570 \u00d7 300 \u00d7 120 mm",
     "Weight": "2.8 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -5326,7 +5521,7 @@
   "seoTitle": "BC-L01 Bag Counter cum Totaliser | SMART",
   "metaDescription": "Bag counter cum totaliser for truck and wagon loading: sensing head on chute or loader, three displays, batch counts, pre-alarm and conveyor stop.",
   "needsClient": [
-   "Two BC-L01 datasheets differ (110–220 V vs 85–240 V; 4 × 4 vs 2 × 3 keypad; 40 backups vs 12 programs). We print the standard version",
+   "Two BC-L01 datasheets differ (110\u2013220 V vs 85\u2013240 V; 4 \u00d7 4 vs 2 \u00d7 3 keypad; 40 backups vs 12 programs). We print the standard version",
    "Sensor: load cell or generic sensing head?"
   ],
   "legacyNames": [
@@ -5335,7 +5530,8 @@
    "BC-L01-WEIGH LOG",
    "Bag Counter cum Totalizer"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/SMART BAG COUNTER-MODEL BC-L01.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/SMART BAG COUNTER-MODEL BC-L01.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-bag-counter-amp-totaliser-unit-111.php"
  },
  {
   "slug": "bc-l02",
@@ -5346,41 +5542,46 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Bag counter with 5-digit 4 in display and 7-digit totaliser",
-  "intro": "A bag counter with room for big batches. BC-L02 counts to 99,999 on a 5-digit 4 in display and keeps a 7-digit totaliser beside it. The sensing head fits the chute, conveyor, packer idler or loader.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
    "Loading conveyors, spiral chutes and loaders"
   ],
   "highlights": [
-   "5-digit 4 in count display (0–99,999)",
-   "7-digit 2.3 in totaliser",
-   "Pre-defined count programs and batch counting",
-   "Pre-alarm for the last 10 counts",
-   "Relay contacts for alarms or conveyor stop",
-   "Count saved through power cuts"
+   "Precise counting, high speed, durable & Intelligent to identify continuous bags.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 110-220 V AC SMPS based power supply unit.",
+   "Pre defined 50 count programs.",
+   "Pre alarm",
+   "External ACCESSORY relay contacts.",
+   "Power down count saving",
+   "Computer connectivity with operating software;-windows based .",
+   "Weatherproof design for dusty and rough Industrial Atmosphere.",
+   "Standard mounting WALL MOUNTING.",
+   "Elegant in Appearance,rugged and firm in Construction."
   ],
   "keySpecs": [
    "5-digit 4 in",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "3 W",
    "2.8 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "3 W"
    },
    "Mechanical": {
     "Display": "Counter & set/reset 0-99999; totaliser 0-9999999",
-    "Keypad": "4 × 4: P (program), CR, TR, E",
+    "Keypad": "4 \u00d7 4: P (program), CR, TR, E",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "570 × 300 × 120 mm",
+    "Dimensions": "570 \u00d7 300 \u00d7 120 mm",
     "Weight": "2.8 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -5421,7 +5622,8 @@
    "BC-L02_1",
    "Bag Counter cum Totalizer BC L02"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/SMART BAG COUNTER-MODEL BC-L02.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/SMART BAG COUNTER-MODEL BC-L02.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-bag-counter-amp-totaliser-unit(MODEL BC-L02).php"
  },
  {
   "slug": "bc-l03",
@@ -5432,44 +5634,49 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Non-contact sensing bag counter that sees clear and transparent bags",
-  "intro": "For lines where optical sensors miss clear or transparent bags. BC-L03 uses a non-contact sensing head, sold as ultrasonic, that detects transparent material and compensates for air temperature. It has three displays and 12 pre-defined count programs.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
    "Loading conveyors, spiral chutes and loaders"
   ],
   "highlights": [
-   "Non-contact sensing head; detects clear and transparent bags",
-   "Compensates for air temperature",
-   "Sensor in ABS enclosure rated IP 67 / NEMA 6P",
-   "12 pre-defined count programs",
-   "Three displays: 4 in count, 2.3 in totaliser, 1 in set",
-   "Long-loop repeater stations for a remote PC"
+   "Precise counting, high speed, durable & Intelligent to identify continuous bags.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 85-220 V AC SMPS based power supply unit.",
+   "ULTRASONIC Sensing head attachment.",
+   "Pre defined 12 count programs.",
+   "Pre alarm",
+   "External ACCESSORY relay contacts.",
+   "Power down count saving",
+   "Computer connectivity with operating software;-windows based .",
+   "Enclosure Dust proof type.",
+   "Standard mounting WALL MOUNTING."
   ],
   "keySpecs": [
    "Non-contact sensor",
-   "85–220 V AC",
+   "85\u2013220 V AC",
    "12 programs",
    "2.8 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "85–220 V AC, SMPS",
+    "Power supply": "85\u2013220 V AC, SMPS",
     "Power consumption": "3 W",
     "Sensor supply": "10 to 30 V DC"
    },
    "Mechanical": {
     "Display": "Counter 0-9999; totaliser 0-9999999; set/reset 0-9999",
-    "Keypad": "2 × 3: menu, +, -, CR, TR, enter",
+    "Keypad": "2 \u00d7 3: menu, +, -, CR, TR, enter",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "570 × 300 × 120 mm",
+    "Dimensions": "570 \u00d7 300 \u00d7 120 mm",
     "Weight": "2.8 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Sensor operating range": "-20 °C to 60 °C",
+    "Sensor operating range": "-20 \u00b0C to 60 \u00b0C",
     "Sensor enclosure": "ABS, IP 67 / NEMA 6P",
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -5512,7 +5719,8 @@
    "Ultrasonic bag counter",
    "WEIGH LOG BC-L03"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER CUM TOTALIZER UNIT (MODEL BC-L03)ULTRASONIC.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER CUM TOTALIZER UNIT (MODEL BC-L03)ULTRASONIC.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-bag_counter_cum_totalizer_UNIT (MODEL BC-L03)ULTRASONIC.php"
  },
  {
   "slug": "bc-l-03",
@@ -5523,40 +5731,46 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Bag counter with 3-line LED display showing truck or wagon number",
-  "intro": "A counter the loading crew and the dispatch office can both read. BC-L-03 shows a 6-digit 3.5 in running count, a 10-digit line for the totaliser or the truck or wagon number, and the set count. It recalls the last 50 batches and is Ethernet ready.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
    "Loading conveyors, spiral chutes and loaders"
   ],
   "highlights": [
-   "3-line red LED: 6-digit 3.5 in count, 10-digit line, 4-digit set",
-   "Second line shows total count or truck/wagon number (A–Z, 0–9)",
-   "Recalls the last 50 batch counts",
-   "Ethernet ready; wireless optional",
-   "Pre-alarm and relay contacts for conveyor stop"
+   "Precise counting, high speed, durable & Intelligent to identify continuous bags continuous bags.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "\uf0a7 Operating on 110 -220 V AC SMPS based power supply unit.",
+   "Pre alarm ( last 10 counts to go )",
+   "Wireless connectivity",
+   "External ACCESSORY relay contacts",
+   "Power down count saving",
+   "6 digit LED 6 x 3.5\u201d Count display.",
+   "On reaching the set count value, counter can be reset automatically or manually",
+   "4 digit LED 4 x 1.5\u201d set / preset count display.",
+   "Weatherproof design for dusty and rough industrial atmospheres."
   ],
   "keySpecs": [
    "3-line LED",
    "Truck / wagon no.",
    "Ethernet ready",
-   "110–220 V AC"
+   "110\u2013220 V AC"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "10 W"
    },
    "Mechanical": {
     "Display": "Counter 0-999999; set/reset 0-9999",
-    "Keypad": "4 × 3: 0-9, CR (counter reset), TR (totaliser reset), enter",
+    "Keypad": "4 \u00d7 3: 0-9, CR (counter reset), TR (totaliser reset), enter",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "770 × 255 × 160 mm",
+    "Dimensions": "770 \u00d7 255 \u00d7 160 mm",
     "Weight": "3 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -5598,7 +5812,8 @@
    "BC L 03",
    "BC-L-03 VOIZLINK"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER BC L  03 CABLES AND WIRELESS CO.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER BC L  03 CABLES AND WIRELESS CO.pdf",
+  "descriptionSource": "https://cnwcom.in/BAGCOUNTER_MODEL_BC-L-03.php"
  },
  {
   "slug": "bc-l03-m",
@@ -5609,40 +5824,46 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "2-line LED bag counter with real-time clock, Ethernet ready",
-  "intro": "A compact two-line counter with a real-time clock. BC-L03-M shows a 4-digit 3.5 in running count, and its second line swaps between a 6-digit totaliser and the target count. Ethernet-ready output is built in.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
    "Loading conveyors, spiral chutes and loaders"
   ],
   "highlights": [
-   "2-line red LED: 4-digit 3.5 in count; 6-digit totaliser or set count",
-   "Real-time clock",
-   "Ethernet ready; wireless optional",
-   "Pre-alarm and relay contacts for conveyor stop",
-   "Long-loop repeater stations for a remote PC"
+   "Precise counting, high speed, durable & Intelligent to identify continuous bags continuous bags.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 110 -220 V AC SMPS based power supply unit.",
+   "Pre alarm ( last 10 counts to go )",
+   "Wireless connectivity",
+   "External ACCESSORY relay contacts",
+   "Power down count saving",
+   "4 digit LED 4 x 3.5\u201d Count display.",
+   "6 digit LED 6 x 1.5\u201d Totaliser or 4 digit 4 x 1.5\u201d set / reset count display",
+   "long loop supported repeater stations operating on 85-220 V AC suitable for remote located standalone pc",
+   "Weatherproof design for dusty and rough industrial atmospheres."
   ],
   "keySpecs": [
    "2-line LED",
    "RTC",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "2.2 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "5 W"
    },
    "Mechanical": {
     "Display": "Counter 0-9999",
-    "Keypad": "3 × 4: 0-9, *, #",
+    "Keypad": "3 \u00d7 4: 0-9, *, #",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "536 × 234 × 140 mm",
+    "Dimensions": "536 \u00d7 234 \u00d7 140 mm",
     "Weight": "2.2 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -5671,14 +5892,15 @@
   "seoTitle": "BC-L03-M Bag Counter with RTC | SMART",
   "metaDescription": "Bag counter with 2-line LED display and real-time clock: 3.5 in running count, totaliser or target count, Ethernet ready, conveyor stop contacts.",
   "needsClient": [
-   "Supply: 85–220, 110–220 or 85–240 V AC? We print 110–220 V AC"
+   "Supply: 85\u2013220, 110\u2013220 or 85\u2013240 V AC? We print 110\u2013220 V AC"
   ],
   "legacyNames": [
    "BC L03-M",
    "BC L03 M",
    "ZOIZLINL"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER BC L03-M CABLES AND WIRELESS CO.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER BC L03-M CABLES AND WIRELESS CO.pdf",
+  "descriptionSource": "https://cnwcom.in/BAGCOUNTER_MODEL_BC-L03-M.php"
  },
  {
   "slug": "bc-l-ss",
@@ -5689,7 +5911,7 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "304 stainless steel bag counter for urea and fertiliser plants",
-  "intro": "Urea and fertiliser plants are corrosive. BC-L-SS puts the counter and its sensing head in 304-grade stainless steel, with a 6-digit 4 in display, Ethernet output to Windows software and optional wireless.",
+  "intro": "",
   "idealFor": [
    "Urea plants",
    "Fertilizer plants",
@@ -5697,32 +5919,39 @@
    "Cement plants (truck and wagon loading)"
   ],
   "highlights": [
-   "304-grade stainless steel housing and sensing head",
-   "6-digit 4 in count display (0–999,999)",
-   "Ethernet output with Windows software; wireless connectivity",
-   "Alarm at a set figure with belt-tripping connection",
-   "Count saved through power cuts"
+   "Precise counting, high speed, durable & Intelligent to identify continuous bags continuous bags.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 110-220 V AC SMPS based power supply unit.",
+   "304 SS Sensing head attachment",
+   "Pre alarm ( last 10 counts to go )",
+   "Wireless connectivity",
+   "External ACCESSORY relay contacts",
+   "Power down count saving",
+   "6digit seven segment 6 x 4\u201d count display.",
+   "Ethernet output for Computer connectivity with operating software-windows based",
+   "4 digit seven segment 4 x 1\u201d set / preset count display.",
+   "304 GRADE STAINLESS STEEL HOUSING ,Weatherproof design for Corrosive atmospheres."
   ],
   "keySpecs": [
    "304 SS",
    "6-digit 4 in",
    "Ethernet",
-   "110–220 V AC"
+   "110\u2013220 V AC"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "3 W"
    },
    "Mechanical": {
-    "Display": "Counter 0–999999; set/reset 0–9999",
+    "Display": "Counter 0\u2013999999; set/reset 0\u20139999",
     "Housing": "304 stainless steel",
-    "Dimensions": "799 × 220 × 140 mm",
+    "Dimensions": "799 \u00d7 220 \u00d7 140 mm",
     "Weight": "8 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "304 grade SS, dust proof type"
    },
@@ -5755,7 +5984,7 @@
   "seoTitle": "BC-L-SS Stainless Steel Bag Counter | SMART",
   "metaDescription": "Stainless steel bag counter for urea and fertiliser plants: 304 SS housing and sensing head, 6-digit 4 in display, Ethernet output, belt trip.",
   "needsClient": [
-   "Supply: 85–240 V AC (cnwcom) vs 110–220 V AC (voizlink). We print 110–220 V AC",
+   "Supply: 85\u2013240 V AC (cnwcom) vs 110\u2013220 V AC (voizlink). We print 110\u2013220 V AC",
    "Set display size: 1/2 in or 1 in?"
   ],
   "legacyNames": [
@@ -5763,7 +5992,8 @@
    "BAGGAGE COUNTER",
    "Stainless Steel Bag Counter"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAGCOUNTER_MODEL BC-L-SS.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/BAGCOUNTER_MODEL BC-L-SS.pdf",
+  "descriptionSource": "https://cnwcom.in/BAGCOUNTER_MODEL BC-L-SS.php"
  },
  {
   "slug": "bc-l-nw-6",
@@ -5781,7 +6011,7 @@
    "Loading conveyors, spiral chutes and loaders"
   ],
   "highlights": [
-   "6-digit 4 in count display (0–999,999)",
+   "6-digit 4 in count display (0\u2013999,999)",
    "Remote programming by keypad or software",
    "Ethernet output with Windows software; wireless connectivity",
    "Alarm at a set figure with belt-tripping connection",
@@ -5790,23 +6020,23 @@
   "keySpecs": [
    "6-digit 4 in",
    "Ethernet",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "8 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "3 W"
    },
    "Mechanical": {
     "Display": "Counter 0-999999; set/reset 0-9999",
     "Housing": "Powder-coated mild steel",
-    "Dimensions": "799 × 220 × 140 mm",
+    "Dimensions": "799 \u00d7 220 \u00d7 140 mm",
     "Weight": "8 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -5851,40 +6081,45 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Economical network bag counter with remote programming and Ethernet output",
-  "intro": "The economical way to put loading counts on the network. BC-L-NW counts with a durable sensing head, shows running and set counts on 4 in and 1 in displays, and sends them by Ethernet to Windows software. Program it from a remote keypad or software.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
    "Loading conveyors, spiral chutes and loaders"
   ],
   "highlights": [
-   "4-digit 4 in count and 1 in set displays",
-   "Remote programming keypad or software",
-   "Ethernet output with Windows software; wireless optional",
-   "On-machine acknowledgement switch",
-   "Belt-tripping alarm at a set figure"
+   "Remote Programming feature,Precise counting, high speed, durable & Intelligent to identify continuous bags",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 110-220 V AC SMPS based power supply unit.",
+   "Weatherproof design for dusty and rough industrial atmospheres.",
+   "4 digit seven segment 4 x 4\u201d count display.",
+   "4 digit seven segment 4 x 1\u201d set / preset count display.",
+   "Ethernet output for Computer connectivity with operating software:-windows based",
+   "Batch counting: available for setting and displaying the number of single bags (0-9999); Alarm at predefined figure with belt tripping connection.",
+   "On machine acknowledgement switch for indication to the programmer.",
+   "IR REMOTE for direct field programming."
   ],
   "keySpecs": [
    "Ethernet",
    "Remote programming",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "2.2 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "3 W"
    },
    "Mechanical": {
     "Display": "Counter 0-9999; set/reset 0-9999",
     "Remote programming keypad": "+ (up), - (down), enter",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "400 × 250 × 100 mm",
+    "Dimensions": "400 \u00d7 250 \u00d7 100 mm",
     "Weight": "2.2 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -5920,7 +6155,8 @@
    "MOEL BC-L-NW",
    "NETWORK READY BAG COUNTER AT ECONOMY MODEL"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/NETWORKBAGCOUNTER(MOEL BC-L-NW).pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/NETWORKBAGCOUNTER(MOEL BC-L-NW).pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-network-bag-counter.php"
  },
  {
   "slug": "bc-do",
@@ -5931,7 +6167,7 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Diffused-optic bag counter cum totaliser for dusty cement loading lines",
-  "intro": "Built for cement-plant dust. BC-DO counts with a diffused optic sensor on the spiral chute, conveyor or loader, and shows the count, a 7-digit totaliser or truck and wagon number, and the set count on three displays.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
@@ -5939,33 +6175,38 @@
    "Sugar industries"
   ],
   "highlights": [
-   "Diffused optic sensor for dusty cement-plant conditions",
-   "Three displays: 4 in count, 2.3 in totaliser or truck/wagon no., 1 in set",
-   "Alphanumeric keypad for truck and wagon numbers",
-   "Pre-alarm and relay contacts for conveyor stop",
-   "Optional computer link with Windows software"
+   "Diffused Optical Sensor",
+   "Precise counting, high speed, durable & Intelligent to identify continuous.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 110-220 V AC SMPS based power supply unit.",
+   "Power down count saving",
+   "Pre alarm",
+   "External ACCESSORY relay contacts.",
+   "Power down count saving.",
+   "On reaching the set count value, counter can be reset automatically or manually.",
+   "Weatherproof design for dusty and rough industrial atmospheres."
   ],
   "keySpecs": [
    "Diffused optic",
    "3 displays",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "2.8 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "3 W"
    },
    "Mechanical": {
     "Display": "Counter 0-9999; totaliser 0-9999999; truck / wagon no.; set/reset 0-9999",
-    "Keypad": "4 × 3: 0-9, A-Z, CR, TR, enter",
+    "Keypad": "4 \u00d7 3: 0-9, A-Z, CR, TR, enter",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "570 × 300 × 120 mm",
+    "Dimensions": "570 \u00d7 300 \u00d7 120 mm",
     "Weight": "2.8 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -6000,7 +6241,8 @@
    "BC DO",
    "BAG COUNTER CUM TOTALIZER UNIT (MODEL BC-DO)"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER CUM TOTALIZER UNIT (MODEL BC-DO)DIFFUSED OPTIC SENSOR.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER CUM TOTALIZER UNIT (MODEL BC-DO)DIFFUSED OPTIC SENSOR.pdf",
+  "descriptionSource": "https://cnwcom.in/DIFFUSED_OPTIC_SENSOR_BAG_COUNTER.php"
  },
  {
   "slug": "bc-do-nw",
@@ -6011,7 +6253,7 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Diffused-optic network bag counter with Ethernet and wireless output",
-  "intro": "The diffused-optic counter with a network link. BC-DO-NW shows a 4 in running count and a 1 in set count, and sends counts by Ethernet to Windows software or over wireless. Made for dusty cement-plant loading lines.",
+  "intro": "",
   "idealFor": [
    "Cement plants (truck and wagon loading)",
    "Fertilizer plants",
@@ -6019,32 +6261,37 @@
    "Sugar industries"
   ],
   "highlights": [
-   "Diffused optic sensor",
-   "4-digit 4 in count and 1 in set displays",
-   "Ethernet output with Windows software",
-   "Wireless connectivity",
-   "Pre-alarm and relay contacts for conveyor stop"
+   "Diffused Optical Sensor",
+   "Precise counting, high speed, durable & Intelligent to identify continuous.",
+   "Applicable for single bag counting, continuous bag counting and batch counting.",
+   "Operating on 110-220 V AC SMPS based power supply unit.",
+   "Power down count saving",
+   "Pre alarm",
+   "External ACCESSORY relay contacts.",
+   "Wireless connectivity.",
+   "On reaching the set count value, counter can be reset automatically or manually.",
+   "Ethernet output for Computer connectivity with operating software :- windows based"
   ],
   "keySpecs": [
    "Diffused optic",
    "Ethernet + wireless",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "2.2 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "3 W"
    },
    "Mechanical": {
     "Display": "Counter 0-9999; set/reset 0-9999",
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "400 × 250 × 100 mm",
+    "Dimensions": "400 \u00d7 250 \u00d7 100 mm",
     "Weight": "2.2 kg",
     "Mounting": "Wall mounting"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -6079,7 +6326,8 @@
    "BC DO NW",
    "BAG COUNTER UNIT (MODEL BC-DO-NW)"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER  UNIT (MODEL BC-DO-NW)DIFFUSED OPTIC SENSOR.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER  UNIT (MODEL BC-DO-NW)DIFFUSED OPTIC SENSOR.pdf",
+  "descriptionSource": "https://cnwcom.in/DIFFUSED_OPTIC_SENSOR_BAG_COUNTER_BC-DO-NW.php"
  },
  {
   "slug": "bc-0",
@@ -6090,7 +6338,7 @@
   "category": "Bag Counters",
   "categorySlug": "bag-counters",
   "cardLine": "Dual-optic bag counter with 4 in display and preset contact",
-  "intro": "A simple, readable counter for conveyors and loaders. BC-0 uses two pairs of optical sensors beside the line: every bag that breaks the beam is counted on a 4 in display, and a potential-free contact switches at the preset count.",
+  "intro": "",
   "idealFor": [
    "Cement plants",
    "Chemical plants",
@@ -6099,31 +6347,36 @@
    "Sugar mills"
   ],
   "highlights": [
-   "Two pairs of optical sensors for continuous-bag identification",
-   "4-digit 4 in display, readable from a long distance",
-   "Potential-free contact at the set count",
-   "MENU, UP, DOWN and RESET switches",
-   "Metal enclosure for dusty, rough atmospheres"
+   "Operating on 110-220 V AC.",
+   "SMPS based power supply unit.",
+   "4\u201d Seven segment large display unit.",
+   "MENU, UP, DOWN & RESET Switches.",
+   "Precise counting, high speed and durable.",
+   "Available for single bag counting, continuous bag counting (0-9999) and batch counting.",
+   "Dual sensor technology.",
+   "Weatherproof design for dusty and rough industrial atmospheres.",
+   "External ACCESSORY relay contacts. .",
+   "Enclosure Dust proof type."
   ],
   "keySpecs": [
    "Dual optic",
    "4 in display",
-   "110–220 V AC",
+   "110\u2013220 V AC",
    "2.5 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "110–220 V AC, SMPS",
+    "Power supply": "110\u2013220 V AC, SMPS",
     "Power consumption": "20 W"
    },
    "Mechanical": {
     "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "470 × 200 × 80 mm",
+    "Dimensions": "470 \u00d7 200 \u00d7 80 mm",
     "Weight": "2.5 kg",
     "Mounting": "Vertical / wall type"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Enclosure": "Dust proof type"
    },
@@ -6153,7 +6406,7 @@
   "seoTitle": "BC-0 Dual Optic Bag Counter | SMART",
   "metaDescription": "Dual optic bag counter: two pairs of optical sensors beside the conveyor, 4 in display and a potential-free contact at the preset count. Metal box.",
   "needsClient": [
-   "Supply: 85–250 V AC (PDF) vs 110–220 or 110–250 V AC (web). We print 110–220 V AC",
+   "Supply: 85\u2013250 V AC (PDF) vs 110\u2013220 or 110\u2013250 V AC (web). We print 110\u2013220 V AC",
    "Model code: BC-0 (zero) or BC-O (letter)?"
   ],
   "legacyNames": [
@@ -6161,50 +6414,53 @@
    "BAG COUNTER DUAL OPTIC",
    "WEIGH LOG DUAL OPTIC TYPE"
   ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER DUAL OPTIC-MODEL-BC-0.pdf"
+  "datasheet": "cnwcom/files/6.BAG COUNTER/BAG COUNTER DUAL OPTIC-MODEL-BC-0.pdf",
+  "descriptionSource": "https://cnwcom.in/cnwcom-bag-counter-dual-optic-type-110.php"
  },
  {
   "slug": "nsdu-44l",
   "model": "NSDU-44L",
-  "name": "4–20 mA Display Unit, 4-Digit 4 in",
+  "name": "4\u201320 mA Display Unit, 4-Digit 4 in",
   "family": "Process Instruments",
   "familySlug": "process-instruments",
   "category": "Display Units",
   "categorySlug": "display-units",
-  "cardLine": "4-digit, 4 in LED display for any 4–20 mA process loop",
-  "intro": "Put a process value where the people are, not just in the control room. NSDU-44L reads a 4–20 mA loop and shows it in engineering units on four 4 in LED digits, factory calibrated for temperature, pressure, level, vibration or actuator position.",
+  "cardLine": "4-digit, 4 in LED display for any 4\u201320 mA process loop",
+  "intro": "",
   "idealFor": [
    "Process plant areas",
    "Temperature, pressure and level displays",
    "Vibration and actuator position displays"
   ],
   "highlights": [
-   "Reads any 4–20 mA loop in engineering units",
-   "Four 4 in seven-segment LED digits, 0–9999",
-   "Factory calibrated for any linear variable",
-   "Accuracy ±0.25% of full scale or 1 count",
-   "External N/C contact for a hooter or flasher",
-   "Weatherproof wall mount; custom sizes"
+   "POWERS SUPPLY 110/220 VAC.",
+   "INPUT SIGNAL 4-20mA DC.",
+   "DISPLAY UNIT 7 SEGMENT FND / LED DISPLAY UNIT.",
+   "ACCURACY +/-.25% of Full scale Or 1 count.",
+   "FULL SCALE RANGE O-9999.",
+   "THREE , FOUR DIGIT SINGLE LINE SEVEN SEGMENT DISPLAY",
+   "MOUNTING WEATHER PROOF WALL MOUNT DESIGN.",
+   "EXTERNAL N/C CONTACT"
   ],
   "keySpecs": [
-   "4–20 mA",
-   "4 × 4 in digits",
-   "±0.25%"
+   "4\u201320 mA",
+   "4 \u00d7 4 in digits",
+   "\u00b10.25%"
   ],
   "specGroups": {
    "Electrical": {
     "Power supply": "110/220 V AC"
    },
    "Mechanical": {
-    "Display": "7-segment LED, 4 digits × 4 in",
-    "Dimensions": "180 × 430 mm",
+    "Display": "7-segment LED, 4 digits \u00d7 4 in",
+    "Dimensions": "180 \u00d7 430 mm",
     "Mounting": "Weatherproof wall mount"
    },
    "Connectivity": {
-    "Input signal": "4–20 mA DC"
+    "Input signal": "4\u201320 mA DC"
    },
    "Operation": {
-    "Accuracy": "±0.25% of full scale or 1 count",
+    "Accuracy": "\u00b10.25% of full scale or 1 count",
     "Full scale range": "0-9999"
    }
   },
@@ -6223,14 +6479,14 @@
   "faq": [
    {
     "q": "What can it display?",
-    "a": "Any linear 4–20 mA variable, such as temperature, pressure, level, vibration or actuator position, factory calibrated."
+    "a": "Any linear 4\u201320 mA variable, such as temperature, pressure, level, vibration or actuator position, factory calibrated."
    }
   ],
-  "seoTitle": "NSDU-44L 4–20 mA Display, 4-Digit 4 in | SMART",
-  "metaDescription": "4–20 mA display unit with four 4 in LED digits: shows a process loop in engineering units, ±0.25% accuracy, hooter contact, weatherproof wall mount.",
+  "seoTitle": "NSDU-44L 4\u201320 mA Display, 4-Digit 4 in | SMART",
+  "metaDescription": "4\u201320 mA display unit with four 4 in LED digits: shows a process loop in engineering units, \u00b10.25% accuracy, hooter contact, weatherproof wall mount.",
   "needsClient": [
    "Model code: NSDU-44L, PD-4 or NDU-4?",
-   "Supply printed \"90–250 VA\"; web says 110/220 V AC. We print 110/220 V AC",
+   "Supply printed \"90\u2013250 VA\"; web says 110/220 V AC. We print 110/220 V AC",
    "Do not imply intrinsic safety unless certified"
   ],
   "legacyNames": [
@@ -6238,46 +6494,50 @@
    "NDU-4",
    "4-20mA DISPLAY UNIT"
   ],
-  "datasheet": "cnwcom/files/12.4-20mA DISPLAY UNIT/SMART 4-20 mA DISPLAY UNIT-MODEL-NSDU-44L & NSDU-83L.pdf"
+  "datasheet": "cnwcom/files/12.4-20mA DISPLAY UNIT/SMART 4-20 mA DISPLAY UNIT-MODEL-NSDU-44L & NSDU-83L.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-SMART 4-20 mA DISPLAY UNIT-MODEL-NSDU-44L.php"
  },
  {
   "slug": "nsdu-83l",
   "model": "NSDU-83L",
-  "name": "4–20 mA Display Unit, 3-Digit 8 in",
+  "name": "4\u201320 mA Display Unit, 3-Digit 8 in",
   "family": "Process Instruments",
   "familySlug": "process-instruments",
   "category": "Display Units",
   "categorySlug": "display-units",
-  "cardLine": "3-digit, 8 in LED display for 4–20 mA values read far away",
-  "intro": "The large-digit version, for values that must be read from very long distances. NSDU-83L shows a 4–20 mA process loop on three 8 in LED digits, 0–999, readable from far away.",
+  "cardLine": "3-digit, 8 in LED display for 4\u201320 mA values read far away",
+  "intro": "",
   "idealFor": [
    "Process plant areas",
    "Temperature, pressure and level displays",
    "Values read from long distances"
   ],
   "highlights": [
-   "Three 8 in seven-segment LED digits, 0–999",
-   "Reads any 4–20 mA loop in engineering units",
-   "Factory calibrated for any linear variable",
-   "Accuracy ±0.25% of full scale or 1 count",
-   "External N/C contact for a hooter or flasher"
+   "POWERS SUPPLY 110/220 VAC.",
+   "INPUT SIGNAL 4-20mA DC.",
+   "DISPLAY UNIT 7 SEGMENT FND / LED DISPLAY UNIT.",
+   "ACCURACY +/-.25% of Full scale Or 1 count.",
+   "FULL SCALE RANGE O-9999.",
+   "THREE , FOUR DIGIT SINGLE LINE SEVEN SEGMENT DISPLAY",
+   "MOUNTING WEATHER PROOF WALL MOUNT DESIGN.",
+   "EXTERNAL N/C CONTACT"
   ],
   "keySpecs": [
-   "4–20 mA",
-   "3 × 8 in digits",
-   "±0.25%"
+   "4\u201320 mA",
+   "3 \u00d7 8 in digits",
+   "\u00b10.25%"
   ],
   "specGroups": {
    "Mechanical": {
     "Display": "7-segment LED, 3 digits x 8 in",
-    "Dimensions": "330 × 630 mm",
+    "Dimensions": "330 \u00d7 630 mm",
     "Mounting": "Weatherproof wall mount"
    },
    "Connectivity": {
-    "Input signal": "4–20 mA DC"
+    "Input signal": "4\u201320 mA DC"
    },
    "Operation": {
-    "Accuracy": "±0.25% of full scale or 1 count",
+    "Accuracy": "\u00b10.25% of full scale or 1 count",
     "Full scale range": "0-999"
    }
   },
@@ -6293,17 +6553,18 @@
    "eh-fl"
   ],
   "faq": [],
-  "seoTitle": "NSDU-83L 4–20 mA Display, 3-Digit 8 in | SMART",
-  "metaDescription": "4–20 mA display unit with three 8 in LED digits, readable from very long distances. ±0.25% accuracy, factory calibrated, weatherproof wall mount.",
+  "seoTitle": "NSDU-83L 4\u201320 mA Display, 3-Digit 8 in | SMART",
+  "metaDescription": "4\u201320 mA display unit with three 8 in LED digits, readable from very long distances. \u00b10.25% accuracy, factory calibrated, weatherproof wall mount.",
   "needsClient": [
    "Model code: NSDU-83L, PD-8 or NDU-8?",
-   "Supply rating (printed \"90–250 VA\")"
+   "Supply rating (printed \"90\u2013250 VA\")"
   ],
   "legacyNames": [
    "PD-8",
    "NDU-8"
   ],
-  "datasheet": "cnwcom/files/12.4-20mA DISPLAY UNIT/SMART 4-20 mA DISPLAY UNIT-MODEL-NSDU-44L & NSDU-83L.pdf"
+  "datasheet": "cnwcom/files/12.4-20mA DISPLAY UNIT/SMART 4-20 mA DISPLAY UNIT-MODEL-NSDU-44L & NSDU-83L.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-SMART 4-20 mA DISPLAY UNIT-MODEL-NSDU-44L.php"
  },
  {
   "slug": "el-3w",
@@ -6314,17 +6575,21 @@
   "category": "LED Lighting",
   "categorySlug": "led-lighting",
   "cardLine": "3 W LED emergency light with Li-ion backup in IP 65 body",
-  "intro": "Light that stays on when the mains goes off. EL-3W is a 3 W LED emergency light with a rechargeable 2000 mAh Li-ion battery, in a white ABS IP 65 body. No lamp to replace, little to service.",
+  "intro": "",
   "idealFor": [
    "Plants",
    "Offices",
    "Walkways"
   ],
   "highlights": [
-   "3 W LED lamp (3 LEDs)",
-   "Rechargeable Li-ion battery, 2000 mAh, 10.8 V",
-   "IP 65 white ABS body",
-   "Power factor > 0.8; efficiency > 90%"
+   "Input supply voltage 220VAC.",
+   "Power factor greater than 0.8.",
+   "Efficiencies greater than 90%.",
+   "Battery Rechargeable Li-ion 2000mAh 10.8V.",
+   "Lamp Led of 3w.",
+   "Led count 3.",
+   "Protection degree IP-65.",
+   "Body:-White ABS type."
   ],
   "keySpecs": [
    "3 W LED",
@@ -6348,7 +6613,7 @@
    },
    "Environmental": {
     "IP rating": "IP-65",
-    "Ambient temperature": "0 °C - 60 °C"
+    "Ambient temperature": "0 \u00b0C - 60 \u00b0C"
    }
   },
   "environment": [
@@ -6370,7 +6635,8 @@
    "EMERGENCY MAGNETIC LIGHT",
    "Magnetic Light EL-3W"
   ],
-  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART EMERGENCY MAGNETIC LIGHT MODEL-EL-3W.pdf"
+  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART EMERGENCY MAGNETIC LIGHT MODEL-EL-3W.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-EMERGENCY MAGNETIC LIGHT MODEL-EL-3W.php"
  },
  {
   "slug": "fl30",
@@ -6442,7 +6708,7 @@
   "category": "LED Lighting",
   "categorySlug": "led-lighting",
   "cardLine": "40 W, 120-LED floodlight replacing up to 250 W vapour lamps",
-  "intro": "Replace up to a 250 W sodium or mercury vapour floodlight with 40 W of LEDs. FL40 has 120 SMD LEDs behind a clear lens, a 120° beam and an IP 65 housing for indoor and outdoor plant areas.",
+  "intro": "",
   "idealFor": [
    "Factory areas",
    "Indoor & outdoor use",
@@ -6450,18 +6716,22 @@
    "Bill boards"
   ],
   "highlights": [
-   "Replaces up to 250 W sodium or mercury vapour floodlights",
-   "120 SMD LEDs, 120° beam, 80 CRI",
-   "IP 65",
-   "High-power SMD LEDs; no UV, no infrared, no mercury",
-   "No flicker or noise; vibration and shock resistant",
-   "Grey double powder coat resists corrosion, including saltwater"
+   "Input supply voltage 220VAC.",
+   "HID Equivalent: - Upto 250 Watt of sodium or mercury vapour lamp.",
+   "Power Factor: greater than 0.85.",
+   "Rated Power: 40 watt.",
+   "Luminous intensity @ 1 foot: 12500 lumens.",
+   "Efficiency: greater than 90%.",
+   "Lens Reflector Style: Clear.",
+   "Life Expectancy: > 15000 hours.",
+   "Color Temperature: 2700k - 3900k (warm white)/ 3900k - 6500k (pure white).",
+   "IP Grade: As per IP65."
   ],
   "keySpecs": [
    "40 W",
    "120 LEDs",
    "IP 65",
-   "165–265 V AC"
+   "165\u2013265 V AC"
   ],
   "specGroups": {
    "Electrical": {
@@ -6470,15 +6740,15 @@
     "Total harmonic distortion": "< 9%",
     "Forward current": "80 mA",
     "Rated power": "40 W",
-    "Input voltage": "165–265 V AC, 50/60 Hz",
+    "Input voltage": "165\u2013265 V AC, 50/60 Hz",
     "Forward voltage": "Min 2.8 V, max 3.03 V"
    },
    "Optical": {
     "Colour rendering": "80 CRI",
-    "Beam angle": "120°",
+    "Beam angle": "120\u00b0",
     "Lens / reflector": "Clear",
     "Colour temperature": "2700 K - 3900 K (warm white) / 3900 K - 6500 K (pure white)",
-    "Average illuminance area": "2 m height: 3.3 × 3.3 m; 3 m height: 6.5 × 6.5 m",
+    "Average illuminance area": "2 m height: 3.3 \u00d7 3.3 m; 3 m height: 6.5 \u00d7 6.5 m",
     "Brightness degradation": "< 1% per 1000 hours",
     "Light purity": "No IR radiation",
     "LED count": "120",
@@ -6486,7 +6756,7 @@
     "Replaces": "Up to 250 W sodium vapour or mercury vapour flood light"
    },
    "Environmental": {
-    "Operating temperature": "-30 °C to +65 °C",
+    "Operating temperature": "-30 \u00b0C to +65 \u00b0C",
     "Ambient humidity": "90%",
     "IP rating": "IP 65"
    }
@@ -6511,7 +6781,7 @@
    }
   ],
   "seoTitle": "FL40 LED Floodlight, 40 W, IP 65 | SMART",
-  "metaDescription": "FL40 LED floodlight, 40 W: 120 SMD LEDs, 120° beam, IP 65, replaces up to 250 W sodium or mercury vapour lamps. For indoor and outdoor plant areas.",
+  "metaDescription": "FL40 LED floodlight, 40 W: 120 SMD LEDs, 120\u00b0 beam, IP 65, replaces up to 250 W sodium or mercury vapour lamps. For indoor and outdoor plant areas.",
   "needsClient": [
    "Lumen figures (12500 lm @ 1 ft) are not plausible for 120 LEDs. We omit light output until photometrics arrive",
    "Same housing size and weight as the 100 W model; confirm. We omit both",
@@ -6521,7 +6791,8 @@
    "FL 40 W",
    "SMART LUMENS LED FLOOD LIGHT 40W"
   ],
-  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART LUMENS LED FLOOD LIGHT-MODEL-FL 40 W.pdf"
+  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART LUMENS LED FLOOD LIGHT-MODEL-FL 40 W.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-SMART 40 W LED FLOOD LIGHT CATALOUGE.php"
  },
  {
   "slug": "fl50",
@@ -6531,8 +6802,8 @@
   "familySlug": "lighting",
   "category": "LED Lighting",
   "categorySlug": "led-lighting",
-  "cardLine": "50 W LED floodlight with 120 SMD LEDs and 120° beam",
-  "intro": "A 50 W LED floodlight for factory yards, walkways and boards. FL50 has 120 SMD LEDs, a 120° beam and an IP 65 housing with corrosion-resistant double powder coat.",
+  "cardLine": "50 W LED floodlight with 120 SMD LEDs and 120\u00b0 beam",
+  "intro": "",
   "idealFor": [
    "Factory areas",
    "Indoor & outdoor use",
@@ -6540,18 +6811,22 @@
    "Flex boards"
   ],
   "highlights": [
-   "120 SMD LEDs, 120° beam, 80 CRI",
-   "IP 65",
-   "High-power SMD LEDs; no UV, no infrared, no mercury",
-   "No flicker or noise; vibration and shock resistant",
-   "Grey double powder coat resists corrosion, including saltwater",
-   "Gaskets resistant to saltwater, oil and lubricants"
+   "Input supply voltage 220VAC.",
+   "HID Equivalent: - Upto 250 Watt of sodium or mercury vapour lamp.",
+   "Power Factor: greater than 0.85.",
+   "Rated Power: 50 watt.",
+   "Luminous intensity @ 1 feet: 17800 lumens.",
+   "Efficiency: greater than 90%.",
+   "Lens Reflector Style: Clear.",
+   "Life Expectancy: > 15000 hours.",
+   "Color Temperature: 2700k - 3900k (warm white)/ 3900k - 6500k (pure white).",
+   "IP Grade: As per IP65."
   ],
   "keySpecs": [
    "50 W",
    "120 LEDs",
    "IP 65",
-   "165–265 V AC"
+   "165\u2013265 V AC"
   ],
   "specGroups": {
    "Electrical": {
@@ -6560,22 +6835,22 @@
     "Total harmonic distortion": "< 9%",
     "Forward current": "80 mA",
     "Rated power": "50 W",
-    "Input voltage": "165–265 V AC, 50/60 Hz",
+    "Input voltage": "165\u2013265 V AC, 50/60 Hz",
     "Forward voltage": "Min 2.8 V, max 3.08 V"
    },
    "Optical": {
     "Colour rendering": "80 CRI",
-    "Beam angle": "120°",
+    "Beam angle": "120\u00b0",
     "Lens / reflector": "Clear",
     "Colour temperature": "2700 K - 3900 K (warm white) / 3900 K - 6500 K (pure white)",
-    "Average illuminance area": "2 m height: 3.3 × 3.3 m; 3 m height: 6.5 × 6.5 m",
+    "Average illuminance area": "2 m height: 3.3 \u00d7 3.3 m; 3 m height: 6.5 \u00d7 6.5 m",
     "Brightness degradation": "< 1% per 1000 hours",
     "Light purity": "No IR radiation",
     "LED count": "120",
     "Life expectancy": "> 14500 hours"
    },
    "Environmental": {
-    "Operating temperature": "-30 °C to +65 °C",
+    "Operating temperature": "-30 \u00b0C to +65 \u00b0C",
     "Ambient humidity": "90%",
     "IP rating": "IP 65"
    }
@@ -6594,7 +6869,7 @@
   ],
   "faq": [],
   "seoTitle": "FL50 LED Floodlight, 50 W, IP 65 | SMART",
-  "metaDescription": "FL50 LED floodlight, 50 W: 120 SMD LEDs, 120° beam, IP 65 housing with corrosion-resistant powder coat. For factory areas, walkways and boards.",
+  "metaDescription": "FL50 LED floodlight, 50 W: 120 SMD LEDs, 120\u00b0 beam, IP 65 housing with corrosion-resistant powder coat. For factory areas, walkways and boards.",
   "needsClient": [
    "HID equivalent 500 W (datasheet) vs 250 W (web); we omit it and the \"replaces\" line",
    "Lumens 17600 vs 17800 and implausible; we omit them",
@@ -6605,7 +6880,8 @@
    "FL 50 W",
    "SMART LUMENS LED FLOOD LIGHT 50W"
   ],
-  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART LUMENS LED FLOOD LIGHT-MODEL-FL 50 W.pdf"
+  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART LUMENS LED FLOOD LIGHT-MODEL-FL 50 W.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-SMART 50 W LED FLOOD LIGHT CATALOUGE.php"
  },
  {
   "slug": "fl100",
@@ -6616,7 +6892,7 @@
   "category": "LED Lighting",
   "categorySlug": "led-lighting",
   "cardLine": "100 W LED floodlight replacing up to 1000 W vapour lamps",
-  "intro": "For factory areas indoors and out, FL100 replaces up to a 1000 W sodium or mercury vapour lamp. It carries 240 SMD LEDs, a 120° beam and an IP 65 housing.",
+  "intro": "",
   "idealFor": [
    "Factory areas",
    "Indoor & outdoor use",
@@ -6624,18 +6900,22 @@
    "Flex boards"
   ],
   "highlights": [
-   "Replaces up to 1000 W sodium or mercury vapour lamps",
-   "240 SMD LEDs, 120° beam, 80 CRI",
-   "IP 65",
-   "High-power SMD LEDs; no UV, no infrared, no mercury",
-   "No flicker or noise; vibration and shock resistant",
-   "Gaskets resistant to saltwater, oil and lubricants"
+   "Input supply voltage 220VAC.",
+   "HID Equivalent: - Upto 1000 Watt of sodium or mercury vapour lamp.",
+   "Power Factor: greater than 0.85.",
+   "Rated Power: 100 watt.",
+   "Luminous intensity @ 1 feet: 20000 lumens.",
+   "Efficiency: greater than 90%.",
+   "Lens Reflector Style: Clear.",
+   "Life Expectancy:> 14500 hours.",
+   "Color Temperature: 2700k - 3900k (warm white)/ 3900k - 6500k (pure white).",
+   "IP Grade: As per IP65."
   ],
   "keySpecs": [
    "100 W",
    "240 LEDs",
    "IP 65",
-   "150–265 V AC"
+   "150\u2013265 V AC"
   ],
   "specGroups": {
    "Electrical": {
@@ -6644,15 +6924,15 @@
     "Total harmonic distortion": "< 9%",
     "Forward current": "80 mA",
     "Rated power": "100 W",
-    "Input voltage": "150–265 V AC, 50/60 Hz",
+    "Input voltage": "150\u2013265 V AC, 50/60 Hz",
     "Forward voltage": "Min 2.8 V, max 3.03 V"
    },
    "Optical": {
     "Colour rendering": "80 CRI",
-    "Beam angle": "120°",
+    "Beam angle": "120\u00b0",
     "Lens / reflector": "Clear",
     "Colour temperature": "2700 K - 3900 K (warm white) / 3900 K - 6500 K (pure white)",
-    "Average illuminance area": "2 m height: 3.3 × 3.3 m; 3 m height: 6.5 × 6.5 m",
+    "Average illuminance area": "2 m height: 3.3 \u00d7 3.3 m; 3 m height: 6.5 \u00d7 6.5 m",
     "Brightness degradation": "< 1% per 1000 hours",
     "Light purity": "No IR radiation",
     "LED count": "240",
@@ -6660,7 +6940,7 @@
     "Replaces": "Up to 1000 W sodium / mercury vapour lamp"
    },
    "Environmental": {
-    "Operating temperature": "-30 °C to +65 °C",
+    "Operating temperature": "-30 \u00b0C to +65 \u00b0C",
     "Ambient humidity": "90%",
     "IP rating": "IP 65"
    }
@@ -6684,7 +6964,7 @@
    }
   ],
   "seoTitle": "FL100 LED Floodlight, 100 W, IP 65 | SMART",
-  "metaDescription": "FL100 LED floodlight, 100 W: 240 SMD LEDs, 120° beam, IP 65, replaces up to 1000 W sodium or mercury vapour lamps. Indoor and outdoor use. Get a quote.",
+  "metaDescription": "FL100 LED floodlight, 100 W: 240 SMD LEDs, 120\u00b0 beam, IP 65, replaces up to 1000 W sodium or mercury vapour lamps. Indoor and outdoor use. Get a quote.",
   "needsClient": [
    "240 LEDs in the same housing and weight as the 40 W model; confirm. We omit size and weight",
    "Lumen figures implausible; we omit light output",
@@ -6694,7 +6974,8 @@
    "FL-100 W",
    "SMART LUMENS LED FLOOD LIGHT 100W"
   ],
-  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART LUMENS LED FLOOD LIGHT-MODEL-FL-100 W.pdf"
+  "datasheet": "cnwcom/files/10.LED FLOOD LIGHTS/SMART LUMENS LED FLOOD LIGHT-MODEL-FL-100 W.pdf",
+  "descriptionSource": "https://cnwcom.in/Com-SMART 100 W LED FLOOD LIGHT CATALOUGE.php"
  },
  {
   "slug": "wmhs-ert-a",
@@ -6705,18 +6986,19 @@
   "category": "Rail & Metro Telephones",
   "categorySlug": "rail-metro-telephones",
   "cardLine": "Line-powered die-cast trackside phone for rail and metro lines",
-  "intro": "For railway and metro track lines, tunnels and stations. WMHS-ERT-A is a standard analogue phone for any two-wire line, fully line powered, in an IP 65 aluminium die-cast housing. Order keypad or non-keypad versions.",
+  "intro": "",
   "idealFor": [
    "Railway track lines",
    "Metro track lines",
    "Tunnels and stations"
   ],
   "highlights": [
-   "Standard analogue phone for any two-wire line",
-   "Fully line powered",
-   "IP 65 aluminium alloy die-cast housing",
-   "Keypad and non-keypad (non-dial) versions",
-   "Noise-cancelling handset on a stainless steel cord"
+   "STANDARD ANALOG PHONE.",
+   "ROBUST HOUSING.",
+   "STAINLESS STEEL VANDALPROOF HANDSET.",
+   "VERTICAL WALL MOUNT.",
+   "KEYPAD / NON KEYPAD MODELS.",
+   "HANDSET WITH NOISE CANCELING FEATURE."
   ],
   "keySpecs": [
    "Line powered",
@@ -6726,9 +7008,9 @@
   ],
   "specGroups": {
    "Electrical": {
-    "Ringer sensitivity": "40–100 V @ 16–25 Hz",
-    "Line voltage": "24–56 V DC",
-    "Loop current": "20–120 mA",
+    "Ringer sensitivity": "40\u2013100 V @ 16\u201325 Hz",
+    "Line voltage": "24\u201356 V DC",
+    "Loop current": "20\u2013120 mA",
     "Fuse": "0.25 Amp 2AG fast blow"
    },
    "Acoustic": {
@@ -6737,14 +7019,14 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "Aluminium alloy die-cast, powder coated",
-    "Dimensions": "280 × 250 × 70 mm",
+    "Dimensions": "280 \u00d7 250 \u00d7 70 mm",
     "Weight": "2 kg",
-    "Handset material": "High impact ABS (spec) – 'stainless steel vandal-proof handset' in features",
+    "Handset material": "High impact ABS (spec) \u2013 'stainless steel vandal-proof handset' in features",
     "Mounting": "Vertical wall",
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Temperature": "0 to +60 °C",
+    "Temperature": "0 to +60 \u00b0C",
     "Humidity": "0 to 95% Rh non-condensing",
     "Dustproof enclosure": "Fully gasketted",
     "IP rating": "IP 65"
@@ -6781,7 +7063,8 @@
    "WMHS ERT A",
    "EMERGENCY RAIL TELEPHONE"
   ],
-  "datasheet": "cnwcom/files/13.RAIL METRO COMMUNICATION TELEPHONE/WMHS ERT A.pdf"
+  "datasheet": "cnwcom/files/13.RAIL METRO COMMUNICATION TELEPHONE/WMHS ERT A.pdf",
+  "descriptionSource": "https://cnwcom.in/RAILWAY_METRO_TELEPHONE_WMHS_ERT-A.php"
  },
  {
   "slug": "wmhs-ert-i",
@@ -6792,28 +7075,29 @@
   "category": "Rail & Metro Telephones",
   "categorySlug": "rail-metro-telephones",
   "cardLine": "SIP trackside phone in die-cast aluminium for rail and metro networks",
-  "intro": "The SMART emergency rail telephone for track networks built on IP. WMHS-ERT-I is a SIP phone for any standard IP PABX, in the same IP 65 aluminium die-cast housing as the analogue model, with keypad and non-keypad versions.",
+  "intro": "",
   "idealFor": [
    "Railway track lines",
    "Metro track lines",
    "Tunnels and stations"
   ],
   "highlights": [
-   "SIP phone for any standard IP PABX",
-   "10/100 Mbps RJ-45 Ethernet port",
-   "IP 65 aluminium alloy die-cast housing",
-   "Keypad and non-keypad (non-dial) versions",
-   "Codecs: G.711, G.722 wide-band, G.726-32, G.729 A/B"
+   "SIP BASED VOIP PHONE.",
+   "ROBUST HOUSING.",
+   "STAINLESS STEEL VANDALPROOF HANDSET.",
+   "VERTICAL WALL MOUNT.",
+   "KEYPAD / NON KEYPAD MODELS.",
+   "HANDSET WITH NOISE CANCELING FEATURE."
   ],
   "keySpecs": [
    "SIP",
    "IP 65",
-   "100–220 V AC",
+   "100\u2013220 V AC",
    "2 kg"
   ],
   "specGroups": {
    "Electrical": {
-    "Power supply": "Universal input 100–220 V AC"
+    "Power supply": "Universal input 100\u2013220 V AC"
    },
    "Acoustic": {
     "Microphone": "Noise reducing dynamic"
@@ -6821,15 +7105,15 @@
    "Mechanical": {
     "Hook switch life": "> 1,000,000 operations (magnetic reed)",
     "Housing": "Aluminium alloy die-cast, powder coated",
-    "Dimensions": "280 × 250 × 70 mm",
+    "Dimensions": "280 \u00d7 250 \u00d7 70 mm",
     "Weight": "2 kg",
     "Handset material": "High impact ABS",
     "Mounting": "Vertical wall",
     "Handset cord": "Stainless steel"
    },
    "Environmental": {
-    "Operating temperature": "0 °C to 40 °C",
-    "Storage temperature": "-10 °C to 60 °C",
+    "Operating temperature": "0 \u00b0C to 40 \u00b0C",
+    "Storage temperature": "-10 \u00b0C to 60 \u00b0C",
     "Humidity": "10 to 90% non-condensing",
     "IP rating": "IP 65"
    },
@@ -6857,7 +7141,7 @@
   "seoTitle": "WMHS-ERT-I VoIP Emergency Rail Telephone | SMART",
   "metaDescription": "SIP emergency rail telephone for railway and metro track lines: any standard IP PABX, IP 65 die-cast aluminium, keypad or non-keypad versions.",
   "needsClient": [
-   "Operating temperature 0–40 °C is narrower than the analogue model (0–60 °C); confirm for trackside use",
+   "Operating temperature 0\u201340 \u00b0C is narrower than the analogue model (0\u201360 \u00b0C); confirm for trackside use",
    "Handset: stainless steel (features) vs ABS (spec). We print ABS",
    "RDSO or metro approvals, if any"
   ],
@@ -6865,6 +7149,7 @@
    "WMHS ERT I",
    "RAILWAY METRO COMMUNICATION PA TELEPHONE"
   ],
-  "datasheet": "cnwcom/files/13.RAIL METRO COMMUNICATION TELEPHONE/WMHS ERT I.pdf"
+  "datasheet": "cnwcom/files/13.RAIL METRO COMMUNICATION TELEPHONE/WMHS ERT I.pdf",
+  "descriptionSource": "https://cnwcom.in/RAILWAY_METRO_TELEPHONE_WMHS_ERT-I.php"
  }
 ]

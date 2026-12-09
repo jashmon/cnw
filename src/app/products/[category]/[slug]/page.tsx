@@ -52,7 +52,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
 
   const jsonld = [
     {
-      "@context": "https://schema.org", "@type": "Product", name: `SMART ${p.model} ${p.name}`.replace("  ", " "), ...(p.modelCode ? { mpn: p.modelCode } : {}), ...(p.model ? { sku: p.slug } : {}), description: p.intro,
+      "@context": "https://schema.org", "@type": "Product", name: `SMART ${p.model} ${p.name}`.replace("  ", " "), ...(p.modelCode ? { mpn: p.modelCode } : {}), ...(p.model ? { sku: p.slug } : {}), description: p.intro || p.highlights.join(" "),
       brand: { "@type": "Brand", name: "SMART" }, manufacturer: { "@type": "Organization", name: company.name },
       image: p.images.map((i) => `${company.url}${i.src}`), category: p.category, url: `${company.url}${href}`,
     },
@@ -114,7 +114,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
       <section className={`wrap section ${s.two}`}>
         <div>
           <h2 className="h-1" style={{ marginBottom: 16 }}>What it does</h2>
-          <p className="lede measure" style={{ maxWidth: "60ch" }}>{p.intro}</p>
+          {p.intro && <p className="lede measure" style={{ maxWidth: "60ch" }}>{p.intro}</p>}
         </div>
         {p.highlights.length > 0 && (
           <ol className={s.hl}>
