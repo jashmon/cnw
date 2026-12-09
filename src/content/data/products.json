@@ -3719,8 +3719,7 @@
   "interface": "analog",
   "variants": [
    "cr-iiiad",
-   "cr-iii-ss",
-   "cr-iii-ip"
+   "cr-iii-ss"
   ],
   "related": [
    "cr-ip"
@@ -3937,86 +3936,6 @@
   "descriptionSource": "https://cnwcom.in/cnwcom-smart_clean_room_phone-MODEL-CR-IIISS.php"
  },
  {
-  "slug": "cr-iii-ip",
-  "model": "CR-III-IP",
-  "name": "Clean Room VoIP Phone",
-  "family": "Telephones",
-  "familySlug": "telephones",
-  "category": "Clean Room Phones",
-  "categorySlug": "clean-room-phones",
-  "cardLine": "Flush-mount SIP clean room phone for an existing VoIP network",
-  "intro": "The CR-III clean room phone for plants on VoIP. CR-III-IP connects over RJ-45 to 10/100BaseT Ethernet, is SIP compatible, and keeps the flush mount, AUTO DIAL button and 4 \u00d7 3 keypad of the analogue models.",
-  "idealFor": [
-   "Clean rooms",
-   "Packing cubicles",
-   "Chemical labs",
-   "Drugs & pharma units"
-  ],
-  "highlights": [
-   "Hands-free over an existing VoIP network",
-   "SIP compatible; RJ-45 10/100BaseT Ethernet",
-   "One AUTO DIAL button and 4 \u00d7 3 keypad",
-   "Built-in ringer and 3 W amplifier with volume control",
-   "Front dial resistant to most solvents"
-  ],
-  "keySpecs": [
-   "SIP",
-   "10/100 Mbps",
-   "220/110 V AC",
-   "1.8 kg"
-  ],
-  "specGroups": {
-   "Electrical": {
-    "Power supply": "220/110 V AC"
-   },
-   "Acoustic": {
-    "Ringer output": "70 dB at 1 m",
-    "Speaker output": "70 dB at 1 m",
-    "Inbuilt amplifier": "3 W (RMS)"
-   },
-   "Mechanical": {
-    "Housing": "18 SWG steel, powder coated",
-    "Dimensions": "230 \u00d7 230 \u00d7 60 mm",
-    "Weight": "1.8 kg",
-    "Mounting": "Flush / wall mount",
-    "Hardware": "Stainless steel"
-   },
-   "Environmental": {
-    "Temperature": "0 to +60 \u00b0C",
-    "Humidity": "0 to 95% Rh non-condensing",
-    "Enclosure": "Dust proof"
-   },
-   "Connectivity": {
-    "Network rate": "10/100 Mbps",
-    "Connector": "RJ-45 CAT-5 (Ethernet)",
-    "Protocol": "Standard Internet Protocol (IP); SIP compatible"
-   }
-  },
-  "environment": [
-   "indoor",
-   "clean-room"
-  ],
-  "interface": "ip",
-  "variants": [
-   "cr-ip",
-   "cr-iiipe"
-  ],
-  "related": [
-   "wmhs-ip-sip-phone"
-  ],
-  "faq": [],
-  "seoTitle": "CR-III-IP Clean Room VoIP Phone | SMART",
-  "metaDescription": "Flush-mount clean room VoIP phone: SIP compatible, RJ-45 Ethernet, hands-free, one auto-dial button and 4 \u00d7 3 keypad. For pharma and lab areas.",
-  "needsClient": [
-   "Dial plate: polyester (description) vs aluminium (spec table)",
-   "Datasheet lists an analogue ringer sensitivity for an IP phone; confirm"
-  ],
-  "legacyNames": [
-   "CR III IP"
-  ],
-  "datasheet": "cnwcom/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-III-IP.pdf"
- },
- {
   "slug": "cr-ip",
   "model": "CR-IP",
   "name": "IP Clean Room Phone, PoE, Full Stainless Steel",
@@ -4079,7 +3998,6 @@
   ],
   "interface": "ip",
   "variants": [
-   "cr-iii-ip",
    "cr-iii-ss"
   ],
   "related": [
@@ -5903,8 +5821,8 @@
   "descriptionSource": "https://cnwcom.in/BAGCOUNTER_MODEL_BC-L03-M.php"
  },
  {
-  "slug": "bc-l-ss",
-  "model": "BC-L-SS",
+  "slug": "bc-l-nw-ss",
+  "model": "BC-L-NW-SS",
   "name": "Bag Counter, 304 Stainless Steel",
   "family": "Process Instruments",
   "familySlug": "process-instruments",
@@ -5969,7 +5887,6 @@
   ],
   "interface": "ethernet",
   "variants": [
-   "bc-l-nw-6",
    "bc-l-nw"
   ],
   "related": [
@@ -5981,96 +5898,20 @@
     "a": "For corrosive atmospheres such as urea and fertiliser plants: both housing and sensing head are 304-grade stainless steel."
    }
   ],
-  "seoTitle": "BC-L-SS Stainless Steel Bag Counter | SMART",
+  "seoTitle": "BC-L-NW-SS Stainless Steel Bag Counter | SMART",
   "metaDescription": "Stainless steel bag counter for urea and fertiliser plants: 304 SS housing and sensing head, 6-digit 4 in display, Ethernet output, belt trip.",
   "needsClient": [
    "Supply: 85\u2013240 V AC (cnwcom) vs 110\u2013220 V AC (voizlink). We print 110\u2013220 V AC",
    "Set display size: 1/2 in or 1 in?"
   ],
   "legacyNames": [
+   "BC-L-SS",
    "BAGCOUNTER BC-L-SS",
    "BAGGAGE COUNTER",
    "Stainless Steel Bag Counter"
   ],
   "datasheet": "cnwcom/files/6.BAG COUNTER/BAGCOUNTER_MODEL BC-L-SS.pdf",
   "descriptionSource": "https://cnwcom.in/BAGCOUNTER_MODEL BC-L-SS.php"
- },
- {
-  "slug": "bc-l-nw-6",
-  "model": "BC-L-NW-6",
-  "name": "Network Bag Counter, 6-Digit, Mild Steel",
-  "family": "Process Instruments",
-  "familySlug": "process-instruments",
-  "category": "Bag Counters",
-  "categorySlug": "bag-counters",
-  "cardLine": "Network bag counter, 6-digit display, mild steel weatherproof housing",
-  "intro": "The 6-digit network counter in powder-coated mild steel, for harsh plant floors that are not corrosive enough to need stainless. BC-L-NW-6 has a 4 in count display, remote programming, Ethernet output to Windows software and wireless connectivity.",
-  "idealFor": [
-   "Cement plants (truck and wagon loading)",
-   "Fertilizer plants",
-   "Loading conveyors, spiral chutes and loaders"
-  ],
-  "highlights": [
-   "6-digit 4 in count display (0\u2013999,999)",
-   "Remote programming by keypad or software",
-   "Ethernet output with Windows software; wireless connectivity",
-   "Alarm at a set figure with belt-tripping connection",
-   "Powder-coated mild steel weatherproof housing"
-  ],
-  "keySpecs": [
-   "6-digit 4 in",
-   "Ethernet",
-   "110\u2013220 V AC",
-   "8 kg"
-  ],
-  "specGroups": {
-   "Electrical": {
-    "Power supply": "110\u2013220 V AC, SMPS",
-    "Power consumption": "3 W"
-   },
-   "Mechanical": {
-    "Display": "Counter 0-999999; set/reset 0-9999",
-    "Housing": "Powder-coated mild steel",
-    "Dimensions": "799 \u00d7 220 \u00d7 140 mm",
-    "Weight": "8 kg",
-    "Mounting": "Wall mounting"
-   },
-   "Environmental": {
-    "Temperature": "0 to +60 \u00b0C",
-    "Humidity": "0 to 95% Rh non-condensing",
-    "Enclosure": "Dust proof type"
-   },
-   "Connectivity": {
-    "Count input": "Sensing head",
-    "Output contact": "Normally open and closed"
-   },
-   "Operation": {
-    "Working mode": "Accumulative counting (0-999999)"
-   }
-  },
-  "environment": [
-   "indoor",
-   "outdoor"
-  ],
-  "interface": "ethernet",
-  "variants": [
-   "bc-l-ss",
-   "bc-l-nw"
-  ],
-  "related": [
-   "bc-do-nw"
-  ],
-  "faq": [],
-  "seoTitle": "BC-L-NW-6 Network Bag Counter, 6-Digit | SMART",
-  "metaDescription": "Network bag counter in mild steel: 6-digit 4 in display, remote programming, Ethernet output with Windows software, wireless, belt-trip alarm.",
-  "needsClient": [
-   "Is BC-L-NW-6 a current product? cnwcom PDF only, not in any menu"
-  ],
-  "legacyNames": [
-   "BC-L-NW 6",
-   "BAGCOUNTER(MODEL BC-L-NW-6)"
-  ],
-  "datasheet": "cnwcom/files/6.BAG COUNTER/BAGCOUNTER(MODEL BC-L-NW-6).pdf"
  },
  {
   "slug": "bc-l-nw",
@@ -6137,7 +5978,6 @@
   ],
   "interface": "ethernet",
   "variants": [
-   "bc-l-nw-6",
    "bc-do-nw"
   ],
   "related": [
@@ -6313,9 +6153,7 @@
    "bc-do",
    "bc-l-nw"
   ],
-  "related": [
-   "bc-l-nw-6"
-  ],
+  "related": [],
   "faq": [],
   "seoTitle": "BC-DO-NW Diffused Optic Network Bag Counter | SMART",
   "metaDescription": "Diffused optic network bag counter: 4 in count display, Ethernet output to Windows software and wireless link, for dusty cement-plant loading lines.",

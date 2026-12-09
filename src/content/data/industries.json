@@ -345,13 +345,12 @@
   "problems": [
    "Wall phones that stick out in a clean room. Every CR model mounts flush and keeps to one AUTO DIAL key and a 4 × 3 keypad.",
    "Surfaces cleaned with solvents. CR-III-SS has a full stainless steel body and an SS 304 front under a solvent-resistant overlay.",
-   "Plants moving to VoIP. CR-IP is a SIP phone powered over Ethernet, and CR-III-IP brings the CR-III layout to an existing VoIP network."
+   "Plants moving to VoIP. CR-IP is a SIP phone powered over Ethernet."
   ],
   "recommendedProducts": [
    "cr-iiipe",
    "cr-iiiad",
    "cr-iii-ss",
-   "cr-iii-ip",
    "cr-ip"
   ],
   "clientsInSector": [
@@ -371,12 +370,12 @@
   "name": "Fertiliser & Chemicals",
   "intro": "Fertiliser and chemical plants combine corrosive air, outdoor process areas and alarms that must be understood. SMART supplies stainless steel bag counters, weatherproof phones and voice alarms to these sites [[NEEDS CLIENT: updated count]].",
   "problems": [
-   "Corrosive urea and fertiliser atmospheres. BC-L-SS puts the bag counter and its sensing head in 304-grade stainless steel.",
+   "Corrosive urea and fertiliser atmospheres. BC-L-NW-SS puts the bag counter and its sensing head in 304-grade stainless steel.",
    "A siren alone does not say what went wrong. VA-1 and the multi-channel voice alarm play a recorded message for each relay contact until the fault clears.",
    "Process areas exposed to weather. WMHS-IIIWP and WMHS-IIWP put line-powered or PA phones in cast-aluminium canopy housings."
   ],
   "recommendedProducts": [
-   "bc-l-ss",
+   "bc-l-nw-ss",
    "bc-l02",
    "va-1",
    "voice-alarm-units",

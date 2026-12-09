@@ -28,6 +28,17 @@ for (const p of cat) for (const s of p.sources ?? []) {
     add(rel, p.pdf === s || fs.existsSync(path.join(site, "public/files/datasheets", `${p.slug}.pdf`)) ? `/files/datasheets/${p.slug}.pdf` : url(p));
   }
 }
+// manual: models removed or renamed by the client (2026-12-09): BC-L-NW-6 dropped, BC-L-SS renamed BC-L-NW-SS
+add("/products/bag-counters/bc-l-ss", "/products/bag-counters/bc-l-nw-ss");
+add("/files/datasheets/bc-l-ss.pdf", "/files/datasheets/bc-l-nw-ss.pdf");
+add("/products/bag-counters/bc-l-nw-6", "/products/bag-counters");
+add("/files/datasheets/bc-l-nw-6.pdf", "/products/bag-counters");
+add("/files/6.BAG COUNTER/BAGCOUNTER(MODEL BC-L-NW-6).pdf", "/products/bag-counters");
+// CR-III-IP dropped (2026-12-09); its old page file already showed CR-IP
+add("/products/clean-room-phones/cr-iii-ip", "/products/clean-room-phones/cr-ip");
+add("/files/datasheets/cr-iii-ip.pdf", "/products/clean-room-phones");
+add("/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-III-IP.pdf", "/products/clean-room-phones");
+add("/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL- CR-III-IP.pdf", "/products/clean-room-phones");
 // manual: dead homepage link on voizlink (500 today) — the weigh-log totaliser is BC-L01
 const bcl01 = cat.find((p) => p.slug === "bc-l01"); if (bcl01) add("/voizlink-weight-log-bag-counter-amp-totaliser-unit-111.php", url(bcl01));
 // 2. audit inventory

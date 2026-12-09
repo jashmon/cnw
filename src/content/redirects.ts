@@ -1226,26 +1226,6 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   "permanent": true
  },
  {
-  "source": "/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-III-IP.pdf",
-  "destination": "/files/datasheets/cr-iii-ip.pdf",
-  "permanent": true
- },
- {
-  "source": "/files/5.CLEAN%20ROOM%20PHONES/SMART%20CLEAN%20ROOM%20PHONE-MODEL-CR-III-IP.pdf",
-  "destination": "/files/datasheets/cr-iii-ip.pdf",
-  "permanent": true
- },
- {
-  "source": "/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL- CR-III-IP.pdf",
-  "destination": "/files/datasheets/cr-iii-ip.pdf",
-  "permanent": true
- },
- {
-  "source": "/files/5.CLEAN%20ROOM%20PHONES/SMART%20CLEAN%20ROOM%20PHONE-MODEL-%20CR-III-IP.pdf",
-  "destination": "/files/datasheets/cr-iii-ip.pdf",
-  "permanent": true
- },
- {
   "source": "/files/5.CLEAN ROOM PHONES/CATLOUGE CLEAN ROOM PHONE\\(MODEL CR IP\\).pdf",
   "destination": "/files/datasheets/cr-ip.pdf",
   "permanent": true
@@ -1952,37 +1932,27 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
  },
  {
   "source": "/files/6.BAG COUNTER/BAGCOUNTER_MODEL BC-L-SS.pdf",
-  "destination": "/files/datasheets/bc-l-ss.pdf",
+  "destination": "/files/datasheets/bc-l-nw-ss.pdf",
   "permanent": true
  },
  {
   "source": "/files/6.BAG%20COUNTER/BAGCOUNTER_MODEL%20BC-L-SS.pdf",
-  "destination": "/files/datasheets/bc-l-ss.pdf",
+  "destination": "/files/datasheets/bc-l-nw-ss.pdf",
   "permanent": true
  },
  {
   "source": "/BAGCOUNTER_MODEL BC-L-SS.php",
-  "destination": "/products/bag-counters/bc-l-ss",
+  "destination": "/products/bag-counters/bc-l-nw-ss",
   "permanent": true
  },
  {
   "source": "/BAGCOUNTER_MODEL%20BC-L-SS.php",
-  "destination": "/products/bag-counters/bc-l-ss",
+  "destination": "/products/bag-counters/bc-l-nw-ss",
   "permanent": true
  },
  {
   "source": "/voizlink-BAGCOUNTER_MODEL_BC-L-SS.php",
-  "destination": "/products/bag-counters/bc-l-ss",
-  "permanent": true
- },
- {
-  "source": "/files/6.BAG COUNTER/BAGCOUNTER\\(MODEL BC-L-NW-6\\).pdf",
-  "destination": "/files/datasheets/bc-l-nw-6.pdf",
-  "permanent": true
- },
- {
-  "source": "/files/6.BAG%20COUNTER/BAGCOUNTER\\(MODEL%20BC-L-NW-6\\).pdf",
-  "destination": "/files/datasheets/bc-l-nw-6.pdf",
+  "destination": "/products/bag-counters/bc-l-nw-ss",
   "permanent": true
  },
  {
@@ -2333,6 +2303,66 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
  {
   "source": "/voizlink-RAILWAY_METRO_TELEPHONE_WMHS_ERT-I.php",
   "destination": "/products/rail-metro-telephones/wmhs-ert-i",
+  "permanent": true
+ },
+ {
+  "source": "/products/bag-counters/bc-l-ss",
+  "destination": "/products/bag-counters/bc-l-nw-ss",
+  "permanent": true
+ },
+ {
+  "source": "/files/datasheets/bc-l-ss.pdf",
+  "destination": "/files/datasheets/bc-l-nw-ss.pdf",
+  "permanent": true
+ },
+ {
+  "source": "/products/bag-counters/bc-l-nw-6",
+  "destination": "/products/bag-counters",
+  "permanent": true
+ },
+ {
+  "source": "/files/datasheets/bc-l-nw-6.pdf",
+  "destination": "/products/bag-counters",
+  "permanent": true
+ },
+ {
+  "source": "/files/6.BAG COUNTER/BAGCOUNTER\\(MODEL BC-L-NW-6\\).pdf",
+  "destination": "/products/bag-counters",
+  "permanent": true
+ },
+ {
+  "source": "/files/6.BAG%20COUNTER/BAGCOUNTER\\(MODEL%20BC-L-NW-6\\).pdf",
+  "destination": "/products/bag-counters",
+  "permanent": true
+ },
+ {
+  "source": "/products/clean-room-phones/cr-iii-ip",
+  "destination": "/products/clean-room-phones/cr-ip",
+  "permanent": true
+ },
+ {
+  "source": "/files/datasheets/cr-iii-ip.pdf",
+  "destination": "/products/clean-room-phones",
+  "permanent": true
+ },
+ {
+  "source": "/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-III-IP.pdf",
+  "destination": "/products/clean-room-phones",
+  "permanent": true
+ },
+ {
+  "source": "/files/5.CLEAN%20ROOM%20PHONES/SMART%20CLEAN%20ROOM%20PHONE-MODEL-CR-III-IP.pdf",
+  "destination": "/products/clean-room-phones",
+  "permanent": true
+ },
+ {
+  "source": "/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL- CR-III-IP.pdf",
+  "destination": "/products/clean-room-phones",
+  "permanent": true
+ },
+ {
+  "source": "/files/5.CLEAN%20ROOM%20PHONES/SMART%20CLEAN%20ROOM%20PHONE-MODEL-%20CR-III-IP.pdf",
+  "destination": "/products/clean-room-phones",
   "permanent": true
  },
  {

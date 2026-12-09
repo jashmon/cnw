@@ -496,31 +496,6 @@
     "No"
    ]
   },
-  "cr-iii-ip": {
-   "Network": [
-    "SIP / VoIP",
-    "RJ-45 10/100"
-   ],
-   "Hands-free": [
-    "Yes"
-   ],
-   "Activation": [
-    "Manual",
-    "AUTO DIAL button and keypad"
-   ],
-   "Front dial": [
-    "Polyester",
-    "solvent resistant"
-   ],
-   "Housing": [
-    "Powder-coated steel",
-    "18-gauge"
-   ],
-   "PoE": [
-    "No",
-    "220/110 V AC"
-   ]
-  },
   "cr-ip": {
    "Network": [
     "SIP / VoIP",

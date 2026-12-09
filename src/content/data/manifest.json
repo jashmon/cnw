@@ -1424,22 +1424,6 @@
   "notes": "Main photos: real CR-III-SS unit (photo set photos/cr-iii-ss)."
  },
  {
-  "slug": "cr-iii-ip",
-  "model": "CR-III-IP",
-  "primary": {
-   "file": "processed/products/cr-iii-ip/primary-0b43d74a.webp",
-   "source": "render",
-   "placeholder": true,
-   "w": 1463,
-   "h": 1600,
-   "alt": "SMART Clean Room VoIP Phone (Polyester Dial) (CR-III-IP): blue flush-mount VoIP clean room phone with keypad"
-  },
-  "gallery": [],
-  "realPhotos": [],
-  "realPhotoGrades": {},
-  "notes": "No client photo exists for this model."
- },
- {
   "slug": "cr-ip",
   "model": "CR-IP",
   "primary": {
@@ -2002,16 +1986,26 @@
   "slug": "bc-l01",
   "model": "BC-L01",
   "primary": {
-   "file": "processed/products/bc-l01/render-1-dbc71776.webp",
-   "source": "render",
+   "file": "processed/products/bc-l01/photo-3-f76e526e.webp",
+   "source": "photo",
    "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "w": 794,
+   "h": 1600,
+   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
+   "note": "Representative unit: BCP-03",
+   "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-l01/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-l01/render-2-20264262.webp",
     "source": "render",
@@ -2041,16 +2035,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front view of the LED display panel and keypad",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/02-front.webp"
-   },
-   {
-    "file": "processed/products/bc-l01/photo-3-f76e526e.webp",
-    "source": "photo",
-    "placeholder": false,
-    "w": 794,
-    "h": 1600,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
-    "note": "Representative unit: BCP-03",
-    "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
    }
   ],
   "realPhotos": [
@@ -2071,16 +2055,24 @@
   "slug": "bc-l02",
   "model": "BC-L02",
   "primary": {
-   "file": "processed/products/bc-l02/render-1-dbc71776.webp",
-   "source": "render",
-   "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "file": "processed/products/bc-l02/gallery-1-b132daa3.jpg",
+   "source": "photo",
+   "w": 431,
+   "h": 210,
+   "alt": "SMART Bag Counter cum Totalizer (BC-L02): yellow-framed bag counter with 5-digit count, totaliser display and keypad",
+   "original": "00-intake/voizlink/image/bagcounter_BC L02(2).png"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-l02/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-l02/render-2-20264262.webp",
     "source": "render",
@@ -2120,14 +2112,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
-   },
-   {
-    "file": "processed/products/bc-l02/gallery-1-b132daa3.jpg",
-    "source": "photo",
-    "w": 431,
-    "h": 210,
-    "alt": "SMART Bag Counter cum Totalizer (BC-L02): yellow-framed bag counter with 5-digit count, totaliser display and keypad",
-    "original": "00-intake/voizlink/image/bagcounter_BC L02(2).png"
    }
   ],
   "realPhotos": [
@@ -2146,16 +2130,24 @@
   "slug": "bc-l03",
   "model": "BC-L03",
   "primary": {
-   "file": "processed/products/bc-l03/render-1-dbc71776.webp",
-   "source": "render",
-   "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "file": "processed/products/bc-l03/gallery-1-47aff28b.jpg",
+   "source": "photo",
+   "w": 434,
+   "h": 206,
+   "alt": "SMART Weigh Log Bag Counter cum Totalizer, Ultrasonic Sensor (BC-L03): white-framed bag counter with count, totaliser and set displays and keypad",
+   "original": "00-intake/voizlink/image/bagcounter_BC L03.png"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-l03/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-l03/render-2-20264262.webp",
     "source": "render",
@@ -2195,14 +2187,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
-   },
-   {
-    "file": "processed/products/bc-l03/gallery-1-47aff28b.jpg",
-    "source": "photo",
-    "w": 434,
-    "h": 206,
-    "alt": "SMART Weigh Log Bag Counter cum Totalizer, Ultrasonic Sensor (BC-L03): white-framed bag counter with count, totaliser and set displays and keypad",
-    "original": "00-intake/voizlink/image/bagcounter_BC L03.png"
    }
   ],
   "realPhotos": [
@@ -2217,16 +2201,26 @@
   "slug": "bc-l-03",
   "model": "BC-L-03",
   "primary": {
-   "file": "processed/products/bc-l-03/render-1-dbc71776.webp",
-   "source": "render",
+   "file": "processed/products/bc-l-03/photo-3-f76e526e.webp",
+   "source": "photo",
    "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "w": 794,
+   "h": 1600,
+   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
+   "note": "Representative unit: BCP-03",
+   "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-l-03/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-l-03/render-2-20264262.webp",
     "source": "render",
@@ -2256,16 +2250,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front view of the LED display panel and keypad",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/02-front.webp"
-   },
-   {
-    "file": "processed/products/bc-l-03/photo-3-f76e526e.webp",
-    "source": "photo",
-    "placeholder": false,
-    "w": 794,
-    "h": 1600,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
-    "note": "Representative unit: BCP-03",
-    "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
    }
   ],
   "realPhotos": [
@@ -2280,16 +2264,24 @@
   "slug": "bc-l03-m",
   "model": "BC-L03-M",
   "primary": {
-   "file": "processed/products/bc-l03-m/render-1-dbc71776.webp",
-   "source": "render",
-   "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "file": "processed/products/bc-l03-m/gallery-1-761fdf23.jpg",
+   "source": "photo",
+   "w": 420,
+   "h": 180,
+   "alt": "SMART Bag Counter with 2-Line LED Display & RTC (BC L03-M) (BC-L03-M): yellow-framed bag counter with two-line LED display and keypad",
+   "original": "00-intake/voizlink/image/BAGCOUNTER _BC-L03-M.jpg"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-l03-m/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-l03-m/render-2-20264262.webp",
     "source": "render",
@@ -2329,14 +2321,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
-   },
-   {
-    "file": "processed/products/bc-l03-m/gallery-1-761fdf23.jpg",
-    "source": "photo",
-    "w": 420,
-    "h": 180,
-    "alt": "SMART Bag Counter with 2-Line LED Display & RTC (BC L03-M) (BC-L03-M): yellow-framed bag counter with two-line LED display and keypad",
-    "original": "00-intake/voizlink/image/BAGCOUNTER _BC-L03-M.jpg"
    }
   ],
   "realPhotos": [
@@ -2348,19 +2332,27 @@
   "notes": "Main photos: real BCP-03 unit (photo set photos/bcp-03)."
  },
  {
-  "slug": "bc-l-ss",
-  "model": "BC-L-SS",
+  "slug": "bc-l-nw-ss",
+  "model": "BC-L-NW-SS",
   "primary": {
-   "file": "processed/products/bc-l-ss/render-1-dbc71776.webp",
-   "source": "render",
-   "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "file": "processed/products/bc-l-ss/gallery-1-39052364.jpg",
+   "source": "photo",
+   "w": 500,
+   "h": 177,
+   "alt": "SMART Bag Counter, 304 Stainless Steel (BC-L-NW-SS): stainless steel bag counter with 6-digit display",
+   "original": "00-intake/voizlink/image/bag_counter_ss.jpg"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-l-ss/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-l-ss/render-2-20264262.webp",
     "source": "render",
@@ -2400,14 +2392,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
-   },
-   {
-    "file": "processed/products/bc-l-ss/gallery-1-39052364.jpg",
-    "source": "photo",
-    "w": 500,
-    "h": 177,
-    "alt": "SMART Bag Counter, 304 Stainless Steel (BC-L-SS): stainless steel bag counter with 6-digit display",
-    "original": "00-intake/voizlink/image/bag_counter_ss.jpg"
    }
   ],
   "realPhotos": [
@@ -2419,90 +2403,27 @@
   "notes": "Main photos: real BCP-03 unit (photo set photos/bcp-03)."
  },
  {
-  "slug": "bc-l-nw-6",
-  "model": "BC-L-NW-6",
-  "primary": {
-   "file": "processed/products/bc-l-nw-6/render-1-dbc71776.webp",
-   "source": "render",
-   "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
-  },
-  "gallery": [
-   {
-    "file": "processed/products/bc-l-nw-6/render-2-20264262.webp",
-    "source": "render",
-    "placeholder": false,
-    "w": 1600,
-    "h": 898,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): 3D render from below showing the four cable glands and rear mounting flanges",
-    "note": "3D render \u00b7 representative unit BCP-03",
-    "original": "07-imagery/render/out-bcp-pt/bcp-03-low.png"
-   },
-   {
-    "file": "processed/products/bc-l-nw-6/photo-1-d34befa5.webp",
-    "source": "photo",
-    "placeholder": false,
-    "w": 1600,
-    "h": 678,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter view with the cable glands (ACC contact, 110/220 V AC, sensing head, Ethernet)",
-    "note": "Representative unit: BCP-03",
-    "original": "07-imagery/photos/bcp-03/01-front-three-quarter.webp"
-   },
-   {
-    "file": "processed/products/bc-l-nw-6/photo-2-abf32c9d.webp",
-    "source": "photo",
-    "placeholder": false,
-    "w": 1600,
-    "h": 769,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front view of the LED display panel and keypad",
-    "note": "Representative unit: BCP-03",
-    "original": "07-imagery/photos/bcp-03/02-front.webp"
-   },
-   {
-    "file": "processed/products/bc-l-nw-6/photo-3-f76e526e.webp",
-    "source": "photo",
-    "placeholder": false,
-    "w": 794,
-    "h": 1600,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
-    "note": "Representative unit: BCP-03",
-    "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
-   },
-   {
-    "file": "processed/products/bc-l-nw-6/gallery-1-b9c79443.jpg",
-    "source": "photo",
-    "w": 425,
-    "h": 150,
-    "alt": "SMART Network Bag Counter, 6-Digit Mild Steel (BC-L-NW-6): grey powder-coated network bag counter with 6-digit display",
-    "original": "00-intake/voizlink/image/bag_counter_ss.png"
-   }
-  ],
-  "realPhotos": [
-   "00-intake/voizlink/image/bag_counter_ss.png"
-  ],
-  "realPhotoGrades": {
-   "00-intake/voizlink/image/bag_counter_ss.png": "card 425x150"
-  },
-  "notes": "Main photos: real BCP-03 unit (photo set photos/bcp-03)."
- },
- {
   "slug": "bc-l-nw",
   "model": "BC-L-NW",
   "primary": {
-   "file": "processed/products/bc-l-nw/render-1-dbc71776.webp",
-   "source": "render",
-   "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "file": "processed/products/bc-l-nw/gallery-1-8c8b634b.jpg",
+   "source": "photo",
+   "w": 500,
+   "h": 232,
+   "alt": "SMART Network Bag Counter (BC-L-NW): yellow-framed network bag counter with 4-digit count and set displays",
+   "original": "00-intake/voizlink/image/network-bag.jpg"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-l-nw/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-l-nw/render-2-20264262.webp",
     "source": "render",
@@ -2542,14 +2463,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
-   },
-   {
-    "file": "processed/products/bc-l-nw/gallery-1-8c8b634b.jpg",
-    "source": "photo",
-    "w": 500,
-    "h": 232,
-    "alt": "SMART Network Bag Counter (BC-L-NW): yellow-framed network bag counter with 4-digit count and set displays",
-    "original": "00-intake/voizlink/image/network-bag.jpg"
    }
   ],
   "realPhotos": [
@@ -2566,16 +2479,26 @@
   "slug": "bc-do",
   "model": "BC-DO",
   "primary": {
-   "file": "processed/products/bc-do/render-1-dbc71776.webp",
-   "source": "render",
+   "file": "processed/products/bc-do/photo-3-f76e526e.webp",
+   "source": "photo",
    "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "w": 794,
+   "h": 1600,
+   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
+   "note": "Representative unit: BCP-03",
+   "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-do/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-do/render-2-20264262.webp",
     "source": "render",
@@ -2605,16 +2528,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front view of the LED display panel and keypad",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/02-front.webp"
-   },
-   {
-    "file": "processed/products/bc-do/photo-3-f76e526e.webp",
-    "source": "photo",
-    "placeholder": false,
-    "w": 794,
-    "h": 1600,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
-    "note": "Representative unit: BCP-03",
-    "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
    }
   ],
   "realPhotos": [
@@ -2629,16 +2542,26 @@
   "slug": "bc-do-nw",
   "model": "BC-DO-NW",
   "primary": {
-   "file": "processed/products/bc-do-nw/render-1-dbc71776.webp",
-   "source": "render",
+   "file": "processed/products/bc-do-nw/photo-3-f76e526e.webp",
+   "source": "photo",
    "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "w": 794,
+   "h": 1600,
+   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
+   "note": "Representative unit: BCP-03",
+   "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-do-nw/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-do-nw/render-2-20264262.webp",
     "source": "render",
@@ -2668,16 +2591,6 @@
     "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front view of the LED display panel and keypad",
     "note": "Representative unit: BCP-03",
     "original": "07-imagery/photos/bcp-03/02-front.webp"
-   },
-   {
-    "file": "processed/products/bc-do-nw/photo-3-f76e526e.webp",
-    "source": "photo",
-    "placeholder": false,
-    "w": 794,
-    "h": 1600,
-    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): side panel with the SMART logo and model label",
-    "note": "Representative unit: BCP-03",
-    "original": "07-imagery/photos/bcp-03/03-side-model-label.webp"
    }
   ],
   "realPhotos": [
@@ -2692,16 +2605,24 @@
   "slug": "bc-0",
   "model": "BC-0",
   "primary": {
-   "file": "processed/products/bc-0/render-1-dbc71776.webp",
-   "source": "render",
-   "placeholder": false,
-   "w": 1600,
-   "h": 885,
-   "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
-   "note": "3D render \u00b7 representative unit BCP-03",
-   "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   "file": "processed/products/bc-0/gallery-1-a07c7655.jpg",
+   "source": "photo",
+   "w": 470,
+   "h": 226,
+   "alt": "SMART Dual Optic Bag Counter (BC-0): grey bag counter panel with 4-digit display and MENU, UP, DOWN, RESET buttons",
+   "original": "00-intake/voizlink/image/bag_counter_BC0.png"
   },
   "gallery": [
+   {
+    "file": "processed/products/bc-0/render-1-dbc71776.webp",
+    "source": "render",
+    "placeholder": false,
+    "w": 1600,
+    "h": 885,
+    "alt": "SMART bag counter unit (model BCP-03, shown as a representative unit): front three-quarter 3D render with the LED dot-matrix panel, keypad and right-end model label",
+    "note": "3D render \u00b7 representative unit BCP-03",
+    "original": "07-imagery/render/out-bcp-pt/bcp-03.png"
+   },
    {
     "file": "processed/products/bc-0/render-2-20264262.webp",
     "source": "render",
@@ -2750,14 +2671,6 @@
     "h": 739,
     "alt": "SMART Dual Optic Bag Counter (BC-0): grey bag counter panel with 4-digit display and MENU, UP, DOWN, RESET buttons",
     "original": "00-intake/cnwcom/img/BAG COUNTER-DUAL OPTIC.JPG"
-   },
-   {
-    "file": "processed/products/bc-0/gallery-1-a07c7655.jpg",
-    "source": "photo",
-    "w": 470,
-    "h": 226,
-    "alt": "SMART Dual Optic Bag Counter (BC-0): grey bag counter panel with 4-digit display and MENU, UP, DOWN, RESET buttons",
-    "original": "00-intake/voizlink/image/bag_counter_BC0.png"
    }
   ],
   "realPhotos": [

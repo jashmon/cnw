@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CatalogueBrowser } from "@/components/CatalogueBrowser";
 import { getFamilies, getProduct, getProducts, toCard } from "@/lib/catalogue";
 
-export const metadata: Metadata = { title: "All SMART products: 83 industrial communication models | Cables & Wireless Co.", description: "Browse every SMART model: industrial and weatherproof telephones, plant PA systems, clean-room phones, call boxes, hooters, voice alarms, bag counters, LED lights.", alternates: { canonical: "/products" } };
+export const metadata: Metadata = { title: "All SMART products: 81 industrial communication models | Cables & Wireless Co.", description: "Browse every SMART model: industrial and weatherproof telephones, plant PA systems, clean-room phones, call boxes, hooters, voice alarms, bag counters, LED lights.", alternates: { canonical: "/products" } };
 
 // Catalogue index: search + filters across all models (NAV-04, McMaster-style facets), then families as sections.
 export default function ProductsIndex() {

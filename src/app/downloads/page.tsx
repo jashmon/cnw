@@ -69,7 +69,7 @@ export default function Downloads() {
       <section id="software" className="band-dark section">
         <div className="wrap">
           <h2 className="h-1" style={{ color: "var(--yellow)" }}>SMART IP Phone software</h2>
-          <p className="measure" style={{ margin: "10px 0 20px" }}>The Windows configuration tool for SMART IP and SIP phones (WMHS-IP, CR-III-IP). We send the current installer on request.</p>
+          <p className="measure" style={{ margin: "10px 0 20px" }}>The Windows configuration tool for SMART IP and SIP phones (WMHS-IP, CR-IP). We send the current installer on request.</p>
           <Link className="btn btn--yellow" href="/contact">Request the installer</Link>
         </div>
       </section>

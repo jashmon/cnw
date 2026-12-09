@@ -2901,7 +2901,6 @@
     "variants": [
       "CR-IIIAD",
       "CR-III-SS",
-      "CR-III-IP",
       "CR-IP"
     ],
     "sources": [
@@ -3033,58 +3032,6 @@
     "notes": "Web pages list 'IPA washable polyester F150 front' for a full SS phone (copied from CR-IIIAD) and 'SMPS 85-220 V AC'. The voizlink PDF adds 'high-pressure steam above 100 °C'. Model written CR-III-SS / CR-IIISS / CR III SS."
   },
   {
-    "slug": "cr-iii-ip",
-    "model": "CR-III-IP",
-    "name": "SMART Clean Room VoIP Phone (Polyester Dial)",
-    "category": "Clean Room Phones",
-    "summary": "A vandal-resistant, polyester-dial, flush-mount clean room phone that offers hands-free communication over an existing VoIP network, connecting via RJ-45 to 10/100BaseT Ethernet; SIP compatible, with one auto-dial button and a 4x3 keypad.",
-    "features": [
-      "Hands-free communication over existing VoIP network; SIP compatible",
-      "RJ-45 10/100BaseT Ethernet connection",
-      "One AUTO DIAL button and 4x3 matrix keypad",
-      "Built-in ringer and amplifier with volume control",
-      "Polyester front dial resistant to most solvents",
-      "18-gauge rugged steel powder-coated body",
-      "Encapsulated circuit boards impervious to water and condensation"
-    ],
-    "specs": {
-      "Power supply": "220/110 V AC",
-      "Ringer output": "70 dB at 1 m",
-      "Speaker output": "70 dB at 1 m",
-      "Inbuilt amplifier": "3 W (RMS)",
-      "Network rate": "10/100 Mbps",
-      "Connector": "RJ-45 CAT-5 (Ethernet)",
-      "Protocol": "Standard Internet Protocol (IP); SIP compatible",
-      "Temperature": "0 to +60 °C",
-      "Humidity": "0 to 95% Rh non-condensing",
-      "Enclosure": "Dust proof",
-      "Housing": "18 SWG steel, powder-coated body with front AL dial plate",
-      "Dimensions": "230 x 230 x 60 mm",
-      "Weight": "1.8 kg",
-      "Mounting": "Flush / wall mount",
-      "Hardware": "Stainless steel"
-    },
-    "applications": [
-      "Clean rooms",
-      "Packing cubicles",
-      "Tablet/capsule packing areas",
-      "Sampling and dispensing areas",
-      "Chemical labs",
-      "Medical, biomedical and pharmaceutical units",
-      "Drugs & pharma units"
-    ],
-    "variants": [
-      "CR-IP",
-      "CR-IIIPE"
-    ],
-    "sources": [
-      "cnwcom/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-III-IP.pdf",
-      "voizlink/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL- CR-III-IP.pdf"
-    ],
-    "pdf": "cnwcom/files/5.CLEAN ROOM PHONES/SMART CLEAN ROOM PHONE-MODEL-CR-III-IP.pdf",
-    "notes": "No working web page: the page file named '...MODEL-CR-III-IP.php' on both sites actually shows CR IP (PoE, full SS) content, and menus list only 'CR IP'. Datasheet lists an analogue 'ringer sensitivity 40–100 V AC' for an IP phone. Polyester dial vs 'front AL dial plate' conflict as on other CR-III models."
-  },
-  {
     "slug": "cr-ip",
     "model": "CR-IP",
     "name": "SMART IP Clean Room Phone (PoE, Full SS)",
@@ -3122,7 +3069,6 @@
       "Industrial locations"
     ],
     "variants": [
-      "CR-III-IP",
       "CR-III-SS"
     ],
     "sources": [
@@ -4281,9 +4227,9 @@
     "notes": "Three different supply ranges across the two PDFs and the feature list. voizlink file name typo 'ZOIZLINL'."
   },
   {
-    "slug": "bc-l-ss",
-    "model": "BC-L-SS",
-    "name": "SMART Bag Counter, 304 Stainless Steel (BC-L-SS)",
+    "slug": "bc-l-nw-ss",
+    "model": "BC-L-NW-SS",
+    "name": "SMART Bag Counter, 304 Stainless Steel (BC-L-NW-SS)",
     "category": "Bag Counters",
     "summary": "A bag counter in a 304-grade stainless steel housing with a 304 SS sensing head, designed for corrosive atmospheres such as urea and fertiliser plants, with a 6-digit 4 in count display, network/Ethernet output and optional wireless.",
     "features": [
@@ -4322,7 +4268,6 @@
       "Cement plants (truck and wagon loading)"
     ],
     "variants": [
-      "BC-L-NW-6",
       "BC-L-NW"
     ],
     "sources": [
@@ -4333,57 +4278,6 @@
     ],
     "pdf": "cnwcom/files/6.BAG COUNTER/BAGCOUNTER_MODEL BC-L-SS.pdf",
     "notes": "Supply 85–240 V AC (cnwcom) vs 110–220 V AC (voizlink). Set display size 1/2 in vs 1 in. cnwcom page BAGCOUNTER_MODEL BC-L-SS.php is titled 'SMART BAG COUNTER MODEL BC-L-NW-6' but lists the SS features. Spec table heading says 'BAGGAGE COUNTER'."
-  },
-  {
-    "slug": "bc-l-nw-6",
-    "model": "BC-L-NW-6",
-    "name": "SMART Network Bag Counter, 6-Digit Mild Steel (BC-L-NW-6)",
-    "category": "Bag Counters",
-    "summary": "A network-ready bag counter in a powder-coated mild steel weatherproof housing for harsh industrial environments, with a 6-digit 4 in count display, remote programming, Ethernet output with Windows software and wireless connectivity.",
-    "features": [
-      "Precise, high-speed, durable counting; intelligent identification of continuous bags",
-      "Single bag, continuous bag and batch counting",
-      "Pre-alarm (last 10 counts to go)",
-      "External accessory relay contacts (non-ohmic output for alarms, conveyor/loader stop, computer interface)",
-      "Power-down count saving",
-      "Weatherproof design for dusty and rough industrial atmospheres",
-      "Microcontroller based with SMPS power supply",
-      "6-digit 4 in count display (0-999999); 4-digit 1/2 in set/preset display",
-      "Remote programming feature; keypad / software programming",
-      "Ethernet output for computer connectivity with Windows software; wireless connectivity",
-      "Alarm at predefined figure with belt tripping connection",
-      "Weatherproof design for corrosive atmospheres"
-    ],
-    "specs": {
-      "Power supply": "110 – 220 V AC, SMPS",
-      "Power consumption": "3 W",
-      "Count input": "Sensing head",
-      "Working mode": "Accumulative counting (0-999999)",
-      "Display": "Counter 0-999999; set/reset 0-9999",
-      "Output contact": "Normally open and closed",
-      "Temperature": "0 to +60 °C",
-      "Humidity": "0 to 95% Rh non-condensing",
-      "Enclosure": "Dust proof type",
-      "Housing": "Powder-coated mild steel",
-      "Dimensions": "799 x 220 x 140 mm",
-      "Weight": "8 kg",
-      "Mounting": "Wall mounting"
-    },
-    "applications": [
-      "Cement plants (truck and wagon loading)",
-      "Fertilizer plants",
-      "Loading conveyors, spiral chutes and loaders"
-    ],
-    "variants": [
-      "BC-L-SS",
-      "BC-L-NW"
-    ],
-    "sources": [
-      "cnwcom/files/6.BAG COUNTER/BAGCOUNTER(MODEL BC-L-NW-6).pdf",
-      "/Users/jashmondhabekar/Downloads/public_html/BAGCOUNTER_MODEL BC-L-SS.php"
-    ],
-    "pdf": "cnwcom/files/6.BAG COUNTER/BAGCOUNTER(MODEL BC-L-NW-6).pdf",
-    "notes": "cnwcom only – no voizlink PDF and not in any menu; only referenced by the mis-titled cnwcom BC-L-SS page. Same 799 x 220 x 140 mm / 8 kg as the SS model."
   },
   {
     "slug": "bc-l-nw",
@@ -4428,7 +4322,6 @@
       "Loading conveyors, spiral chutes and loaders"
     ],
     "variants": [
-      "BC-L-NW-6",
       "BC-DO-NW"
     ],
     "sources": [
