@@ -1,7 +1,7 @@
 import { append } from "@/lib/store";
 
 // POST /api/enquiry — quote list, contact, cross-reference and vendor-kit requests.
-// Validates, clips every field, writes to .data/enquiries.jsonl and returns a reference. No email is sent on localhost.
+// Validates, clips every field, delivers (Google Sheet + email, or .data/enquiries.jsonl locally) and returns a reference.
 const BUYER = ["end-user", "epc", "dealer", "government", "other"] as const;
 const KIND = ["quote", "contact", "cross-reference", "vendor-kit"] as const;
 
@@ -22,14 +22,23 @@ export async function POST(req: Request) {
   if (kind !== "quote" && message.length < 5) errors.message = "A line or two about what you need helps us reply properly.";
   if (Object.keys(errors).length) return Response.json({ errors }, { status: 422 });
   const ref = `CW-${new Date().toISOString().slice(2, 10).replace(/-/g, "")}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
-  // On hosts with a read-only filesystem (e.g. Vercel) the local store fails: answer 503 so the form shows its
-  // honest "couldn't send" state with the WhatsApp fallback, never a fake success. Email delivery replaces this at launch.
-  try {
-  await append("enquiries.jsonl", {
+  const record = {
     ref, kind, at: new Date().toISOString(), buyer: BUYER.includes(d.buyer) ? d.buyer : "other",
     name, company, phone, email, city: clip(d.city, 80), timeline: clip(d.timeline, 60), message, lines,
     brand: clip(d.brand, 80), oldModel: clip(d.oldModel, 80),
-  });
+  };
+  // Live delivery: the Google Apps Script web app on the client's "contact" sheet (docs/enquiry-apps-script.gs) appends a
+  // row and emails cnwcom@gmail.com. Without ENQUIRY_WEBHOOK_URL (localhost) enquiries go to .data/enquiries.jsonl.
+  // Any failure answers 503, so the form shows its honest "couldn't send" state with the WhatsApp fallback, never a fake success.
+  try {
+    const hook = process.env.ENQUIRY_WEBHOOK_URL;
+    if (hook) {
+      const r = await fetch(hook, { method: "POST", headers: { "content-type": "text/plain;charset=utf-8" }, body: JSON.stringify({ ...record, secret: process.env.ENQUIRY_WEBHOOK_SECRET ?? "" }), redirect: "follow", signal: AbortSignal.timeout(15000) });
+      const j = await r.json().catch(() => null);
+      if (!r.ok || !j?.ok) throw new Error(`webhook ${r.status}`);
+    } else {
+      await append("enquiries.jsonl", record);
+    }
   } catch {
     return Response.json({ error: "Online enquiries are not connected yet. Please call or WhatsApp." }, { status: 503 });
   }
