@@ -33,7 +33,7 @@ const WHY = [
 export default function Home() {
   const fams = getFamilies();
   const all = getProducts();
-  const heroImg = { src: "/media/hero/wmhs-yellow-photo-442ac65d.webp", w: 1070, h: 1183, alt: "SMART weatherproof industrial telephone in yellow cast housing, with armoured handset cord" };
+  const heroImg = { src: "/media/hero/wmhs-yellow-front-33b13a85.webp", w: 847, h: 1674, alt: "SMART weatherproof industrial telephone in yellow cast housing, front view with handset, keypad, Cables & Wireless nameplate and armoured cord" };
   const industries = getIndustries().map((i) => ({ slug: i.slug, name: i.name, intro: clean(i.intro), models: i.recommendedProducts.slice(0, 5).map((sl) => getProduct(sl)).filter((p): p is NonNullable<typeof p> => !!p).map((p) => ({ model: p.model, href: productHref(p) })) }));
   const featured = FEATURED.map((sl) => getProduct(sl)).filter((p): p is NonNullable<typeof p> => !!p);
   const systems = getSystems();

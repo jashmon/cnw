@@ -12,7 +12,7 @@
 .call{font-family:var(--font-mono);font-size:.875rem;margin-left:6px}
 .call a{text-decoration:none;border-bottom:1.5px solid}
 .media{position:relative;align-self:center;display:flex;align-items:center;justify-content:center;padding:clamp(16px,2vw,32px) 0 clamp(36px,4vw,56px)}
-.shot{position:relative;width:min(118%,540px);margin-left:-38%}
+.shot{position:relative;width:min(70%,330px);margin-left:-8%}
 .render{position:relative;z-index:2;display:block;width:100%;height:auto;filter:drop-shadow(0 2px 3px rgba(17,17,16,.35)) drop-shadow(0 26px 34px rgba(17,17,16,.38));animation:rise var(--dur-hero) var(--ease-out) both .1s}
 /* motion without starting invisible: the hero render is the Largest Contentful Paint */
 @keyframes rise{from{transform:translateY(40px)}}
@@ -59,7 +59,7 @@
 .enq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start}
 .big2{font-family:var(--font-display);font-weight:900;font-size:var(--step-3);text-decoration:none;display:block;line-height:1.1}
 @media (max-width:1023px){
-  .heroIn{grid-template-columns:1fr}.heroText{padding-bottom:0}.media{min-height:0}.shot{width:min(92vw,430px);margin-left:-6%}
+  .heroIn{grid-template-columns:1fr}.heroText{padding-bottom:0}.media{min-height:0}.shot{width:min(52vw,250px);margin-left:0}
   .fams{grid-template-columns:1fr 1fr}.big{grid-row:auto}.big .famMedia{min-height:220px}
   .why{grid-template-columns:1fr 1fr;row-gap:24px}.why li:nth-child(3){padding-left:0;border-left:0}
   .sys,.enq{grid-template-columns:1fr}.feat{grid-template-columns:1fr 1fr}
