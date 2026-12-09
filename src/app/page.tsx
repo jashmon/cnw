@@ -33,8 +33,7 @@ const WHY = [
 export default function Home() {
   const fams = getFamilies();
   const all = getProducts();
-  const hero = getProduct("wmhs-ip-sip-phone");
-  const heroImg = hero?.images.find((i) => i.source === "render") ?? { src: "/media/hero/wmhs-iii-render.png", w: 1161, h: 1499, alt: "SMART WMHS-III industrial telephone, 3D render", source: "render" as const, placeholder: true };
+  const heroImg = { src: "/media/hero/wmhs-yellow-photo-442ac65d.webp", w: 1070, h: 1183, alt: "SMART weatherproof industrial telephone in yellow cast housing, with armoured handset cord" };
   const industries = getIndustries().map((i) => ({ slug: i.slug, name: i.name, intro: clean(i.intro), models: i.recommendedProducts.slice(0, 5).map((sl) => getProduct(sl)).filter((p): p is NonNullable<typeof p> => !!p).map((p) => ({ model: p.model, href: productHref(p) })) }));
   const featured = FEATURED.map((sl) => getProduct(sl)).filter((p): p is NonNullable<typeof p> => !!p);
   const systems = getSystems();
@@ -61,8 +60,7 @@ export default function Home() {
             </div>
           </div>
           <div className={s.media}>
-            <svg className={s.rings} viewBox="0 0 100 100" aria-hidden="true">{[14, 24, 34, 44].map((r) => <circle key={r} cx="50" cy="50" r={r} />)}</svg>
-            <Image className={s.render} src={heroImg.src} alt={heroImg.alt} width={heroImg.w} height={heroImg.h} priority sizes="(max-width:1023px) 60vw, 32vw" quality={75} />
+            <div className={s.shot}><svg className={s.rings} viewBox="0 0 100 100" aria-hidden="true">{[14, 24, 34, 44].map((r) => <circle key={r} cx="50" cy="50" r={r} />)}</svg><Image className={s.render} src={heroImg.src} alt={heroImg.alt} width={heroImg.w} height={heroImg.h} priority sizes="(max-width:1023px) 70vw, 34vw" quality={80} /></div>
           </div>
         </div>
         <div className="hazard" aria-hidden="true" />
