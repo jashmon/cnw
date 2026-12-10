@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 // Copy: 06-voice/copy/home.md (headline A, the company's own words). Layout: 08-layout/specs/home.md.
-const FAMILY_IMG: Record<string, string> = { telephones: "wmhs-iii", "plant-pa-paging": "mcs-iii", "alarms-emergency": "gsm-ecb-box", "process-instruments": "bc-l02", lighting: "fl50" };
+const FAMILY_IMG: Record<string, string> = { telephones: "wmhs-ip-sip-phone", "plant-pa-paging": "mcs-iii", "alarms-emergency": "gsm-ecb-box", "process-instruments": "bc-l02", lighting: "fl50" };
 const FEATURED = ["wmhs-iiiwp", "wmhf-iiigsm", "cr-iiipe", "bc-l03-m"];
 const WHY = [
   ["Designed in-house.", "Our own R&D and PCB design. Field units are built on a single plug-and-play PCB, so troubleshooting is quick."],

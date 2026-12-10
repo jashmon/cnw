@@ -5354,7 +5354,7 @@
  {
   "slug": "bc-l01",
   "model": "BC-L01",
-  "name": "Weigh Log Bag Counter cum Totaliser",
+  "name": "Bag Counter cum Totaliser",
   "family": "Process Instruments",
   "familySlug": "process-instruments",
   "category": "Bag Counters",
@@ -5443,9 +5443,7 @@
    "Sensor: load cell or generic sensing head?"
   ],
   "legacyNames": [
-   "WEIGH LOG",
    "LOADCELL bag counter",
-   "BC-L01-WEIGH LOG",
    "Bag Counter cum Totalizer"
   ],
   "datasheet": "cnwcom/files/6.BAG COUNTER/SMART BAG COUNTER-MODEL BC-L01.pdf",
