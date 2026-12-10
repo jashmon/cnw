@@ -39,7 +39,9 @@ for (const vw of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
         const top = document.elementFromPoint(Math.min(innerWidth - 1, Math.max(0, rc.left + rc.width / 2)), Math.min(innerHeight - 1, Math.max(0, rc.top + Math.min(rc.height / 2, 8))));
         const obscured = !!top && !e.contains(top) && !top.contains(e) && !!top.closest("header,[class*=bar],[style*=sticky]") && !e.closest("header");
         const name = (e.getAttribute("aria-label") || e.textContent || (e.labels?.[0]?.textContent ?? "") || e.getAttribute("placeholder") || e.getAttribute("title") || "").trim();
-        const visible = (e.labels?.[0]?.textContent || (e.matches("a,button,summary") ? e.textContent : "") || "").replace(/\s+/g, " ").trim();
+        // text a sighted user reads as the label: aria-hidden decoration (icons like ⤢) is not part of it
+        const shown = (n) => { const c = n.cloneNode(true); c.querySelectorAll("[aria-hidden=true]").forEach((x) => x.remove()); return c.textContent; };
+        const visible = (e.labels?.[0]?.textContent || (e.matches("a,button,summary") ? shown(e) : "") || "").replace(/\s+/g, " ").trim();
         const aria = e.getAttribute("aria-label");
         const labelInName = !aria || !visible || aria.toLowerCase().includes(visible.toLowerCase().replace(/[→↓+×]/g, "").trim().slice(0, 12));
         const id = `${e.tagName.toLowerCase()} "${(aria || e.textContent || "").replace(/\s+/g, " ").trim().slice(0, 30)}"`;
